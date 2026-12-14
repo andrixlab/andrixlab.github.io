@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "demo-rus-formation-single-001",
+      "paragraphId": "formation-of-rus",
+      "type": "single_choice",
+      "text": "Какой город стал одним из ранних центров Древнерусского государства?",
+      "options": [
+        { "id": "a", "text": "Киев" },
+        { "id": "b", "text": "Париж" },
+        { "id": "c", "text": "Рим" },
+        { "id": "d", "text": "Мадрид" }
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "Киев был важным политическим и торговым центром Руси. Это демонстрационный вопрос."
+    },
+    {
+      "id": "demo-rus-formation-multiple-001",
+      "paragraphId": "formation-of-rus",
+      "type": "multiple_choice",
+      "text": "Какие занятия были важны для населения Древней Руси? Выберите все подходящие варианты.",
+      "options": [
+        { "id": "a", "text": "Земледелие" },
+        { "id": "b", "text": "Ремесло" },
+        { "id": "c", "text": "Торговля" },
+        { "id": "d", "text": "Космические полёты" }
+      ],
+      "correctOptionIds": ["a", "b", "c"],
+      "explanation": "Земледелие, ремесло и торговля были частью хозяйственной жизни. Для полного балла нужно отметить все три."
+    },
+    {
+      "id": "demo-rus-formation-truefalse-001",
+      "paragraphId": "formation-of-rus",
+      "type": "true_false",
+      "text": "Путь «из варяг в греки» связывал Балтийское и Чёрное моря.",
+      "options": [
+        { "id": "true", "text": "Верно" },
+        { "id": "false", "text": "Неверно" }
+      ],
+      "correctOptionIds": ["true"],
+      "explanation": "Этот торговый путь соединял Балтийское море с Чёрным через систему рек и волоков."
+    },
+    {
+      "id": "demo-rus-formation-single-002",
+      "paragraphId": "formation-of-rus",
+      "type": "single_choice",
+      "text": "Кто, согласно летописному преданию, был призван княжить в Новгород?",
+      "options": [
+        { "id": "a", "text": "Рюрик" },
+        { "id": "b", "text": "Юлий Цезарь" },
+        { "id": "c", "text": "Карл Великий" },
+        { "id": "d", "text": "Наполеон" }
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "В летописном рассказе о призвании варягов князем в Новгороде назван Рюрик."
+    },
+    {
+      "id": "demo-rus-formation-multiple-002",
+      "paragraphId": "formation-of-rus",
+      "type": "multiple_choice",
+      "text": "Какие товары могли перевозить по торговым путям Руси? Выберите все подходящие варианты.",
+      "options": [
+        { "id": "a", "text": "Меха" },
+        { "id": "b", "text": "Воск" },
+        { "id": "c", "text": "Мёд" },
+        { "id": "d", "text": "Современные автомобили" }
+      ],
+      "correctOptionIds": ["a", "b", "c"],
+      "explanation": "Меха, воск и мёд относились к товарам, которыми торговали на Руси."
+    }
+  ]
+}

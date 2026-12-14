@@ -1,0 +1,87 @@
+const catalogRoot = document.querySelector("#catalog");
+const catalogStatus = document.querySelector("#catalog-status");
+const searchInput = document.querySelector("#catalog-search");
+let historyContent = null;
+
+function renderCatalog(query = "") {
+  const normalizedQuery = query.trim().toLocaleLowerCase("ru");
+  const sections = historyContent.sections.map((section) => {
+    const sectionMatches = section.title.toLocaleLowerCase("ru").includes(normalizedQuery);
+    const paragraphs = section.paragraphs.filter((paragraph) => (
+      sectionMatches || paragraph.title.toLocaleLowerCase("ru").includes(normalizedQuery)
+    ));
+    return { ...section, paragraphs };
+  }).filter((section) => section.paragraphs.length > 0);
+
+  catalogRoot.replaceChildren();
+
+  if (sections.length === 0) {
+    catalogRoot.innerHTML = '<p class="empty-state">Ничего не найдено. Попробуйте изменить запрос.</p>';
+    catalogStatus.textContent = "Совпадений нет";
+    return;
+  }
+
+  const totalParagraphs = sections.reduce((sum, section) => sum + section.paragraphs.length, 0);
+  catalogStatus.textContent = `${sections.length} ${sections.length === 1 ? "раздел" : "раздела"} · ${totalParagraphs} параграфов`;
+
+  sections.forEach((section) => {
+    const sectionCard = document.createElement("section");
+    sectionCard.className = "section-card";
+    sectionCard.setAttribute("aria-labelledby", `section-${section.id}`);
+
+    const heading = document.createElement("div");
+    heading.className = "section-heading";
+    const title = document.createElement("h2");
+    title.id = `section-${section.id}`;
+    title.textContent = section.title;
+    const count = document.createElement("span");
+    count.className = "section-count";
+    count.textContent = `${section.paragraphs.length} параграфа`;
+    heading.append(title, count);
+
+    const paragraphList = document.createElement("div");
+    paragraphList.className = "paragraph-list";
+    section.paragraphs.forEach((paragraph) => {
+      const card = document.createElement("article");
+      card.className = "paragraph-card";
+      card.id = `paragraph-${paragraph.id}`;
+      const paragraphTitle = document.createElement("h3");
+      const paragraphLink = document.createElement("a");
+      paragraphLink.className = "paragraph-link";
+      paragraphLink.href = `./quiz.html?paragraph=${encodeURIComponent(paragraph.id)}`;
+      paragraphLink.textContent = paragraph.title;
+      paragraphTitle.append(paragraphLink);
+      const meta = document.createElement("div");
+      meta.className = "paragraph-meta";
+      const questions = document.createElement("span");
+      questions.textContent = `${paragraph.questionCount} вопросов`;
+      const status = document.createElement("span");
+      status.textContent = paragraph.questionCount > 0 ? "Открыть параграф →" : "Демонстрационные вопросы готовятся";
+      meta.append(questions, status);
+      card.append(paragraphTitle, meta);
+      paragraphList.append(card);
+    });
+
+    sectionCard.append(heading, paragraphList);
+    catalogRoot.append(sectionCard);
+  });
+}
+
+async function loadCatalog() {
+  try {
+    const response = await fetch("./data/history.json");
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    historyContent = await response.json();
+    renderCatalog();
+    catalogRoot.setAttribute("aria-busy", "false");
+  } catch (error) {
+    catalogStatus.textContent = "Не удалось загрузить каталог. Обновите страницу или проверьте подключение.";
+    catalogRoot.setAttribute("aria-busy", "false");
+  }
+}
+
+searchInput.addEventListener("input", () => {
+  if (historyContent) renderCatalog(searchInput.value);
+});
+
+loadCatalog();

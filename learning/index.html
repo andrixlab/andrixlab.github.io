@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Каталог материалов по истории Andrix Learning.">
+    <title>История — Andrix Learning</title>
+    <link rel="stylesheet" href="./learning.css">
+    <script src="./catalog.js" defer></script>
+  </head>
+  <body>
+    <header class="learning-header">
+      <a class="learning-brand" href="../index.html">Andrix Lab</a>
+      <nav aria-label="Навигация Andrix Learning">
+        <a href="./index.html" aria-current="page">История</a>
+      </nav>
+    </header>
+
+    <main class="learning-main">
+      <section class="catalog-intro" aria-labelledby="catalog-title">
+        <p class="eyebrow">Andrix Learning · подготовка к экзамену</p>
+        <h1 id="catalog-title">История</h1>
+        <p>Выберите раздел и найдите нужный параграф. Учебные вопросы будут добавлены отдельно.</p>
+      </section>
+
+      <section class="catalog-tools" aria-label="Поиск по каталогу">
+        <label for="catalog-search">Поиск по разделам и параграфам</label>
+        <input id="catalog-search" type="search" placeholder="Например, Древняя Русь" autocomplete="off">
+      </section>
+
+      <div id="catalog-status" class="catalog-status" role="status" aria-live="polite">Загружаем каталог…</div>
+      <div id="catalog" class="catalog" aria-busy="true"></div>
+    </main>
+
+    <footer class="learning-footer">
+      <span>Andrix Learning</span>
+      <a href="../index.html">Вернуться в Andrix Lab</a>
+    </footer>
+  </body>
+</html>

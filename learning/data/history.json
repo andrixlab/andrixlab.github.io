@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "subject": {
+    "id": "history",
+    "title": "История"
+  },
+  "sections": [
+    {
+      "id": "ancient-rus",
+      "title": "Древняя Русь",
+      "paragraphs": [
+        { "id": "formation-of-rus", "title": "Образование Древнерусского государства", "questionCount": 5 },
+        { "id": "rurikids", "title": "Первые князья династии Рюриковичей", "questionCount": 0 },
+        { "id": "baptism-of-rus", "title": "Крещение Руси", "questionCount": 0 }
+      ]
+    },
+    {
+      "id": "medieval-rus",
+      "title": "Русь в XI–XIII веках",
+      "paragraphs": [
+        { "id": "fragmentation", "title": "Политическая раздробленность Руси", "questionCount": 0 },
+        { "id": "mongol-invasion", "title": "Нашествие Батыя и его последствия", "questionCount": 0 }
+      ]
+    },
+    {
+      "id": "unification-rus",
+      "title": "Объединение русских земель",
+      "paragraphs": [
+        { "id": "rise-of-moscow", "title": "Возвышение Москвы", "questionCount": 0 },
+        { "id": "end-of-orda-rule", "title": "Освобождение от ордынской зависимости", "questionCount": 0 }
+      ]
+    }
+  ]
+}

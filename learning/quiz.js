@@ -1,0 +1,255 @@
+(function () {
+  "use strict";
+
+  const app = document.querySelector("#quiz-app");
+  const params = new URLSearchParams(window.location.search);
+  const paragraphId = params.get("paragraph");
+  let paragraph = null;
+  let allQuestions = [];
+  let attempt = null;
+  let currentIndex = 0;
+  let notice = "";
+
+  const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
+  const getQuestion = () => attempt?.questions[currentIndex];
+  const save = () => {
+    if (!AndrixProgress.saveAttempt(attempt)) notice = "Браузер не разрешил сохранить попытку. Оставьте эту вкладку открытой.";
+  };
+
+  function makeAttempt(questions, source = "full", selectedIds = null, requestedCount = questions.length) {
+    const selected = selectedIds ? questions.filter((question) => selectedIds.includes(question.id)) : questions;
+    const shuffled = AndrixQuizEngine.shuffle(selected).map((question) => ({
+      ...JSON.parse(JSON.stringify(question)),
+      options: AndrixQuizEngine.shuffle(question.options)
+    }));
+    const now = new Date().toISOString();
+    attempt = {
+      id: `attempt-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
+      paragraphId,
+      source,
+      status: "in_progress",
+      startedAt: now,
+      updatedAt: now,
+      finishedAt: null,
+      durationMs: 0,
+      questionLimit: source === "review" ? "mistakes" : requestedCount,
+      order: shuffled.map((question) => question.id),
+      questions: shuffled,
+      answers: {},
+      confirmedQuestionIds: [],
+      selectedAnswers: {},
+      openedAtMs: Date.now()
+    };
+    currentIndex = 0;
+    save();
+    renderQuestion();
+  }
+
+  function startAttempt(count) {
+    try {
+      const questions = AndrixQuizEngine.buildAttempt(allQuestions, paragraphId, count);
+      if (!questions.length) {
+        notice = "Для этого параграфа демонстрационные вопросы пока не добавлены.";
+        renderIntro();
+        return;
+      }
+      makeAttempt(questions, "full", null, count);
+    } catch (error) {
+      notice = error.message;
+      renderIntro();
+    }
+  }
+
+  function renderIntro() {
+    const available = allQuestions.filter((question) => question.paragraphId === paragraphId).length;
+    const incomplete = AndrixProgress.latestIncomplete(paragraphId);
+    app.innerHTML = `
+      <section class="quiz-intro">
+        <p class="eyebrow">${escapeHtml(paragraph.sectionTitle)} · История</p>
+        <h1>${escapeHtml(paragraph.title)}</h1>
+        <p class="intro-copy">Демонстрационный набор: ${available} вопросов. Выберите объём попытки.</p>
+        ${notice ? `<p class="notice" role="status">${escapeHtml(notice)}</p>` : ""}
+        ${incomplete ? `<div class="resume-panel"><div><strong>Есть незавершённая попытка</strong><p>${incomplete.confirmedQuestionIds.length} из ${incomplete.questions.length} ответов подтверждено</p></div><button class="primary-button" id="resume-attempt" type="button">Продолжить</button></div>` : ""}
+        <fieldset class="count-picker"><legend>Количество вопросов</legend>
+          <label><input type="radio" name="question-count" value="5" checked><span>5</span></label>
+          <label><input type="radio" name="question-count" value="10"><span>10</span></label>
+          <label><input type="radio" name="question-count" value="15"><span>15</span></label>
+          <label><input type="radio" name="question-count" value="all"><span>Все</span></label>
+        </fieldset>
+        <button class="primary-button start-button" id="start-attempt" type="button">Начать тест</button>
+      </section>`;
+    app.querySelector("#start-attempt").addEventListener("click", () => {
+      const count = app.querySelector('input[name="question-count"]:checked').value;
+      startAttempt(count === "all" ? "all" : Number(count));
+    });
+    app.querySelector("#resume-attempt")?.addEventListener("click", () => resumeAttempt(incomplete.id));
+  }
+
+  function resumeAttempt(id) {
+    attempt = AndrixProgress.findAttempt(id);
+    if (!attempt || attempt.status !== "in_progress") return renderIntro();
+    attempt.openedAtMs = Date.now();
+    currentIndex = Math.min(attempt.currentIndex || 0, attempt.questions.length - 1);
+    renderQuestion();
+  }
+
+  function renderQuestion() {
+    if (!attempt || attempt.status !== "in_progress") return renderIntro();
+    const question = getQuestion();
+    if (!question) return renderIntro();
+    const answeredCount = attempt.confirmedQuestionIds.length;
+    const selected = attempt.selectedAnswers[question.id] || [];
+    const isMulti = question.type === "multiple_choice";
+    const kindLabel = { single_choice: "Один ответ", multiple_choice: "Несколько ответов", true_false: "Верно или неверно" }[question.type];
+    app.innerHTML = `
+      <section class="question-view">
+        <div class="quiz-progress-row"><span>Вопрос ${currentIndex + 1} из ${attempt.questions.length}</span><span>${answeredCount} отвечено</span></div>
+        <div class="progress-track" role="progressbar" aria-label="Прогресс теста" aria-valuemin="0" aria-valuemax="${attempt.questions.length}" aria-valuenow="${answeredCount}"><span style="width:${Math.round((answeredCount / attempt.questions.length) * 100)}%"></span></div>
+        <p class="question-kind">${kindLabel}${isMulti ? " · отметьте все подходящие" : ""}</p>
+        <h1 class="question-title">${escapeHtml(question.text)}</h1>
+        <div class="option-list">${question.options.map((option) => `
+          <label class="option-card ${selected.includes(option.id) ? "is-selected" : ""}">
+            <input type="${isMulti ? "checkbox" : "radio"}" name="answer" value="${escapeHtml(option.id)}" ${selected.includes(option.id) ? "checked" : ""}>
+            <span>${escapeHtml(option.text)}</span>
+          </label>`).join("")}</div>
+        ${attempt.confirmedQuestionIds.includes(question.id) ? '<p class="answer-saved">Ответ сохранён. Его можно изменить до завершения теста.</p>' : ""}
+        ${notice ? `<p class="notice" role="status">${escapeHtml(notice)}</p>` : ""}
+        <div class="question-actions">
+          <button class="secondary-button" id="previous-question" type="button" ${currentIndex === 0 ? "disabled" : ""}>← Назад</button>
+          <button class="secondary-button" id="skip-question" type="button">Пропустить</button>
+          <button class="primary-button" id="confirm-answer" type="button" ${selected.length ? "" : "disabled"}>Подтвердить</button>
+          <button class="secondary-button" id="next-question" type="button">Далее →</button>
+        </div>
+        <nav class="question-nav" aria-label="Переход к вопросу">${attempt.questions.map((item, index) => `<button type="button" data-question-index="${index}" class="question-dot ${index === currentIndex ? "is-current" : ""} ${attempt.confirmedQuestionIds.includes(item.id) ? "is-answered" : ""}" aria-label="Вопрос ${index + 1}" aria-current="${index === currentIndex ? "step" : "false"}">${index + 1}</button>`).join("")}</nav>
+        <button class="finish-link" id="finish-test" type="button">Завершить тест</button>
+      </section>`;
+
+    app.querySelectorAll('input[name="answer"]').forEach((input) => input.addEventListener("change", () => {
+      if (input.type === "radio") attempt.selectedAnswers[question.id] = [input.value];
+      else {
+        const values = [...app.querySelectorAll('input[name="answer"]:checked')].map((item) => item.value);
+        attempt.selectedAnswers[question.id] = values;
+      }
+      attempt.currentIndex = currentIndex;
+      attempt.updatedAt = new Date().toISOString();
+      save();
+      renderQuestion();
+    }));
+    app.querySelector("#confirm-answer").addEventListener("click", () => {
+      const answer = attempt.selectedAnswers[question.id] || [];
+      if (!answer.length) return;
+      attempt.answers[question.id] = [...answer];
+      if (!attempt.confirmedQuestionIds.includes(question.id)) attempt.confirmedQuestionIds.push(question.id);
+      notice = "";
+      if (currentIndex < attempt.questions.length - 1) currentIndex += 1;
+      attempt.currentIndex = currentIndex;
+      attempt.updatedAt = new Date().toISOString();
+      save();
+      renderQuestion();
+    });
+    app.querySelector("#previous-question").addEventListener("click", () => moveTo(currentIndex - 1));
+    app.querySelector("#next-question").addEventListener("click", () => moveTo(currentIndex + 1));
+    app.querySelector("#skip-question").addEventListener("click", skipCurrentQuestion);
+    app.querySelectorAll("[data-question-index]").forEach((button) => button.addEventListener("click", () => moveTo(Number(button.dataset.questionIndex))));
+    app.querySelector("#finish-test").addEventListener("click", confirmFinish);
+  }
+
+  function moveTo(index) {
+    if (index < 0 || index >= attempt.questions.length) return;
+    currentIndex = index;
+    attempt.currentIndex = index;
+    attempt.updatedAt = new Date().toISOString();
+    save();
+    renderQuestion();
+  }
+
+  function skipCurrentQuestion() {
+    const question = getQuestion();
+    delete attempt.answers[question.id];
+    delete attempt.selectedAnswers[question.id];
+    attempt.confirmedQuestionIds = attempt.confirmedQuestionIds.filter((id) => id !== question.id);
+    attempt.updatedAt = new Date().toISOString();
+    save();
+    if (currentIndex < attempt.questions.length - 1) moveTo(currentIndex + 1);
+    else confirmFinish();
+  }
+
+  function confirmFinish() {
+    const answered = attempt.confirmedQuestionIds.length;
+    const skipped = attempt.questions.length - answered;
+    if (window.confirm(`Завершить тест?\nОтвечено: ${answered}\nПропущено: ${skipped}`)) finishAttempt();
+  }
+
+  function finishAttempt() {
+    const now = Date.now();
+    attempt.durationMs += Math.max(0, now - (attempt.openedAtMs || now));
+    attempt.status = "completed";
+    attempt.finishedAt = new Date(now).toISOString();
+    attempt.updatedAt = attempt.finishedAt;
+    attempt.currentIndex = currentIndex;
+    save();
+    renderResults();
+  }
+
+  function formatDuration(milliseconds) {
+    const seconds = Math.floor(milliseconds / 1000);
+    const minutes = Math.floor(seconds / 60);
+    return minutes ? `${minutes} мин ${seconds % 60} сек` : `${seconds} сек`;
+  }
+
+  function renderResults() {
+    const result = AndrixQuizEngine.calculateResult(attempt);
+    const formatted = result.review.map(({ question, answer, correct }, index) => {
+      const answerLabels = (ids) => ids.map((id) => question.options.find((option) => option.id === id)?.text || id).join(", ") || "Пропущен";
+      return `<article class="review-card ${correct ? "review-correct" : "review-incorrect"}">
+        <p class="review-number">Вопрос ${index + 1} · ${correct ? "Верно" : answer.length ? "Неверно" : "Пропущен"}</p>
+        <h2>${escapeHtml(question.text)}</h2>
+        <p><strong>Ваш ответ:</strong> ${escapeHtml(answerLabels(answer))}</p>
+        <p><strong>Правильный ответ:</strong> ${escapeHtml(answerLabels(question.correctOptionIds))}</p>
+        <p class="explanation">${escapeHtml(question.explanation || "Пояснение пока не добавлено.")}</p>
+      </article>`;
+    }).join("");
+    app.innerHTML = `
+      <section class="results-view">
+        <p class="eyebrow">Результат · ${escapeHtml(paragraph.title)}</p>
+        <h1>${result.percent}%</h1>
+        <p class="result-subtitle">Правильных ответов</p>
+        <div class="result-stats"><div><strong>${result.correct}</strong><span>правильно</span></div><div><strong>${result.incorrect}</strong><span>неправильно</span></div><div><strong>${result.skipped}</strong><span>пропущено</span></div><div><strong>${escapeHtml(formatDuration(attempt.durationMs))}</strong><span>затрачено</span></div></div>
+        <div class="result-actions"><button id="repeat-test" class="primary-button" type="button">Повторить тест</button><button id="review-mistakes" class="secondary-button" type="button" ${result.incorrect + result.skipped ? "" : "disabled"}>Работа над ошибками</button><a class="secondary-button" href="./index.html#paragraph-${encodeURIComponent(paragraphId)}">Вернуться к параграфу</a></div>
+        <h2 class="review-heading">Разбор вопросов</h2>
+        <div class="review-list">${formatted}</div>
+      </section>`;
+    app.querySelector("#repeat-test").addEventListener("click", () => {
+      if (attempt.source === "review") makeAttempt(attempt.questions, "review");
+      else startAttempt(attempt.questionLimit);
+    });
+    app.querySelector("#review-mistakes").addEventListener("click", () => {
+      const mistakes = result.review.filter((item) => !item.correct).map((item) => item.question.id);
+      makeAttempt(attempt.questions, "review", mistakes);
+    });
+  }
+
+  async function init() {
+    if (!paragraphId) {
+      app.innerHTML = '<p class="empty-state">Не указан параграф. <a href="./index.html">Открыть каталог</a>.</p>';
+      return;
+    }
+    try {
+      const [catalogResponse, questionsResponse] = await Promise.all([fetch("./data/history.json"), fetch("./data/questions.json")]);
+      if (!catalogResponse.ok || !questionsResponse.ok) throw new Error("Не удалось загрузить данные каталога.");
+      const [catalog, questionData] = await Promise.all([catalogResponse.json(), questionsResponse.json()]);
+      for (const section of catalog.sections) {
+        const match = section.paragraphs.find((item) => item.id === paragraphId);
+        if (match) paragraph = { ...match, sectionTitle: section.title };
+      }
+      if (!paragraph) throw new Error("Параграф не найден в каталоге.");
+      allQuestions = questionData.questions.filter((question) => question.paragraphId === paragraphId);
+      if (new Set(allQuestions.map((question) => question.id)).size !== allQuestions.length) throw new Error("В JSON найдены повторяющиеся ID вопросов.");
+      renderIntro();
+    } catch (error) {
+      app.innerHTML = `<p class="notice" role="alert">${escapeHtml(error.message)} <a href="./index.html">Вернуться в каталог</a>.</p>`;
+    }
+  }
+
+  init();
+})();
