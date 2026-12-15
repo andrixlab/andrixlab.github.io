@@ -10092,7 +10092,7 @@
       "category": "knowledge"
     },
     {
-      "id": "greek-daily-life-052",
+      "id": "greek-daily-life-065",
       "paragraphId": "greek-daily-life",
       "type": "single_choice",
       "text": "Какое исключение в образовании девочек отмечено в параграфе?",
@@ -10121,7 +10121,7 @@
       "category": "knowledge"
     },
     {
-      "id": "greek-daily-life-053",
+      "id": "greek-daily-life-066",
       "paragraphId": "greek-daily-life",
       "type": "true_false",
       "text": "В Древней Греции школы для мальчиков были частными, а за обучение платили семьи.",
@@ -10893,7 +10893,7 @@
       "category": "knowledge"
     },
     {
-      "id": "greek-culture-051",
+      "id": "greek-culture-067",
       "paragraphId": "greek-culture",
       "type": "single_choice",
       "text": "Кто руководил строительством Парфенона?",
@@ -17094,7 +17094,7 @@
       "category": "knowledge"
     },
     {
-      "id": "greek-colonization-037",
+      "id": "greek-colonization-040",
       "paragraphId": "greek-colonization",
       "type": "single_choice",
       "text": "Почему переселенцы брали с собой священный огонь с родных алтарей?",
@@ -17123,7 +17123,7 @@
       "category": "analysis"
     },
     {
-      "id": "greek-colonization-038",
+      "id": "greek-colonization-041",
       "paragraphId": "greek-colonization",
       "type": "single_choice",
       "text": "Как распределяли землю после выбора места для новой греческой колонии?",
@@ -17210,7 +17210,7 @@
       "category": "analysis"
     },
     {
-      "id": "homer-poems-038",
+      "id": "homer-poems-040",
       "paragraphId": "homer-poems",
       "type": "single_choice",
       "text": "В рассказе о Троянском коне троянцы сами ввозят его в город, поверив, что это дар Афине. Какую роль в падении Трои сыграла хитрость Одиссея?",
@@ -17239,7 +17239,7 @@
       "category": "analysis"
     },
     {
-      "id": "homer-poems-039",
+      "id": "homer-poems-041",
       "paragraphId": "homer-poems",
       "type": "single_choice",
       "text": "Почему возвращение Одиссея на Итаку заняло столько времени, хотя Троянская война уже закончилась?",
@@ -17268,7 +17268,7 @@
       "category": "analysis"
     },
     {
-      "id": "greek-polis-037",
+      "id": "greek-polis-039",
       "paragraphId": "greek-polis",
       "type": "single_choice",
       "text": "В описании «тёмных веков» говорится о натуральном хозяйстве и прекращении прежней торговли. Какое изменение стало признаком последующего подъёма Греции?",
@@ -17500,7 +17500,7 @@
       "category": "analysis"
     },
     {
-      "id": "homer-poems-038",
+      "id": "homer-poems-042",
       "paragraphId": "homer-poems",
       "type": "single_choice",
       "text": "Какое утверждение смешивает события двух поэм Гомера?",
@@ -17529,7 +17529,7 @@
       "category": "analysis"
     },
     {
-      "id": "homer-poems-039",
+      "id": "homer-poems-043",
       "paragraphId": "homer-poems",
       "type": "multiple_choice",
       "text": "Какие положения позволяют отличить исторические свидетельства о микенском мире от литературного рассказа о Троянской войне? Выберите все верные варианты.",
@@ -17559,7 +17559,7 @@
       "category": "analysis"
     },
     {
-      "id": "greek-polis-037",
+      "id": "greek-polis-040",
       "paragraphId": "greek-polis",
       "type": "single_choice",
       "text": "Какой вывод точнее всего раскрывает смысл определения полиса как сообщества граждан, а не просто территории?",
@@ -17619,7 +17619,7 @@
       "category": "analysis"
     },
     {
-      "id": "greek-colonization-037",
+      "id": "greek-colonization-042",
       "paragraphId": "greek-colonization",
       "type": "single_choice",
       "text": "Гражданская клятва жителей Херсонеса требовала не продавать город и не выступать против демократии. Какой вывод наиболее обоснован?",
@@ -17648,7 +17648,7 @@
       "category": "analysis"
     },
     {
-      "id": "greek-colonization-038",
+      "id": "greek-colonization-043",
       "paragraphId": "greek-colonization",
       "type": "multiple_choice",
       "text": "Какие положения верно описывают последствия Великой греческой колонизации? Выберите все верные варианты.",
@@ -18008,7 +18008,7 @@
       "category": "analysis"
     },
     {
-      "id": "greek-culture-051",
+      "id": "greek-culture-068",
       "paragraphId": "greek-culture",
       "type": "multiple_choice",
       "text": "Какие признаки помогают различить чёрнофигурную и краснофигурную вазопись? Выберите все верные варианты.",
@@ -18038,7 +18038,7 @@
       "category": "analysis"
     },
     {
-      "id": "greek-daily-life-052",
+      "id": "greek-daily-life-067",
       "paragraphId": "greek-daily-life",
       "type": "single_choice",
       "text": "Какой вывод о переходе афинского юноши к статусу взрослого гражданина точнее всего соответствует описанию эфебии?",
@@ -18067,7 +18067,7 @@
       "category": "analysis"
     },
     {
-      "id": "greek-daily-life-053",
+      "id": "greek-daily-life-068",
       "paragraphId": "greek-daily-life",
       "type": "multiple_choice",
       "text": "Какие выводы о повседневной жизни и воспитании детей в Афинах подтверждаются учебником? Выберите все верные варианты.",
