@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "assessments": [
+    {
+      "id": "greek-32-34",
+      "title": "Проверочная работа по §§32–34",
+      "sectionTitle": "Древняя Греция",
+      "storageParagraphId": "greek-science",
+      "questionIds": [
+        "greek-science-002", "greek-science-003", "greek-science-007", "greek-science-011", "greek-science-013",
+        "greek-theatre-001", "greek-theatre-005", "greek-theatre-007", "greek-theatre-010", "greek-theatre-012",
+        "olympic-games-001", "olympic-games-004", "olympic-games-005", "olympic-games-010", "olympic-games-012"
+      ]
+    }
+  ]
+}
