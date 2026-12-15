@@ -135,7 +135,9 @@
     const categoryCards = !assessment && !categoryId
       ? Object.entries(categoryTitles).map(([id, title]) => {
           const count = allQuestions.filter((question) => question.category === id).length;
-          const categoryAttempts = AndrixProgress.completedFor(paragraphId)
+          const categorySource = cloudAvailable ? cloudAttempts : AndrixProgress.completedFor(paragraphId);
+          const categoryAttempts = categorySource
+            .filter((item) => item.paragraphId === paragraphId && item.status === "completed")
             .filter((item) => item.categoryId === id)
             .sort((a, b) => new Date(b.finishedAt) - new Date(a.finishedAt));
           const categoryLatest = categoryAttempts[0];
@@ -176,7 +178,7 @@
               <div><strong>${latestResult ? latestResult.percent + "%" : "—"}</strong><span>последний результат</span></div>
               <div><strong>${bestPercent === null ? "—" : bestPercent + "%"}</strong><span>лучший результат</span></div>
             </div>
-            ${latest ? `<p class="intro-last-attempt">Последняя попытка: ${new Date(latest.finishedAt).toLocaleString("ru-RU", { dateStyle: "short", timeStyle: "short" })} · ${latestResult.correct}/${latestResult.total} правильных</p>` : '<p class="intro-last-attempt">Завершённых попыток пока нет на этом устройстве.</p>'}
+            ${latest ? `<p class="intro-last-attempt">Последняя попытка: ${new Date(latest.finishedAt).toLocaleString("ru-RU", { dateStyle: "short", timeStyle: "short" })} · ${latestResult.correct}/${latestResult.total} правильных</p>` : '<p class="intro-last-attempt">Завершённых попыток пока нет.</p>'}
           </section>
         ` : ""}
         ${!assessment && !categoryId ? `
