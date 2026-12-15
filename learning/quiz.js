@@ -132,16 +132,20 @@
     const latestMistakes = latestResult
       ? latestResult.review.filter((item) => !item.correct).map((item) => item.question.id)
       : [];
-    const achievementSource = cloudAvailable ? cloudAttempts : AndrixProgress.completedFor(paragraphId);
+    const achievementSource = cloudAvailable ? cloudAttempts : AndrixProgress.readProgress().attempts;
+    const fullTestAttempts = achievementSource.filter((item) =>
+      item.status === "completed" && !item.categoryId && item.source !== "review"
+    );
     const exploredCategories = Object.keys(categoryTitles).filter((id) =>
-      achievementSource.some((item) => item.paragraphId === paragraphId &&
-        item.status === "completed" && item.categoryId === id)
+      achievementSource.some((item) =>
+        item.status === "completed" && item.categoryId === id && item.source !== "review"
+      )
     ).length;
     const achievements = [
-      { id: "first-steps", title: "Первый шаг", description: "Завершён первый полный тест", earned: completedAttempts.length >= 1 },
-      { id: "laurel-star", title: "Лавровая звезда", description: "Набрано 100% в полном тесте", earned: bestPercent === 100 },
+      { id: "first-steps", title: "Первый шаг", description: "Завершён первый полный тест", earned: fullTestAttempts.length >= 1 },
+      { id: "laurel-star", title: "Лавровая звезда", description: "Набрано 100% в полном тесте", earned: fullTestAttempts.some((item) => AndrixQuizEngine.calculateResult(item).percent === 100) },
       { id: "historian", title: "Юный историк", description: "Изучены три категории", earned: exploredCategories >= 3 },
-      { id: "patient-scholar", title: "Упорный исследователь", description: "Пройдено пять полных тестов", earned: completedAttempts.length >= 5 }
+      { id: "patient-scholar", title: "Упорный исследователь", description: "Пройдено пять полных тестов", earned: fullTestAttempts.length >= 5 }
     ];
     const categoryCards = !assessment && !categoryId
       ? Object.entries(categoryTitles).map(([id, title]) => {
