@@ -2006,38 +2006,6 @@
       "category": "knowledge"
     },
     {
-      "id": "greek-science-012",
-      "paragraphId": "greek-science",
-      "type": "multiple_choice",
-      "text": "Какие области знания развивались в Древней Греции согласно параграфу?",
-      "options": [
-        {
-          "id": "a",
-          "text": "История"
-        },
-        {
-          "id": "b",
-          "text": "Медицина"
-        },
-        {
-          "id": "c",
-          "text": "Логика"
-        },
-        {
-          "id": "d",
-          "text": "Философия"
-        }
-      ],
-      "correctOptionIds": [
-        "d",
-        "a",
-        "b",
-        "c"
-      ],
-      "explanation": "Параграф рассматривает философию, историю, медицину и логику.",
-      "category": "knowledge"
-    },
-    {
       "id": "greek-science-013",
       "paragraphId": "greek-science",
       "type": "single_choice",
@@ -2085,35 +2053,6 @@
         "a"
       ],
       "explanation": "Аристотель учился у Платона и развивал способы доказательства.",
-      "category": "knowledge"
-    },
-    {
-      "id": "greek-science-015",
-      "paragraphId": "greek-science",
-      "type": "single_choice",
-      "text": "Какое значение имело стремление греческих мыслителей искать причины явлений?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Оно остановило развитие образования"
-        },
-        {
-          "id": "b",
-          "text": "Оно заменило все ремёсла философией"
-        },
-        {
-          "id": "c",
-          "text": "Оно способствовало развитию рационального исследования и наук"
-        },
-        {
-          "id": "d",
-          "text": "Оно полностью отменило религиозные верования"
-        }
-      ],
-      "correctOptionIds": [
-        "c"
-      ],
-      "explanation": "Поиск объяснений и доказательств способствовал развитию философии и научного знания.",
       "category": "knowledge"
     },
     {
@@ -2378,35 +2317,6 @@
         "d"
       ],
       "explanation": "Первая фраза труда Аристотеля «Метафизика» приведена в параграфе.",
-      "category": "knowledge"
-    },
-    {
-      "id": "greek-science-027",
-      "paragraphId": "greek-science",
-      "type": "single_choice",
-      "text": "Кто первым попытался изложить исторические события и был назван «отцом истории»?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Геродот"
-        },
-        {
-          "id": "b",
-          "text": "Фукидид"
-        },
-        {
-          "id": "c",
-          "text": "Сократ"
-        },
-        {
-          "id": "d",
-          "text": "Гиппократ"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Геродот заложил основы исторического исследования и получил прозвище «отец истории».",
       "category": "knowledge"
     },
     {
@@ -2922,35 +2832,6 @@
       "category": "chronology"
     },
     {
-      "id": "greek-science-046",
-      "paragraphId": "greek-science",
-      "type": "single_choice",
-      "text": "Почему деятельность Геродота считают важной для становления истории как науки?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Он занимался только описанием природы"
-        },
-        {
-          "id": "b",
-          "text": "Он создавал законы для греческих полисов"
-        },
-        {
-          "id": "c",
-          "text": "Он собирал свидетельства прошлого и пытался изложить исторические события"
-        },
-        {
-          "id": "d",
-          "text": "Он заменил исторические исследования мифами"
-        }
-      ],
-      "correctOptionIds": [
-        "c"
-      ],
-      "explanation": "Геродот заложил основы исторического исследования, собирая свидетельства и описывая события.",
-      "category": "analysis"
-    },
-    {
       "id": "greek-science-047",
       "paragraphId": "greek-science",
       "type": "single_choice",
@@ -3065,64 +2946,6 @@
       ],
       "explanation": "Итоги параграфа называют философию, историю и научную медицину.",
       "category": "analysis"
-    },
-    {
-      "id": "greek-science-051",
-      "paragraphId": "greek-science",
-      "type": "single_choice",
-      "text": "Какое различие между Геродотом и Фукидидом подчёркивает учебник?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Геродот занимался медициной, а Фукидид — математикой"
-        },
-        {
-          "id": "b",
-          "text": "Фукидид писал мифы, а Геродот создавал философские диалоги"
-        },
-        {
-          "id": "c",
-          "text": "Оба объясняли все события исключительно волей богов"
-        },
-        {
-          "id": "d",
-          "text": "Геродот опирался в том числе на устные рассказы, а Фукидид стремился отбирать наиболее достоверные свидетельства и объяснять события без вмешательства богов"
-        }
-      ],
-      "correctOptionIds": [
-        "d"
-      ],
-      "explanation": "Учебник сопоставляет методы историков: Геродот собирал рассказы и впечатления, Фукидид критически отбирал свидетельства и избегал сверхъестественных объяснений.",
-      "category": "analysis"
-    },
-    {
-      "id": "greek-science-052",
-      "paragraphId": "greek-science",
-      "type": "single_choice",
-      "text": "Какую надпись на храме Аполлона в Дельфах связывали с философией Сократа?",
-      "options": [
-        {
-          "id": "a",
-          "text": "«Познай самого себя»"
-        },
-        {
-          "id": "b",
-          "text": "«Побеждай врагов»"
-        },
-        {
-          "id": "c",
-          "text": "«Сила в богатстве»"
-        },
-        {
-          "id": "d",
-          "text": "«Знай своё место»"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Надпись «Познай самого себя» стала девизом Сократа.",
-      "category": "knowledge"
     },
     {
       "id": "greek-science-053",
@@ -3241,35 +3064,6 @@
       ],
       "explanation": "Аристотель отличает граждан от простых жителей и связывает демократию со свободой и участием в управлении.",
       "category": "analysis"
-    },
-    {
-      "id": "greek-science-057",
-      "paragraphId": "greek-science",
-      "type": "single_choice",
-      "text": "Какое событие относится к более раннему времени?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Открытие медицинских школ в греческих полисах с VI века до н. э."
-        },
-        {
-          "id": "b",
-          "text": "Жизнь Сократа в середине V века до н. э."
-        },
-        {
-          "id": "c",
-          "text": "Жизнь Гиппократа в 460–370 годах до н. э."
-        },
-        {
-          "id": "d",
-          "text": "Деятельность Аристотеля в IV веке до н. э."
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Медицинские школы открывались с VI века до н. э., то есть раньше указанных периодов жизни мыслителей и врача.",
-      "category": "chronology"
     },
     {
       "id": "greek-theatre-001",
@@ -7190,35 +6984,6 @@
       "category": "knowledge"
     },
     {
-      "id": "greek-culture-006",
-      "paragraphId": "greek-culture",
-      "type": "single_choice",
-      "text": "Как назывался архитектурный элемент в виде треугольного пространства над фасадом храма?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Портик"
-        },
-        {
-          "id": "b",
-          "text": "Фронтон"
-        },
-        {
-          "id": "c",
-          "text": "Мегарон"
-        },
-        {
-          "id": "d",
-          "text": "Орхестра"
-        }
-      ],
-      "correctOptionIds": [
-        "b"
-      ],
-      "explanation": "Фронтон украшал пространство между двускатной крышей и карнизом.",
-      "category": "terms"
-    },
-    {
       "id": "greek-culture-007",
       "paragraphId": "greek-culture",
       "type": "single_choice",
@@ -7326,64 +7091,6 @@
       ],
       "explanation": "Пропилеи были монументальными воротами, через которые входили на Акрополь.",
       "category": "knowledge"
-    },
-    {
-      "id": "greek-daily-life-006",
-      "paragraphId": "greek-daily-life",
-      "type": "single_choice",
-      "text": "Как называлась школа физического воспитания и борьбы?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Палестра"
-        },
-        {
-          "id": "b",
-          "text": "Гимнасий"
-        },
-        {
-          "id": "c",
-          "text": "Агора"
-        },
-        {
-          "id": "d",
-          "text": "Гелиэя"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Палестра была местом занятий борьбой и гимнастикой.",
-      "category": "terms"
-    },
-    {
-      "id": "greek-daily-life-007",
-      "paragraphId": "greek-daily-life",
-      "type": "single_choice",
-      "text": "С какого возраста мальчики обычно начинали обучение в школе?",
-      "options": [
-        {
-          "id": "a",
-          "text": "С пяти лет"
-        },
-        {
-          "id": "b",
-          "text": "С семи лет"
-        },
-        {
-          "id": "c",
-          "text": "С десяти лет"
-        },
-        {
-          "id": "d",
-          "text": "С двенадцати лет"
-        }
-      ],
-      "correctOptionIds": [
-        "b"
-      ],
-      "explanation": "В учебнике указано, что обучение в школе начиналось с семи лет.",
-      "category": "chronology"
     },
     {
       "id": "greek-daily-life-008",
@@ -8926,56 +8633,6 @@
       "category": "terms"
     },
     {
-      "id": "greek-culture-014",
-      "paragraphId": "greek-culture",
-      "type": "true_false",
-      "text": "В краснофигурной росписи фон сосуда покрывали чёрным, а фигуры оставляли цвета глины.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Верно"
-        },
-        {
-          "id": "b",
-          "text": "Неверно"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Это отличительный принцип краснофигурной техники.",
-      "category": "knowledge"
-    },
-    {
-      "id": "greek-culture-015",
-      "paragraphId": "greek-culture",
-      "type": "single_choice",
-      "text": "Почему образ Афины на Акрополе был важен для афинян?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Он символизировал отказ от религии"
-        },
-        {
-          "id": "b",
-          "text": "Он прославлял персидского царя"
-        },
-        {
-          "id": "c",
-          "text": "Он подчёркивал покровительство богини и защиту города"
-        },
-        {
-          "id": "d",
-          "text": "Он был посвящён морской торговле"
-        }
-      ],
-      "correctOptionIds": [
-        "c"
-      ],
-      "explanation": "Афина считалась покровительницей города и символом его защиты.",
-      "category": "knowledge"
-    },
-    {
       "id": "greek-daily-life-011",
       "paragraphId": "greek-daily-life",
       "type": "single_choice",
@@ -9005,37 +8662,6 @@
       "category": "analysis"
     },
     {
-      "id": "greek-daily-life-012",
-      "paragraphId": "greek-daily-life",
-      "type": "multiple_choice",
-      "text": "Какие занятия входили в обучение афинских мальчиков?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Чтение и письмо"
-        },
-        {
-          "id": "b",
-          "text": "Арифметика"
-        },
-        {
-          "id": "c",
-          "text": "Музыка и декламация"
-        },
-        {
-          "id": "d",
-          "text": "Только земледелие"
-        }
-      ],
-      "correctOptionIds": [
-        "a",
-        "b",
-        "c"
-      ],
-      "explanation": "Школьная программа включала грамоту, счёт и музыкальное образование.",
-      "category": "knowledge"
-    },
-    {
       "id": "greek-daily-life-013",
       "paragraphId": "greek-daily-life",
       "type": "single_choice",
@@ -9063,27 +8689,6 @@
       ],
       "explanation": "В учебнике палестра описана как школа борьбы и гимнастики, гимнасий — как специальное учреждение для упражнений.",
       "category": "analysis"
-    },
-    {
-      "id": "greek-daily-life-014",
-      "paragraphId": "greek-daily-life",
-      "type": "true_false",
-      "text": "Афинские эфебы проходили спортивную и военную подготовку после достижения 18 лет.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Верно"
-        },
-        {
-          "id": "b",
-          "text": "Неверно"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Эфебия включала физические упражнения и военное обучение.",
-      "category": "knowledge"
     },
     {
       "id": "greek-daily-life-015",
@@ -10339,35 +9944,6 @@
       "category": "knowledge"
     },
     {
-      "id": "greek-daily-life-043",
-      "paragraphId": "greek-daily-life",
-      "type": "single_choice",
-      "text": "Кто содержал гимнасии?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Семьи учеников"
-        },
-        {
-          "id": "b",
-          "text": "Государство"
-        },
-        {
-          "id": "c",
-          "text": "Частные торговцы"
-        },
-        {
-          "id": "d",
-          "text": "Жрецы Олимпии"
-        }
-      ],
-      "correctOptionIds": [
-        "b"
-      ],
-      "explanation": "Гимнасии содержало государство.",
-      "category": "knowledge"
-    },
-    {
       "id": "greek-daily-life-044",
       "paragraphId": "greek-daily-life",
       "type": "single_choice",
@@ -10424,35 +10000,6 @@
       ],
       "explanation": "Учителей могли наказать и даже предать суду.",
       "category": "knowledge"
-    },
-    {
-      "id": "greek-daily-life-046",
-      "paragraphId": "greek-daily-life",
-      "type": "single_choice",
-      "text": "В каком возрасте афинские юноши достигали совершеннолетия и могли стать полноправными гражданами?",
-      "options": [
-        {
-          "id": "a",
-          "text": "В 18 лет"
-        },
-        {
-          "id": "b",
-          "text": "В 12 лет"
-        },
-        {
-          "id": "c",
-          "text": "В 16 лет"
-        },
-        {
-          "id": "d",
-          "text": "В 20 лет"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "В тексте указано, что совершеннолетия юноши достигали в 18 лет.",
-      "category": "chronology"
     },
     {
       "id": "greek-daily-life-047",
@@ -10545,64 +10092,6 @@
       "category": "knowledge"
     },
     {
-      "id": "greek-daily-life-050",
-      "paragraphId": "greek-daily-life",
-      "type": "single_choice",
-      "text": "Сколько продолжалась эфебия?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Один год"
-        },
-        {
-          "id": "b",
-          "text": "Три года"
-        },
-        {
-          "id": "c",
-          "text": "Пять лет"
-        },
-        {
-          "id": "d",
-          "text": "Два года"
-        }
-      ],
-      "correctOptionIds": [
-        "d"
-      ],
-      "explanation": "Эфебия — подготовка эфебов — продолжалась два года.",
-      "category": "chronology"
-    },
-    {
-      "id": "greek-daily-life-051",
-      "paragraphId": "greek-daily-life",
-      "type": "single_choice",
-      "text": "Что делали эфебы после первого года занятий и получения оружия?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Отправлялись охранять границы государства"
-        },
-        {
-          "id": "b",
-          "text": "Становились членами совета полиса"
-        },
-        {
-          "id": "c",
-          "text": "Начинали преподавать в частной школе"
-        },
-        {
-          "id": "d",
-          "text": "Участвовали в Олимпийских играх"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "После первого года эфебы несли службу по охране границ в течение второго года.",
-      "category": "knowledge"
-    },
-    {
       "id": "greek-daily-life-052",
       "paragraphId": "greek-daily-life",
       "type": "single_choice",
@@ -10674,27 +10163,6 @@
       "category": "knowledge"
     },
     {
-      "id": "greek-daily-life-055",
-      "paragraphId": "greek-daily-life",
-      "type": "true_false",
-      "text": "Гимнасии были платными частными школами, которые содержали родители учеников.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Верно"
-        },
-        {
-          "id": "false",
-          "text": "Неверно"
-        }
-      ],
-      "correctOptionIds": [
-        "false"
-      ],
-      "explanation": "Гимнасии были бесплатными учреждениями, которые содержало государство.",
-      "category": "knowledge"
-    },
-    {
       "id": "greek-daily-life-056",
       "paragraphId": "greek-daily-life",
       "type": "single_choice",
@@ -10722,64 +10190,6 @@
       ],
       "explanation": "Параграф описывает разделение занятий: хозяйственные обязанности женщин и внешние, общественные дела мужчин.",
       "category": "analysis"
-    },
-    {
-      "id": "greek-culture-019",
-      "paragraphId": "greek-culture",
-      "type": "single_choice",
-      "text": "В какие века культура Древней Греции стала образцом для подражания на многие тысячелетия?",
-      "options": [
-        {
-          "id": "a",
-          "text": "X–IX века до н. э."
-        },
-        {
-          "id": "b",
-          "text": "II–I века до н. э."
-        },
-        {
-          "id": "c",
-          "text": "V–IV века до н. э."
-        },
-        {
-          "id": "d",
-          "text": "I–II века н. э."
-        }
-      ],
-      "correctOptionIds": [
-        "c"
-      ],
-      "explanation": "В параграфе сказано, что культура Древней Греции V–IV веков до н. э. стала эталоном и образцом для подражания.",
-      "category": "chronology"
-    },
-    {
-      "id": "greek-culture-020",
-      "paragraphId": "greek-culture",
-      "type": "single_choice",
-      "text": "Как называется период расцвета древнегреческой культуры?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Эпоха эллинизма"
-        },
-        {
-          "id": "b",
-          "text": "Гомеровская эпоха"
-        },
-        {
-          "id": "c",
-          "text": "Эпоха архаики"
-        },
-        {
-          "id": "d",
-          "text": "Эпоха классики"
-        }
-      ],
-      "correctOptionIds": [
-        "d"
-      ],
-      "explanation": "Время расцвета древнегреческой культуры в параграфе названо эпохой классики.",
-      "category": "terms"
     },
     {
       "id": "greek-culture-021",
@@ -10987,37 +10397,6 @@
       "category": "knowledge"
     },
     {
-      "id": "greek-culture-028",
-      "paragraphId": "greek-culture",
-      "type": "multiple_choice",
-      "text": "Из каких материалов могли выполнять древнегреческие скульптуры, согласно параграфу?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Дерева"
-        },
-        {
-          "id": "b",
-          "text": "Мрамора"
-        },
-        {
-          "id": "c",
-          "text": "Металла"
-        },
-        {
-          "id": "d",
-          "text": "Стекла"
-        }
-      ],
-      "correctOptionIds": [
-        "a",
-        "b",
-        "c"
-      ],
-      "explanation": "Учебник называет дерево, мрамор и металл.",
-      "category": "knowledge"
-    },
-    {
       "id": "greek-culture-029",
       "paragraphId": "greek-culture",
       "type": "single_choice",
@@ -11044,64 +10423,6 @@
         "c"
       ],
       "explanation": "Скульптуры обычно раскрашивали, придавая им оттенок человеческой кожи; иногда облачали в дорогие одежды и вставляли в глаза драгоценные камни.",
-      "category": "knowledge"
-    },
-    {
-      "id": "greek-culture-031",
-      "paragraphId": "greek-culture",
-      "type": "single_choice",
-      "text": "Кто создал «Афродиту Книдскую»?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Поликлет"
-        },
-        {
-          "id": "b",
-          "text": "Фидий"
-        },
-        {
-          "id": "c",
-          "text": "Зевксис"
-        },
-        {
-          "id": "d",
-          "text": "Пракситель"
-        }
-      ],
-      "correctOptionIds": [
-        "d"
-      ],
-      "explanation": "«Афродита Книдская» названа произведением Праксителя.",
-      "category": "terms"
-    },
-    {
-      "id": "greek-culture-032",
-      "paragraphId": "greek-culture",
-      "type": "single_choice",
-      "text": "Какой вид искусства представлен росписями на вазах?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Древнегреческая живопись"
-        },
-        {
-          "id": "b",
-          "text": "Монументальная мозаика"
-        },
-        {
-          "id": "c",
-          "text": "Фрески на деревянных потолках"
-        },
-        {
-          "id": "d",
-          "text": "Иконопись"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Учебник называет росписи на вазах образцами древнегреческой живописи.",
       "category": "knowledge"
     },
     {
@@ -11339,35 +10660,6 @@
       "category": "knowledge"
     },
     {
-      "id": "greek-culture-041",
-      "paragraphId": "greek-culture",
-      "type": "single_choice",
-      "text": "В каком веке до н. э. Афины стали центром духовной и творческой жизни Эллады?",
-      "options": [
-        {
-          "id": "a",
-          "text": "В V веке до н. э."
-        },
-        {
-          "id": "b",
-          "text": "В VIII веке до н. э."
-        },
-        {
-          "id": "c",
-          "text": "В III веке до н. э."
-        },
-        {
-          "id": "d",
-          "text": "Во II веке н. э."
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Учебник относит расцвет Афин как центра духовной и творческой жизни к V веку до н. э.",
-      "category": "chronology"
-    },
-    {
       "id": "greek-culture-042",
       "paragraphId": "greek-culture",
       "type": "single_choice",
@@ -11601,35 +10893,6 @@
       "category": "knowledge"
     },
     {
-      "id": "greek-culture-050",
-      "paragraphId": "greek-culture",
-      "type": "single_choice",
-      "text": "Что такое кариатиды?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Скульптурные изображения женских фигур, служившие опорой крыши"
-        },
-        {
-          "id": "b",
-          "text": "Каменные ворота Акрополя"
-        },
-        {
-          "id": "c",
-          "text": "Бронзовые щиты афинских воинов"
-        },
-        {
-          "id": "d",
-          "text": "Расписные глиняные сосуды"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Кариатиды — женские скульптурные фигуры, которые служили опорой крыши Эрехтейона.",
-      "category": "terms"
-    },
-    {
       "id": "greek-culture-051",
       "paragraphId": "greek-culture",
       "type": "single_choice",
@@ -11656,35 +10919,6 @@
         "b"
       ],
       "explanation": "В параграфе сказано, что строительством Парфенона руководил архитектор Калликрат.",
-      "category": "knowledge"
-    },
-    {
-      "id": "greek-culture-052",
-      "paragraphId": "greek-culture",
-      "type": "single_choice",
-      "text": "В честь кого был воздвигнут Парфенон?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Бога Зевса"
-        },
-        {
-          "id": "b",
-          "text": "Бога Посейдона"
-        },
-        {
-          "id": "c",
-          "text": "Богини Афины"
-        },
-        {
-          "id": "d",
-          "text": "Бога Диониса"
-        }
-      ],
-      "correctOptionIds": [
-        "c"
-      ],
-      "explanation": "Парфенон был воздвигнут в честь богини Афины.",
       "category": "knowledge"
     },
     {
@@ -11804,69 +11038,6 @@
       "category": "chronology"
     },
     {
-      "id": "greek-culture-057",
-      "paragraphId": "greek-culture",
-      "type": "true_false",
-      "text": "В Афинах V века до н. э. работали приглашённые Периклом архитекторы, художники и скульпторы.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Верно"
-        },
-        {
-          "id": "false",
-          "text": "Неверно"
-        }
-      ],
-      "correctOptionIds": [
-        "true"
-      ],
-      "explanation": "Параграф прямо сообщает, что мастера работали в Афинах по приглашению Перикла.",
-      "category": "knowledge"
-    },
-    {
-      "id": "greek-culture-058",
-      "paragraphId": "greek-culture",
-      "type": "true_false",
-      "text": "Дорические колонны в учебнике описаны как более стройные и украшенные завитками, чем ионические.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Верно"
-        },
-        {
-          "id": "false",
-          "text": "Неверно"
-        }
-      ],
-      "correctOptionIds": [
-        "false"
-      ],
-      "explanation": "Это описание относится к ионическим колоннам; дорические были строгими и без украшений.",
-      "category": "knowledge"
-    },
-    {
-      "id": "greek-culture-059",
-      "paragraphId": "greek-culture",
-      "type": "true_false",
-      "text": "При чернофигурной росписи фигуры оставляли красными, а фон покрывали чёрным лаком.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Верно"
-        },
-        {
-          "id": "false",
-          "text": "Неверно"
-        }
-      ],
-      "correctOptionIds": [
-        "false"
-      ],
-      "explanation": "Так описана краснофигурная техника. В чернофигурной фигуры покрывали чёрным, а фон оставался красным.",
-      "category": "knowledge"
-    },
-    {
       "id": "greek-culture-060",
       "paragraphId": "greek-culture",
       "type": "true_false",
@@ -11885,27 +11056,6 @@
         "true"
       ],
       "explanation": "В параграфе сказано, что у стены храма росла олива, которую, по преданию, подарила Афина.",
-      "category": "knowledge"
-    },
-    {
-      "id": "greek-culture-061",
-      "paragraphId": "greek-culture",
-      "type": "true_false",
-      "text": "Все работы на Афинском Акрополе выполняли сами афинские граждане.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Верно"
-        },
-        {
-          "id": "false",
-          "text": "Неверно"
-        }
-      ],
-      "correctOptionIds": [
-        "true"
-      ],
-      "explanation": "В подписи к иллюстрации прямо сказано, что все работы на Акрополе выполняли афинские граждане.",
       "category": "knowledge"
     },
     {
@@ -13130,35 +12280,6 @@
       "category": "knowledge"
     },
     {
-      "id": "greek-culture-062",
-      "paragraphId": "greek-culture",
-      "type": "single_choice",
-      "text": "Какое сооружение служило парадным входом в ансамбль Афинского Акрополя?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Эрехтейон"
-        },
-        {
-          "id": "b",
-          "text": "Парфенон"
-        },
-        {
-          "id": "c",
-          "text": "Храм Ники"
-        },
-        {
-          "id": "d",
-          "text": "Пропилеи"
-        }
-      ],
-      "correctOptionIds": [
-        "d"
-      ],
-      "explanation": "Пропилеи представляли собой монументальные ворота, через которые входили на Акрополь.",
-      "category": "knowledge"
-    },
-    {
       "id": "greek-culture-063",
       "paragraphId": "greek-culture",
       "type": "single_choice",
@@ -13185,35 +12306,6 @@
         "a"
       ],
       "explanation": "Вазы изготавливали из глины; роспись наносили на поверхность сосуда.",
-      "category": "knowledge"
-    },
-    {
-      "id": "greek-daily-life-057",
-      "paragraphId": "greek-daily-life",
-      "type": "single_choice",
-      "text": "Какую функцию выполняли гимнасии помимо физических упражнений?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Служили только рынками для продажи оружия"
-        },
-        {
-          "id": "b",
-          "text": "Использовались исключительно как военные казармы"
-        },
-        {
-          "id": "c",
-          "text": "В них проводили заседания Народного собрания"
-        },
-        {
-          "id": "d",
-          "text": "Были местом общения, где философы и поэты беседовали и учили красиво говорить"
-        }
-      ],
-      "correctOptionIds": [
-        "d"
-      ],
-      "explanation": "В гимнасиях находились помещения для бесед философов и поэтов; желающие могли учиться красиво говорить.",
       "category": "knowledge"
     },
     {
@@ -14925,122 +14017,6 @@
         "d"
       ],
       "explanation": "В Эрехтейоне показывали колодец с солёной водой, который связывали с ударом трезубца Посейдона.",
-      "category": "knowledge"
-    },
-    {
-      "id": "greek-culture-067",
-      "paragraphId": "greek-culture",
-      "type": "single_choice",
-      "text": "Почему Афинский Акрополь задумывался как памятник победе греков над Персидской державой?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Его величие должно было прославить вклад Афин в общую победу и подчеркнуть их превосходство среди полисов"
-        },
-        {
-          "id": "b",
-          "text": "Он строился как крепость для размещения персидского гарнизона"
-        },
-        {
-          "id": "c",
-          "text": "Он должен был заменить все святилища Олимпии"
-        },
-        {
-          "id": "d",
-          "text": "Его сооружали исключительно для торговли с Малой Азией"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Учебник прямо связывает замысел ансамбля с памятью о победе и стремлением Афин затмить другие города Эллады.",
-      "category": "analysis"
-    },
-    {
-      "id": "greek-daily-life-060",
-      "paragraphId": "greek-daily-life",
-      "type": "single_choice",
-      "text": "В эфебской клятве юноша обещает не покидать место в битве и оставить отечество более могущественным. Какое представление о гражданине отражено в этих словах?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Гражданин должен избегать военной службы и общественных дел"
-        },
-        {
-          "id": "b",
-          "text": "Главная обязанность гражданина — накапливать личное богатство"
-        },
-        {
-          "id": "c",
-          "text": "Гражданин обязан защищать полис и заботиться о его будущем"
-        },
-        {
-          "id": "d",
-          "text": "Служба полису считалась делом только иностранных наёмников"
-        }
-      ],
-      "correctOptionIds": [
-        "c"
-      ],
-      "explanation": "Клятва подчёркивает воинский долг, верность полису и ответственность перед будущими поколениями.",
-      "category": "analysis"
-    },
-    {
-      "id": "greek-daily-life-061",
-      "paragraphId": "greek-daily-life",
-      "type": "single_choice",
-      "text": "Почему обучение мальчиков поэмам Гомера имело не только литературное значение?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Поэмы использовали как учебник по геометрии и медицине"
-        },
-        {
-          "id": "b",
-          "text": "Чтение Гомера заменяло физическую подготовку эфебов"
-        },
-        {
-          "id": "c",
-          "text": "Поэмы предназначались только для жрецов и не были частью школьного обучения"
-        },
-        {
-          "id": "d",
-          "text": "Герои поэм служили примерами поведения, а тексты знакомили учеников с языком и представлениями греков"
-        }
-      ],
-      "correctOptionIds": [
-        "d"
-      ],
-      "explanation": "В параграфе подчёркивается, что мальчики учились на примерах героев «Илиады» и «Одиссеи».",
-      "category": "analysis"
-    },
-    {
-      "id": "greek-daily-life-062",
-      "paragraphId": "greek-daily-life",
-      "type": "single_choice",
-      "text": "Что происходило с эфебами после первого года подготовки, когда они демонстрировали владение оружием?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Они получали от государства щит и копьё и отправлялись охранять границы"
-        },
-        {
-          "id": "b",
-          "text": "Они становились членами Совета пятисот"
-        },
-        {
-          "id": "c",
-          "text": "Они начинали преподавать в частных школах"
-        },
-        {
-          "id": "d",
-          "text": "Они получали право занимать должность стратега"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "После демонстрации навыков эфебы получали щит и копьё, а затем несли пограничную службу.",
       "category": "knowledge"
     },
     {
