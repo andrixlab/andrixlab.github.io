@@ -82,22 +82,26 @@ function renderCatalog(query = "") {
       progress.className = "paragraph-cloud-progress";
       const cloud = cloudProgress.get(paragraph.id);
       const localAttempts = getLocalAttempts(paragraph.id);
-      if (cloud && Number(cloud.attempts_count) > 0) {
-        const date = cloud.last_completed_at
-          ? new Date(cloud.last_completed_at).toLocaleDateString("ru-RU")
+      const fullProgress = cloud?.full_test;
+      const localFullAttempts = localAttempts.filter((attempt) =>
+        !attempt.categoryId && attempt.source !== "review"
+      );
+      if (fullProgress?.attempts_count > 0) {
+        const date = fullProgress.last_completed_at
+          ? new Date(fullProgress.last_completed_at).toLocaleDateString("ru-RU")
           : "дата не указана";
-        progress.textContent = `Последний результат: ${cloud.latest_percent ?? 0}% · лучший: ${cloud.best_percent ?? 0}% · попыток: ${cloud.attempts_count} · ${date}`;
+        progress.textContent = `Полный тест: ${fullProgress.latest_percent}% · лучший: ${fullProgress.best_percent}% · попыток: ${fullProgress.attempts_count} · ${date}`;
         progress.classList.add("has-results");
-      } else if (localAttempts.length) {
-        const latest = localAttempts[0];
-        const best = Math.max(...localAttempts.map((attempt) => attempt.result.percent));
-        const date = latest.finishedAt
-          ? new Date(latest.finishedAt).toLocaleDateString("ru-RU")
-          : "дата не указана";
-        progress.textContent = `Последний результат: ${latest.result.percent}% · лучший: ${best}% · попыток на этом устройстве: ${localAttempts.length} · ${date}`;
+      } else if (localFullAttempts.length) {
+        const latest = localFullAttempts[0];
+        const best = Math.max(...localFullAttempts.map((attempt) => attempt.result.percent));
+        progress.textContent = `Полный тест: ${latest.result.percent}% · лучший: ${best}% · локальных попыток: ${localFullAttempts.length}`;
         progress.classList.add("has-results");
       } else if (cloudProgressAvailable) {
-        progress.textContent = "Завершённых попыток пока нет";
+        const categoryCount = Object.values(cloud?.categories || {}).filter((item) => item.attempts_count > 0).length;
+        progress.textContent = categoryCount
+          ? `Полный тест ещё не пройден · проверено категорий: ${categoryCount} из 4`
+          : "Полный тест ещё не пройден";
       } else {
         progress.textContent = "Облачная статистика временно недоступна";
       }
