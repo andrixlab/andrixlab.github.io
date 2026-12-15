@@ -43,6 +43,18 @@
         date.textContent = formatDate(attempt.completed_at);
         const paragraph = document.createElement("td");
         paragraph.textContent = attempt.paragraph_title || attempt.paragraph_id || "—";
+        const mode = document.createElement("td");
+        const categoryNames = {
+          knowledge: "Основные знания",
+          terms: "Термины",
+          chronology: "Даты и хронология",
+          analysis: "Источники и анализ"
+        };
+        mode.textContent = attempt.source === "review"
+          ? "Работа над ошибками"
+          : attempt.category_id
+            ? categoryNames[attempt.category_id] || "Тест категории"
+            : "Полный тест";
         const percent = document.createElement("td");
         percent.textContent = `${attempt.percent ?? 0}%`;
         const correct = document.createElement("td");
@@ -53,7 +65,7 @@
         button.textContent = "Ответы";
         button.addEventListener("click", () => showAttempt(attempt));
         action.append(button);
-        row.append(date, paragraph, percent, correct, action);
+        row.append(date, paragraph, mode, percent, correct, action);
         attemptsBody.append(row);
       });
     } catch (error) {
