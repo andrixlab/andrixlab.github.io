@@ -133,3 +133,10 @@ h1 { margin: 0 0 14px; font-size: clamp(2.5rem, 8vw, 4rem); line-height: 1; }
   color: #80570b;
   font-weight: 800;
 }
+
+/* Learning category navigation */
+.category-nav { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
+.category-link { display: inline-flex; min-height: 34px; align-items: center; padding: 7px 10px; border: 1px solid var(--learning-line); border-radius: 9px; color: var(--learning-muted); background: #fff; font-size: .82rem; font-weight: 650; text-decoration: none; }
+.category-link:hover { border-color: var(--learning-accent); color: var(--learning-accent); }
+.category-link-full { border-color: #cbd7fb; color: var(--learning-accent); background: #f5f7ff; }
+.category-link.is-disabled { opacity: .48; cursor: not-allowed; }

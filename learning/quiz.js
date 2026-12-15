@@ -15,6 +15,13 @@
     ]
   } : null;
   const paragraphId = assessment ? assessment.id : params.get("paragraph");
+  const categoryId = params.get("category");
+  const categoryTitles = {
+    knowledge: "Основные знания",
+    terms: "Термины",
+    chronology: "Даты и хронология",
+    analysis: "Источники и анализ"
+  };
   let paragraph = assessment ? { title: assessment.title, sectionTitle: assessment.sectionTitle } : null;
   let allQuestions = [];
   let attempt = null;
@@ -89,9 +96,12 @@
       <section class="quiz-intro">
         <p class="eyebrow">${escapeHtml(paragraph.sectionTitle)} · История</p>
         <h1>${escapeHtml(paragraph.title)}</h1>
+        ${categoryId ? `<p class="question-kind">${escapeHtml(categoryTitles[categoryId] || "Категория")}</p>` : ""}
         <p class="intro-copy">${assessment
           ? "Проверочная работа."
-          : `Вопросов в банке: ${available}. Тест включает все вопросы параграфа. Порядок вопросов и вариантов ответов перемешивается.`}</p>
+          : categoryId
+            ? `Вопросов в категории: ${available}. Тест включает все вопросы этой категории.`
+            : `Вопросов в банке: ${available}. Тест включает все вопросы параграфа.`} Порядок вопросов и вариантов ответов перемешивается.</p>
         ${notice ? `<p class="notice" role="status">${escapeHtml(notice)}</p>` : ""}
         ${incomplete ? `<div class="resume-panel"><div><strong>Есть незавершённая попытка</strong><p>${incomplete.confirmedQuestionIds.length} из ${incomplete.questions.length} ответов подтверждено</p></div><button class="primary-button" id="resume-attempt" type="button">Продолжить</button></div>` : ""}
 
@@ -117,11 +127,12 @@
     const selected = attempt.selectedAnswers[question.id] || [];
     const isMulti = question.type === "multiple_choice";
     const kindLabel = { single_choice: "Один ответ", multiple_choice: "Несколько ответов", true_false: "Верно или неверно" }[question.type];
+    const categoryLabel = categoryTitles[question.category] || "";
     app.innerHTML = `
       <section class="question-view">
         <div class="quiz-progress-row"><span>Вопрос ${currentIndex + 1} из ${attempt.questions.length}</span><span>${answeredCount} отвечено</span></div>
         <div class="progress-track" role="progressbar" aria-label="Прогресс теста" aria-valuemin="0" aria-valuemax="${attempt.questions.length}" aria-valuenow="${answeredCount}"><span style="width:${Math.round((answeredCount / attempt.questions.length) * 100)}%"></span></div>
-        <p class="question-kind">${kindLabel}${isMulti ? " · отметьте все подходящие" : ""}</p>
+        <p class="question-kind">${categoryLabel ? `${categoryLabel} · ` : ""}${kindLabel}${isMulti ? " · отметьте все подходящие" : ""}</p>
         <h1 class="question-title">${escapeHtml(question.text)}</h1>
         <div class="option-list">${question.options.map((option) => `
           <label class="option-card ${selected.includes(option.id) ? "is-selected" : ""}">
@@ -307,9 +318,11 @@
         }
         if (!paragraph) throw new Error("Параграф не найден в каталоге.");
       }
+      if (categoryId && !categoryTitles[categoryId]) throw new Error("Неизвестная категория вопросов.");
       allQuestions = assessment
         ? questionData.questions.filter((question) => assessment.questionIds.includes(question.id))
-        : questionData.questions.filter((question) => question.paragraphId === paragraphId);
+        : questionData.questions.filter((question) => question.paragraphId === paragraphId &&
+          (!categoryId || question.category === categoryId));
       if (new Set(allQuestions.map((question) => question.id)).size !== allQuestions.length) throw new Error("В JSON найдены повторяющиеся ID вопросов.");
       renderIntro();
     } catch (error) {

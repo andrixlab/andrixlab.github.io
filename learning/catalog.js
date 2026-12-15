@@ -2,6 +2,8 @@ const catalogRoot = document.querySelector("#catalog");
 const catalogStatus = document.querySelector("#catalog-status");
 const searchInput = document.querySelector("#catalog-search");
 let historyContent = null;
+let questionContent = null;
+const learningCategories = [{"id":"knowledge","title":"Основные знания"},{"id":"terms","title":"Термины"},{"id":"chronology","title":"Даты и хронология"},{"id":"analysis","title":"Источники и анализ"}];
 
 function renderCatalog(query = "") {
   const normalizedQuery = query.trim().toLocaleLowerCase("ru");
@@ -62,6 +64,31 @@ function renderCatalog(query = "") {
       if (isPriority) status.className = "paragraph-priority-label";
       meta.append(questions, status);
       card.append(paragraphTitle, meta);
+
+      const categoryCounts = Object.fromEntries(learningCategories.map((category) => [
+        category.id,
+        questionContent.questions.filter((question) => question.paragraphId === paragraph.id && question.category === category.id).length
+      ]));
+      const categoryNav = document.createElement("div");
+      categoryNav.className = "category-nav";
+      const fullTest = document.createElement("a");
+      fullTest.className = "category-link category-link-full";
+      fullTest.href = "./quiz.html?paragraph=" + encodeURIComponent(paragraph.id);
+      fullTest.textContent = "Полный тест";
+      categoryNav.append(fullTest);
+      learningCategories.forEach((category) => {
+        const link = document.createElement("a");
+        link.className = "category-link";
+        link.href = "./quiz.html?paragraph=" + encodeURIComponent(paragraph.id) + "&category=" + category.id;
+        link.textContent = category.title + " · " + (categoryCounts[category.id] || 0);
+        if (!categoryCounts[category.id]) {
+          link.classList.add("is-disabled");
+          link.setAttribute("aria-disabled", "true");
+          link.removeAttribute("href");
+        }
+        categoryNav.append(link);
+      });
+      card.append(categoryNav);
       paragraphList.append(card);
     });
 
@@ -88,9 +115,12 @@ function renderAssessmentProgress() {
 
 async function loadCatalog() {
   try {
-    const response = await fetch("./data/history.json");
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    historyContent = await response.json();
+    const [catalogResponse, questionsResponse] = await Promise.all([
+      fetch("./data/history.json"),
+      fetch("./data/questions.json")
+    ]);
+    if (!catalogResponse.ok || !questionsResponse.ok) throw new Error("Не удалось загрузить данные каталога.");
+    [historyContent, questionContent] = await Promise.all([catalogResponse.json(), questionsResponse.json()]);
     renderCatalog();
     catalogRoot.setAttribute("aria-busy", "false");
   } catch (error) {
