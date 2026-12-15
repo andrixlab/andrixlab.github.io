@@ -191,6 +191,7 @@
             </div>
             ${latest ? `<p class="intro-last-attempt">Последняя попытка: ${new Date(latest.finishedAt).toLocaleString("ru-RU", { dateStyle: "short", timeStyle: "short" })} · ${latestResult.correct}/${latestResult.total} правильных</p>` : '<p class="intro-last-attempt">Завершённых попыток пока нет.</p>'}
           </section>
+          ${!categoryId ? `
           <section class="achievement-section" aria-label="Достижения">
             <div class="achievement-section-heading">
               <div><p class="eyebrow">Коллекция исследователя</p><h2>Награды</h2></div>
@@ -205,6 +206,7 @@
                 </article>`).join("")}
             </div>
           </section>
+          ` : ""}
         ` : ""}
         ${!assessment && !categoryId ? `
           <section class="intro-category-section">
