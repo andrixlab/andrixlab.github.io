@@ -981,3 +981,34 @@ a:focus-visible {
 @media (max-width: 650px) {
   .achievement-page-section .achievement-grid { grid-template-columns: 1fr; }
 }
+
+/* Paragraph mastery indicator */
+.paragraph-mastery-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 7px;
+  color: #536047;
+  font-size: .82rem;
+}
+.paragraph-mastery-label strong { font-weight: 800; }
+.paragraph-mastery-label span { color: #777768; text-align: right; }
+.paragraph-mastery-track {
+  height: 9px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: #e4e7dc;
+}
+.paragraph-mastery-track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #a6b18a, #657b53);
+  transition: width .25s ease;
+}
+.paragraph-cloud-progress > p {
+  margin: 8px 0 0;
+  font-size: .82rem;
+  line-height: 1.45;
+}
