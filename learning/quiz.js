@@ -8,11 +8,7 @@
     id: "assessment-greek-32-34",
     title: "Проверочная работа по §§32–34",
     sectionTitle: "Древняя Греция",
-    questionIds: [
-      "greek-science-002", "greek-science-003", "greek-science-007", "greek-science-011", "greek-science-013",
-      "greek-theatre-001", "greek-theatre-005", "greek-theatre-007", "greek-theatre-010", "greek-theatre-012",
-      "olympic-games-001", "olympic-games-004", "olympic-games-005", "olympic-games-010", "olympic-games-012"
-    ]
+    paragraphIds: ["greek-science", "greek-theatre", "olympic-games"]
   } : null;
   const paragraphId = assessment ? assessment.id : params.get("paragraph");
   let paragraph = assessment ? { title: assessment.title, sectionTitle: assessment.sectionTitle } : null;
@@ -59,10 +55,10 @@
   function startAttempt(count) {
     try {
       const sourceQuestions = assessment
-        ? allQuestions.filter((question) => assessment.questionIds.includes(question.id))
+        ? allQuestions.filter((question) => assessment.paragraphIds.includes(question.paragraphId))
         : allQuestions;
-      if (assessment && sourceQuestions.length !== assessment.questionIds.length) {
-        throw new Error("Не все вопросы проверочной работы найдены в банке. Проверьте идентификаторы вопросов.");
+      if (assessment && sourceQuestions.length === 0) {
+        throw new Error("В банке пока нет вопросов для этой проверочной работы.");
       }
       const questions = assessment
         ? AndrixQuizEngine.shuffle(sourceQuestions).map((question) => ({
@@ -90,7 +86,7 @@
         <p class="eyebrow">${escapeHtml(paragraph.sectionTitle)} · История</p>
         <h1>${escapeHtml(paragraph.title)}</h1>
         <p class="intro-copy">${assessment
-          ? "15 вопросов: по 5 из каждого параграфа. Вопросы и варианты ответов перемешиваются при каждой попытке. Результат сохранится в этом браузере."
+          ? "Все вопросы из банка по §§32–34. Вопросы и варианты ответов перемешиваются при каждой попытке. Результат сохраняется в облаке и в этом браузере."
           : `Вопросов в параграфе: ${available}. Выберите объём попытки.`}</p>
         ${notice ? `<p class="notice" role="status">${escapeHtml(notice)}</p>` : ""}
         ${incomplete ? `<div class="resume-panel"><div><strong>Есть незавершённая попытка</strong><p>${incomplete.confirmedQuestionIds.length} из ${incomplete.questions.length} ответов подтверждено</p></div><button class="primary-button" id="resume-attempt" type="button">Продолжить</button></div>` : ""}
@@ -210,7 +206,6 @@
   async function sendAttemptToCloud() {
     // Составную работу §§32–34 пока не отправляем:
     // её идентификатор не является paragraph_id в таблице paragraphs.
-    if (assessment) return { status: "skipped" };
 
     const payload = {
       id: attempt.id,
