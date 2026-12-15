@@ -1,5 +1,5 @@
 /* Change this version whenever the offline shell or precache list changes. */
-const CACHE_NAME = "andrix-learning-shell-v1.0.4";
+const CACHE_NAME = "andrix-learning-shell-v1.0.5";
 const APP_SCOPE = new URL(self.registration.scope);
 const PRECACHE_URLS = [
   "./",
@@ -12,7 +12,7 @@ const PRECACHE_URLS = [
   "./engine.js",
   "./progress.js",
   "./catalog.js",
-  "./quiz.js?v=20261215-syntaxfix",
+  "./quiz.js?v=20261215-readyfix",
   "./parent.js",
   "./achievements.js",
   "./pwa.js",
