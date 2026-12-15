@@ -458,3 +458,40 @@ h1 {
     animation-duration: .01ms !important;
   }
 }
+
+
+/* Parent area and remaining controls follow the same palette */
+.parent-button {
+  border-radius: 999px;
+  background: #96563e;
+  box-shadow: 0 3px 0 #74422f;
+}
+.parent-button:hover {
+  background: #854b36;
+}
+.parent-table th {
+  color: #777b6d;
+}
+.parent-table td {
+  color: #454b3e;
+}
+.parent-table button {
+  border-color: #ded4c1;
+  border-radius: 999px;
+  color: #505747;
+  background: #fffdf8;
+}
+.student-token-form {
+  border-color: #e7ddca;
+  background: #f7f3e9;
+}
+.student-token-form input,
+.parent-login input {
+  border-color: #ded4c1;
+  border-radius: 12px;
+  background: #fffdf8;
+}
+button:focus-visible,
+a:focus-visible {
+  outline-color: #a85f4355;
+}
