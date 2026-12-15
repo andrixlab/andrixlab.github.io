@@ -10856,13 +10856,8 @@
       "correctOptionIds": [
         "true"
       ],
-      "explanation": [
-        "Верно",
-        "Неверно"
-      ],
-      "category": [
-        0
-      ]
+      "explanation": "Школы были частными, и семьи платили за обучение мальчиков.",
+      "category": "knowledge"
     },
     {
       "id": "greek-daily-life-054",
@@ -10880,15 +10875,10 @@
         }
       ],
       "correctOptionIds": [
-        "true"
+        "false"
       ],
-      "explanation": [
-        "Верно",
-        "Неверно"
-      ],
-      "category": [
-        1
-      ]
+      "explanation": "В Афинах девочки не посещали школу; исключение в вопросе касается Спарты, где действовала государственная система образования для девочек.",
+      "category": "knowledge"
     },
     {
       "id": "greek-daily-life-055",
@@ -10906,15 +10896,10 @@
         }
       ],
       "correctOptionIds": [
-        "true"
+        "false"
       ],
-      "explanation": [
-        "Верно",
-        "Неверно"
-      ],
-      "category": [
-        1
-      ]
+      "explanation": "Гимнасии были бесплатными учреждениями, которые содержало государство.",
+      "category": "knowledge"
     },
     {
       "id": "greek-daily-life-056",
