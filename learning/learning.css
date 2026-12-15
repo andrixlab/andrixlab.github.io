@@ -83,6 +83,7 @@ h1 { margin: 0 0 14px; font-size: clamp(2.5rem, 8vw, 4rem); line-height: 1; }
 .option-card input { width: 19px; height: 19px; flex: 0 0 auto; accent-color: var(--learning-accent); }
 .answer-saved { margin: 14px 0 0; color: #35704d; font-size: .9rem; }
 .question-actions, .result-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
+.review-mistakes-button { border-color: var(--learning-accent); }
 .question-actions #confirm-answer { margin-left: auto; }
 .question-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
 .question-dot { width: 40px; height: 40px; border: 1px solid var(--learning-line); border-radius: 50%; color: var(--learning-muted); background: #fff; font: inherit; cursor: pointer; }
