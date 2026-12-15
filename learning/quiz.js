@@ -15,6 +15,13 @@
     ]
   } : null;
   const paragraphId = assessment ? assessment.id : params.get("paragraph");
+  const categoryId = params.get("category");
+  const categoryTitles = {
+    knowledge: "Основные знания",
+    terms: "Термины",
+    chronology: "Даты и хронология",
+    analysis: "Источники и анализ"
+  };
   let paragraph = assessment ? { title: assessment.title, sectionTitle: assessment.sectionTitle } : null;
   let allQuestions = [];
   let attempt = null;
@@ -89,9 +96,12 @@
       <section class="quiz-intro">
         <p class="eyebrow">${escapeHtml(paragraph.sectionTitle)} · История</p>
         <h1>${escapeHtml(paragraph.title)}</h1>
+        ${categoryId ? `<p class="question-kind">${escapeHtml(categoryTitles[categoryId] || "Категория")}</p>` : ""}
         <p class="intro-copy">${assessment
           ? "Проверочная работа."
-          : `Вопросов в банке: ${available}. Тест включает все вопросы параграфа. Порядок вопросов и вариантов ответов перемешивается.`}</p>
+          : categoryId
+            ? `Вопросов в категории: ${available}. Тест включает все вопросы этой категории.`
+            : `Вопросов в банке: ${available}. Тест включает все вопросы параграфа.`} Порядок вопросов и вариантов ответов перемешивается.</p>
         ${notice ? `<p class="notice" role="status">${escapeHtml(notice)}</p>` : ""}
         ${incomplete ? `<div class="resume-panel"><div><strong>Есть незавершённая попытка</strong><p>${incomplete.confirmedQuestionIds.length} из ${incomplete.questions.length} ответов подтверждено</p></div><button class="primary-button" id="resume-attempt" type="button">Продолжить</button></div>` : ""}
 
@@ -307,9 +317,11 @@
         }
         if (!paragraph) throw new Error("Параграф не найден в каталоге.");
       }
+      if (categoryId && !categoryTitles[categoryId]) throw new Error("Неизвестная категория вопросов.");
       allQuestions = assessment
         ? questionData.questions.filter((question) => assessment.questionIds.includes(question.id))
-        : questionData.questions.filter((question) => question.paragraphId === paragraphId);
+        : questionData.questions.filter((question) => question.paragraphId === paragraphId &&
+          (!categoryId || question.category === categoryId));
       if (new Set(allQuestions.map((question) => question.id)).size !== allQuestions.length) throw new Error("В JSON найдены повторяющиеся ID вопросов.");
       renderIntro();
     } catch (error) {
