@@ -15093,35 +15093,6 @@
       "category": "knowledge"
     },
     {
-      "id": "greek-colonization-029",
-      "paragraphId": "greek-colonization",
-      "type": "single_choice",
-      "text": "Как греки называли Чёрное море?",
-      "options": [
-        {
-          "id": "b",
-          "text": "Понт Эвксинский"
-        },
-        {
-          "id": "a",
-          "text": "Эгейское море"
-        },
-        {
-          "id": "c",
-          "text": "Ионическое море"
-        },
-        {
-          "id": "d",
-          "text": "Мраморное море"
-        }
-      ],
-      "correctOptionIds": [
-        "b"
-      ],
-      "explanation": "Греки называли Чёрное море Понтом Эвксинским — Гостеприимным морем.",
-      "category": "knowledge"
-    },
-    {
       "id": "greek-colonization-030",
       "paragraphId": "greek-colonization",
       "type": "single_choice",
@@ -15148,35 +15119,6 @@
         "c"
       ],
       "explanation": "Танаис был основан в устье Дона и назван самой северной колонией.",
-      "category": "knowledge"
-    },
-    {
-      "id": "greek-colonization-031",
-      "paragraphId": "greek-colonization",
-      "type": "single_choice",
-      "text": "Какой город стал столицей Боспорского царства?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Херсонес"
-        },
-        {
-          "id": "b",
-          "text": "Фанагория"
-        },
-        {
-          "id": "d",
-          "text": "Пантикапей"
-        },
-        {
-          "id": "c",
-          "text": "Танаис"
-        }
-      ],
-      "correctOptionIds": [
-        "d"
-      ],
-      "explanation": "Пантикапей расширил владения по обе стороны Керченского пролива и стал столицей Боспорского царства.",
       "category": "knowledge"
     },
     {
@@ -15786,35 +15728,6 @@
         "c"
       ],
       "explanation": "Полноправными гражданами Спарты были спартиаты.",
-      "category": "knowledge"
-    },
-    {
-      "id": "ancient-sparta-026",
-      "paragraphId": "ancient-sparta",
-      "type": "single_choice",
-      "text": "Как называли зависимое земледельческое население Спарты?",
-      "options": [
-        {
-          "id": "b",
-          "text": "Периэки"
-        },
-        {
-          "id": "a",
-          "text": "Илоты"
-        },
-        {
-          "id": "c",
-          "text": "Спартиаты"
-        },
-        {
-          "id": "d",
-          "text": "Гоплиты"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Илоты были покорёнными жителями, работавшими на земле спартиатов.",
       "category": "knowledge"
     },
     {
