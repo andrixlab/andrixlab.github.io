@@ -16454,6 +16454,731 @@
       ],
       "explanation": "Оплата позволяла гражданам, не имевшим большого состояния, исполнять общественные обязанности.",
       "category": "analysis"
+    },
+    {
+      "id": "ancient-greece-civilization-034",
+      "paragraphId": "ancient-greece-civilization",
+      "type": "single_choice",
+      "text": "Как назывался главный зал минойского дворца в Кноссе?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Мегарон"
+        },
+        {
+          "id": "b",
+          "text": "Тронный зал"
+        },
+        {
+          "id": "c",
+          "text": "Орхестра"
+        },
+        {
+          "id": "d",
+          "text": "Портик"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "В Кносском дворце находился тронный зал; мегарон был характерен для микенских дворцов.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-civilization-035",
+      "paragraphId": "ancient-greece-civilization",
+      "type": "single_choice",
+      "text": "Какое различие между минойскими и микенскими дворцами подчёркивает учебник?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Оба типа дворцов были одинаковыми крепостями"
+        },
+        {
+          "id": "b",
+          "text": "Минойские дворцы не имели таких мощных укреплений, как микенские"
+        },
+        {
+          "id": "c",
+          "text": "Микенские дворцы строили только у моря"
+        },
+        {
+          "id": "d",
+          "text": "Минойские дворцы использовали исключительно как гробницы"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Микенские дворцы были укреплёнными центрами, тогда как критские отличались открытой планировкой.",
+      "category": "analysis"
+    },
+    {
+      "id": "ancient-greece-religion-033",
+      "paragraphId": "ancient-greece-religion",
+      "type": "single_choice",
+      "text": "Кто из богинь считался покровительницей красоты?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Артемида"
+        },
+        {
+          "id": "b",
+          "text": "Гера"
+        },
+        {
+          "id": "c",
+          "text": "Афродита"
+        },
+        {
+          "id": "d",
+          "text": "Деметра"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Афродита была богиней красоты.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-religion-034",
+      "paragraphId": "ancient-greece-religion",
+      "type": "single_choice",
+      "text": "Какой бог покровительствовал войне?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Арес"
+        },
+        {
+          "id": "b",
+          "text": "Гефест"
+        },
+        {
+          "id": "c",
+          "text": "Гермес"
+        },
+        {
+          "id": "d",
+          "text": "Дионис"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Арес считался богом войны.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-religion-035",
+      "paragraphId": "ancient-greece-religion",
+      "type": "single_choice",
+      "text": "Кто воспитывал Асклепия и обучил его врачеванию?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Посейдон"
+        },
+        {
+          "id": "b",
+          "text": "Кентавр Хирон"
+        },
+        {
+          "id": "c",
+          "text": "Зевс"
+        },
+        {
+          "id": "d",
+          "text": "Аид"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Согласно мифу, Асклепия воспитывал мудрый кентавр Хирон.",
+      "category": "knowledge"
+    },
+    {
+      "id": "homer-poems-033",
+      "paragraphId": "homer-poems",
+      "type": "single_choice",
+      "text": "Как звали друга Ахилла, погибшего в бою с троянцами?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Гектор"
+        },
+        {
+          "id": "b",
+          "text": "Патрокл"
+        },
+        {
+          "id": "c",
+          "text": "Телемах"
+        },
+        {
+          "id": "d",
+          "text": "Приам"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Патрокл надел доспехи Ахилла и погиб от руки Гектора.",
+      "category": "knowledge"
+    },
+    {
+      "id": "homer-poems-034",
+      "paragraphId": "homer-poems",
+      "type": "single_choice",
+      "text": "Какой город был родиной Одиссея?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Троя"
+        },
+        {
+          "id": "b",
+          "text": "Микены"
+        },
+        {
+          "id": "c",
+          "text": "Итака"
+        },
+        {
+          "id": "d",
+          "text": "Спарта"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Одиссей был царём Итаки и стремился вернуться на родной остров.",
+      "category": "knowledge"
+    },
+    {
+      "id": "homer-poems-035",
+      "paragraphId": "homer-poems",
+      "type": "single_choice",
+      "text": "Почему просьба Приама о возвращении тела Гектора важна для понимания финала «Илиады»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Она означает окончательное падение Трои"
+        },
+        {
+          "id": "b",
+          "text": "Она показывает способность Ахилла проявить сострадание к врагу"
+        },
+        {
+          "id": "c",
+          "text": "Она доказывает победу Одиссея"
+        },
+        {
+          "id": "d",
+          "text": "Она завершает странствия Одиссея"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Ахилл возвращает тело Гектора и даёт троянцам время для погребения.",
+      "category": "analysis"
+    },
+    {
+      "id": "homer-poems-036",
+      "paragraphId": "homer-poems",
+      "type": "single_choice",
+      "text": "Кто удерживал Одиссея на своём острове семь лет?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Пенелопа"
+        },
+        {
+          "id": "b",
+          "text": "Афина"
+        },
+        {
+          "id": "c",
+          "text": "Нимфа Калипсо"
+        },
+        {
+          "id": "d",
+          "text": "Елена"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Калипсо удерживала Одиссея на острове, пока боги не вмешались.",
+      "category": "knowledge"
+    },
+    {
+      "id": "homer-poems-037",
+      "paragraphId": "homer-poems",
+      "type": "single_choice",
+      "text": "Как звали сына Одиссея?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Патрокл"
+        },
+        {
+          "id": "b",
+          "text": "Телемах"
+        },
+        {
+          "id": "c",
+          "text": "Парис"
+        },
+        {
+          "id": "d",
+          "text": "Приам"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Телемах был сыном Одиссея и Пенелопы.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-polis-036",
+      "paragraphId": "greek-polis",
+      "type": "single_choice",
+      "text": "Как называли простых свободных жителей полиса в противопоставлении аристократии?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Демос"
+        },
+        {
+          "id": "b",
+          "text": "Илоты"
+        },
+        {
+          "id": "c",
+          "text": "Спартиаты"
+        },
+        {
+          "id": "d",
+          "text": "Тираны"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Демосом называли основную массу свободного населения.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-colonization-036",
+      "paragraphId": "greek-colonization",
+      "type": "single_choice",
+      "text": "Какой город был основан греками на месте современной Анапы?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ольвия"
+        },
+        {
+          "id": "b",
+          "text": "Горгиппия"
+        },
+        {
+          "id": "c",
+          "text": "Танаис"
+        },
+        {
+          "id": "d",
+          "text": "Херсонес"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Горгиппия находилась на месте современной Анапы.",
+      "category": "knowledge"
+    },
+    {
+      "id": "north-black-sea-033",
+      "paragraphId": "north-black-sea",
+      "type": "single_choice",
+      "text": "Какой город Северного Причерноморья находился на месте современной Керчи?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Пантикапей"
+        },
+        {
+          "id": "b",
+          "text": "Фанагория"
+        },
+        {
+          "id": "c",
+          "text": "Танаис"
+        },
+        {
+          "id": "d",
+          "text": "Горгиппия"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Пантикапей располагался на месте современной Керчи.",
+      "category": "knowledge"
+    },
+    {
+      "id": "north-black-sea-034",
+      "paragraphId": "north-black-sea",
+      "type": "single_choice",
+      "text": "Какой город был основан в устье Дона?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Херсонес"
+        },
+        {
+          "id": "b",
+          "text": "Танаис"
+        },
+        {
+          "id": "c",
+          "text": "Феодосия"
+        },
+        {
+          "id": "d",
+          "text": "Фанагория"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Танаис был основан в устье Дона и считался самой северной колонией.",
+      "category": "knowledge"
+    },
+    {
+      "id": "north-black-sea-035",
+      "paragraphId": "north-black-sea",
+      "type": "single_choice",
+      "text": "Почему возникновение Боспорского царства было связано с развитием греческих колоний?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Греки отказались от всех поселений на побережье"
+        },
+        {
+          "id": "b",
+          "text": "Пантикапей объединил территории по обе стороны Керченского пролива"
+        },
+        {
+          "id": "c",
+          "text": "Скифы переселились в Аттику"
+        },
+        {
+          "id": "d",
+          "text": "Персы перенесли столицу в Причерноморье"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Расширение владений Пантикапея по обе стороны Боспора привело к формированию Боспорского царства.",
+      "category": "analysis"
+    },
+    {
+      "id": "ancient-athens-033",
+      "paragraphId": "ancient-athens",
+      "type": "single_choice",
+      "text": "Как назывался афинский совет, готовивший дела для Народного собрания?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ареопаг"
+        },
+        {
+          "id": "b",
+          "text": "Совет пятисот"
+        },
+        {
+          "id": "c",
+          "text": "Гелиэя"
+        },
+        {
+          "id": "d",
+          "text": "Стратегия"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Совет пятисот готовил повестку Народного собрания.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-athens-034",
+      "paragraphId": "ancient-athens",
+      "type": "single_choice",
+      "text": "Почему афиняне решили эвакуировать женщин и детей перед занятием города персами?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Чтобы передать город спартанцам"
+        },
+        {
+          "id": "b",
+          "text": "Чтобы уберечь мирных жителей от опасности"
+        },
+        {
+          "id": "c",
+          "text": "Чтобы освободить место для флота"
+        },
+        {
+          "id": "d",
+          "text": "Чтобы избежать участия в союзе"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Перед продвижением персов жителей вывезли из Афин, чтобы защитить их от захватчиков.",
+      "category": "analysis"
+    },
+    {
+      "id": "ancient-sparta-033",
+      "paragraphId": "ancient-sparta",
+      "type": "single_choice",
+      "text": "Как называлось общее питание спартанских граждан?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сисситии"
+        },
+        {
+          "id": "b",
+          "text": "Агора"
+        },
+        {
+          "id": "c",
+          "text": "Гелиэя"
+        },
+        {
+          "id": "d",
+          "text": "Палестра"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Совместные трапезы спартиатов назывались сисситиями.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-sparta-034",
+      "paragraphId": "ancient-sparta",
+      "type": "single_choice",
+      "text": "Почему спартанцев называли «общиной равных», хотя в Спарте существовали илоты и периэки?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Все жители Спарты имели одинаковые права"
+        },
+        {
+          "id": "b",
+          "text": "Равенство относилось к замкнутой группе полноправных спартиатов"
+        },
+        {
+          "id": "c",
+          "text": "Илоты управляли государством наравне со спартиатами"
+        },
+        {
+          "id": "d",
+          "text": "Периэки не отличались от царей"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Принцип равенства распространялся на спартиатов, но не на всё население Спарты.",
+      "category": "analysis"
+    },
+    {
+      "id": "greco-persian-wars-034",
+      "paragraphId": "greco-persian-wars",
+      "type": "single_choice",
+      "text": "Какой греческий полис прислал тысячу воинов на помощь афинянам при Марафоне?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Фивы"
+        },
+        {
+          "id": "b",
+          "text": "Платеи"
+        },
+        {
+          "id": "c",
+          "text": "Коринф"
+        },
+        {
+          "id": "d",
+          "text": "Милет"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "К афинянам присоединилась тысяча воинов из Платей.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greco-persian-wars-035",
+      "paragraphId": "greco-persian-wars",
+      "type": "single_choice",
+      "text": "Почему победа при Марафоне имела большое значение для греков?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Она сразу завершила все войны с Персией"
+        },
+        {
+          "id": "b",
+          "text": "Она разрушила представление о непобедимости персидской армии"
+        },
+        {
+          "id": "c",
+          "text": "Она привела к захвату Персии Афинами"
+        },
+        {
+          "id": "d",
+          "text": "Она уничтожила все персидские корабли"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Победа показала, что персидское войско можно победить.",
+      "category": "analysis"
+    },
+    {
+      "id": "greco-persian-wars-036",
+      "paragraphId": "greco-persian-wars",
+      "type": "single_choice",
+      "text": "Как назывались лучшие отряды персидской армии, участвовавшие в боях при Фермопилах и Платеях?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Гоплиты"
+        },
+        {
+          "id": "b",
+          "text": "Бессмертные"
+        },
+        {
+          "id": "c",
+          "text": "Спартиаты"
+        },
+        {
+          "id": "d",
+          "text": "Эфебы"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Персидские элитные отряды называли «бессмертными».",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-science-057",
+      "paragraphId": "greek-science",
+      "type": "single_choice",
+      "text": "Как называлась философская школа Аристотеля?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Академия"
+        },
+        {
+          "id": "b",
+          "text": "Ликей"
+        },
+        {
+          "id": "c",
+          "text": "Стоя"
+        },
+        {
+          "id": "d",
+          "text": "Мусейон"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Школа Аристотеля называлась Ликеем.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-science-058",
+      "paragraphId": "greek-science",
+      "type": "single_choice",
+      "text": "Почему Гиппократ стремился объяснять болезни естественными причинами?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Он считал болезни наказанием богов"
+        },
+        {
+          "id": "b",
+          "text": "Он рассматривал болезнь как явление, которое можно изучать и лечить наблюдением и средствами природы"
+        },
+        {
+          "id": "c",
+          "text": "Он запрещал использовать лекарственные растения"
+        },
+        {
+          "id": "d",
+          "text": "Он объяснял все болезни только возрастом"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Гиппократ заложил основы рационального подхода к медицине.",
+      "category": "analysis"
+    },
+    {
+      "id": "greek-science-059",
+      "paragraphId": "greek-science",
+      "type": "single_choice",
+      "text": "Как назывался сборник медицинских сочинений, связанный с именем Гиппократа?",
+      "options": [
+        {
+          "id": "a",
+          "text": "История"
+        },
+        {
+          "id": "b",
+          "text": "Государство"
+        },
+        {
+          "id": "c",
+          "text": "Гиппократов сборник"
+        },
+        {
+          "id": "d",
+          "text": "Метафизика"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "«Гиппократов сборник» включал множество медицинских сочинений.",
+      "category": "knowledge"
     }
   ]
 }
