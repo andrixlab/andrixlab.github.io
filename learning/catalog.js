@@ -41,22 +41,25 @@ function renderCatalog(query = "") {
 
     const paragraphList = document.createElement("div");
     paragraphList.className = "paragraph-list";
-    section.paragraphs.forEach((paragraph) => {
+    section.paragraphs.forEach((paragraph, paragraphIndex) => {
+      const paragraphNumber = 20 + paragraphIndex;
+      const isPriority = ["greek-science", "greek-theatre", "olympic-games"].includes(paragraph.id);
       const card = document.createElement("article");
-      card.className = "paragraph-card";
+      card.className = `paragraph-card${isPriority ? " paragraph-card-priority" : ""}`;
       card.id = `paragraph-${paragraph.id}`;
       const paragraphTitle = document.createElement("h3");
       const paragraphLink = document.createElement("a");
       paragraphLink.className = "paragraph-link";
       paragraphLink.href = `./quiz.html?paragraph=${encodeURIComponent(paragraph.id)}`;
-      paragraphLink.textContent = paragraph.title;
+      paragraphLink.textContent = `§${paragraphNumber}. ${paragraph.title}`;
       paragraphTitle.append(paragraphLink);
       const meta = document.createElement("div");
       meta.className = "paragraph-meta";
       const questions = document.createElement("span");
-      questions.textContent = `${paragraph.questionCount} вопросов`;
+      questions.textContent = `${paragraph.questionCount} вопросов в банке`;
       const status = document.createElement("span");
-      status.textContent = paragraph.questionCount > 0 ? "Открыть параграф →" : "Демонстрационные вопросы готовятся";
+      status.textContent = isPriority ? "Приоритет · пройти тест" : paragraph.questionCount > 0 ? "Открыть параграф →" : "Вопросы готовятся";
+      if (isPriority) status.className = "paragraph-priority-label";
       meta.append(questions, status);
       card.append(paragraphTitle, meta);
       paragraphList.append(card);
