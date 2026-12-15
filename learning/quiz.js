@@ -34,13 +34,48 @@
   const STUDENT_TOKEN_KEY = "andrix-learning:student-token";
   function getStudentToken() { try { return localStorage.getItem(STUDENT_TOKEN_KEY) || ""; } catch { return ""; } }
   function mapCloudAttempt(row) {
-    const answers = {}; const confirmedQuestionIds = [];
-    const questions = (row.answers || []).map((answer) => {
-      const question = bankQuestions.find((item) => item.id === answer.question_id);
-      if (answer.selected_answer) { try { answers[answer.question_id] = JSON.parse(answer.selected_answer); confirmedQuestionIds.push(answer.question_id); } catch {} }
-      return question ? JSON.parse(JSON.stringify(question)) : null;
-    }).filter(Boolean);
-    return { id: row.client_attempt_key || row.id, databaseId: row.id, paragraphId: row.paragraph_id, categoryId: row.category_id || null, source: row.source || "full", parentAttemptId: row.parent_attempt_id || null, status: row.status, startedAt: row.started_at, finishedAt: row.completed_at, durationMs: 0, questions, answers, confirmedQuestionIds };
+    const answers = {};
+    const confirmedQuestionIds = [];
+    const questions = (row.answers || []).map((snapshot) => {
+      let selected = [];
+      let correctOptionIds = [];
+      let options = [];
+      try { selected = snapshot.selected_answer ? JSON.parse(snapshot.selected_answer) : []; } catch {}
+      try { correctOptionIds = JSON.parse(snapshot.correct_answer || "[]"); } catch {}
+      try { options = JSON.parse(snapshot.options_snapshot || "[]"); } catch {}
+      if (selected.length) {
+        answers[snapshot.question_id] = selected;
+        confirmedQuestionIds.push(snapshot.question_id);
+      }
+      const current = bankQuestions.find((item) => item.id === snapshot.question_id);
+      // Historical attempts must use the immutable question snapshot stored with the attempt,
+      // never the current question-bank wording or answer key.
+      return {
+        id: snapshot.question_id,
+        paragraphId: row.paragraph_id,
+        type: snapshot.question_type || current?.type || "single_choice",
+        text: snapshot.question_text || current?.text || "Вопрос недоступен",
+        options: options.length ? options : (current?.options || []),
+        correctOptionIds: correctOptionIds.length ? correctOptionIds : (current?.correctOptionIds || []),
+        category: current?.category || row.category_id || "knowledge",
+        explanation: current?.explanation || ""
+      };
+    });
+    return {
+      id: row.client_attempt_key || row.id,
+      databaseId: row.id,
+      paragraphId: row.paragraph_id,
+      categoryId: row.category_id || null,
+      source: row.source || "full",
+      parentAttemptId: row.parent_attempt_id || null,
+      status: row.status,
+      startedAt: row.started_at,
+      finishedAt: row.completed_at,
+      durationMs: 0,
+      questions,
+      answers,
+      confirmedQuestionIds
+    };
   }
   async function loadCloudAttempts() {
     const token = getStudentToken(); if (!token) { cloudAvailable = false; return; }
