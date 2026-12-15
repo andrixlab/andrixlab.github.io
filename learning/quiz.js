@@ -227,6 +227,11 @@
     const categoryLabel = categoryTitles[question.category] || "";
     app.innerHTML = `
       <section class="question-view">
+        <div class="quiz-stage-heading">
+          <span class="quiz-stage-mark" aria-hidden="true">✦</span>
+          <div><p class="eyebrow">${escapeHtml(paragraph.sectionTitle || "Andrix Learning")}</p><p class="quiz-stage-name">${attempt.source === "review" ? "Повторяем и закрепляем" : assessment ? "Проверочная работа" : categoryId ? escapeHtml(categoryTitles[categoryId] || "Тренировка") : "Путешествие по истории"}</p></div>
+          <span class="quiz-stage-counter">${currentIndex + 1} / ${attempt.questions.length}</span>
+        </div>
         <div class="quiz-progress-row"><span>Вопрос ${currentIndex + 1} из ${attempt.questions.length}</span><span>${answeredCount} отвечено</span></div>
         <div class="progress-track" role="progressbar" aria-label="Прогресс теста" aria-valuemin="0" aria-valuemax="${attempt.questions.length}" aria-valuenow="${answeredCount}"><span style="width:${Math.round((answeredCount / attempt.questions.length) * 100)}%"></span></div>
         <p class="question-kind">${categoryLabel ? `${categoryLabel} · ` : ""}${kindLabel}${isMulti ? " · отметьте все подходящие" : ""}</p>
@@ -385,7 +390,7 @@
     }).join("");
     app.innerHTML = `
       <section class="results-view">
-        <p class="eyebrow">Результат · ${escapeHtml(paragraph.title)}</p>
+        <div class="results-stage-heading"><span class="quiz-stage-mark" aria-hidden="true">✦</span><p class="eyebrow">${attempt.source === "review" ? "Работа над ошибками" : "Путешествие завершено"} · ${escapeHtml(paragraph.title)}</p></div>
         <h1>${result.percent}%</h1>
         <p id="cloud-sync-status" class="notice" role="status">Отправляем результат в облако...</p>
         <p class="result-subtitle">Правильных ответов</p>
