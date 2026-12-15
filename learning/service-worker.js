@@ -1,5 +1,5 @@
 /* Change this version whenever the offline shell or precache list changes. */
-const CACHE_NAME = "andrix-learning-shell-v1.0.6";
+const CACHE_NAME = "andrix-learning-shell-v1.0.7";
 const APP_SCOPE = new URL(self.registration.scope);
 const PRECACHE_URLS = [
   "./",
@@ -23,6 +23,7 @@ const PRECACHE_URLS = [
   "./assets/icon-192.png",
   "./assets/icon-512.png",
   "./assets/andrix-icon.svg",
+  "./assets/andrix-icon-192.png",
   "./assets/badge-first-steps.png",
   "./assets/badge-historian.png",
   "./assets/badge-laurel-star.png",
