@@ -132,6 +132,17 @@
     const latestMistakes = latestResult
       ? latestResult.review.filter((item) => !item.correct).map((item) => item.question.id)
       : [];
+    const achievementSource = cloudAvailable ? cloudAttempts : AndrixProgress.completedFor(paragraphId);
+    const exploredCategories = Object.keys(categoryTitles).filter((id) =>
+      achievementSource.some((item) => item.paragraphId === paragraphId &&
+        item.status === "completed" && item.categoryId === id)
+    ).length;
+    const achievements = [
+      { id: "first-steps", title: "Первый шаг", description: "Завершён первый полный тест", earned: completedAttempts.length >= 1 },
+      { id: "laurel-star", title: "Лавровая звезда", description: "Набрано 100% в полном тесте", earned: bestPercent === 100 },
+      { id: "historian", title: "Юный историк", description: "Изучены три категории", earned: exploredCategories >= 3 },
+      { id: "patient-scholar", title: "Упорный исследователь", description: "Пройдено пять полных тестов", earned: completedAttempts.length >= 5 }
+    ];
     const categoryCards = !assessment && !categoryId
       ? Object.entries(categoryTitles).map(([id, title]) => {
           const count = allQuestions.filter((question) => question.category === id).length;
@@ -179,6 +190,20 @@
               <div><strong>${bestPercent === null ? "—" : bestPercent + "%"}</strong><span>лучший результат</span></div>
             </div>
             ${latest ? `<p class="intro-last-attempt">Последняя попытка: ${new Date(latest.finishedAt).toLocaleString("ru-RU", { dateStyle: "short", timeStyle: "short" })} · ${latestResult.correct}/${latestResult.total} правильных</p>` : '<p class="intro-last-attempt">Завершённых попыток пока нет.</p>'}
+          </section>
+          <section class="achievement-section" aria-label="Достижения">
+            <div class="achievement-section-heading">
+              <div><p class="eyebrow">Коллекция исследователя</p><h2>Награды</h2></div>
+              <span>${achievements.filter((item) => item.earned).length} / ${achievements.length}</span>
+            </div>
+            <div class="achievement-grid">
+              ${achievements.map((item) => `
+                <article class="achievement-card ${item.earned ? "is-earned" : "is-locked"}">
+                  <img src="./assets/badge-${item.id}.png" alt="" loading="lazy">
+                  <div><strong>${escapeHtml(item.title)}</strong><p>${escapeHtml(item.description)}</p></div>
+                  <span class="achievement-state">${item.earned ? "Получено" : "Пока закрыто"}</span>
+                </article>`).join("")}
+            </div>
           </section>
         ` : ""}
         ${!assessment && !categoryId ? `
