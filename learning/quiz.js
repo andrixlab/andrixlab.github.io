@@ -27,6 +27,28 @@
   let attempt = null;
   let currentIndex = 0;
   let notice = "";
+  let bankQuestions = [];
+  let cloudAttempts = [];
+  let cloudAvailable = false;
+  const API_BASE = "https://andrix-learning-api.ariiskii13.workers.dev";
+  const STUDENT_TOKEN_KEY = "andrix-learning:student-token";
+  function getStudentToken() { try { return localStorage.getItem(STUDENT_TOKEN_KEY) || ""; } catch { return ""; } }
+  function mapCloudAttempt(row) {
+    const answers = {}; const confirmedQuestionIds = [];
+    const questions = (row.answers || []).map((answer) => {
+      const question = bankQuestions.find((item) => item.id === answer.question_id);
+      if (answer.selected_answer) { try { answers[answer.question_id] = JSON.parse(answer.selected_answer); confirmedQuestionIds.push(answer.question_id); } catch {} }
+      return question ? JSON.parse(JSON.stringify(question)) : null;
+    }).filter(Boolean);
+    return { id: row.client_attempt_key || row.id, databaseId: row.id, paragraphId: row.paragraph_id, categoryId: row.category_id || null, source: row.source || "full", parentAttemptId: row.parent_attempt_id || null, status: row.status, startedAt: row.started_at, finishedAt: row.completed_at, durationMs: 0, questions, answers, confirmedQuestionIds };
+  }
+  async function loadCloudAttempts() {
+    const token = getStudentToken(); if (!token) { cloudAvailable = false; return; }
+    const response = await fetch(API_BASE + "/api/student/attempts", { headers: { Authorization: "Bearer " + token }, cache: "no-store" });
+    const data = await response.json(); if (response.status === 401) throw new Error("Ученический токен не принят.");
+    if (!response.ok) throw new Error(data.error || "Не удалось загрузить историю.");
+    cloudAttempts = (data.attempts || []).map(mapCloudAttempt); cloudAvailable = true;
+  }
 
   const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
   const getQuestion = () => attempt?.questions[currentIndex];
@@ -92,7 +114,8 @@
   }
 
   function getCompletedAttemptsForScope() {
-    return AndrixProgress.completedFor(paragraphId)
+    const attempts = cloudAvailable ? cloudAttempts : AndrixProgress.completedFor(paragraphId);
+    return attempts.filter((item) => item.paragraphId === paragraphId && item.status === "completed")
       .filter((item) => categoryId ? item.categoryId === categoryId : !item.categoryId)
       .sort((a, b) => new Date(b.finishedAt) - new Date(a.finishedAt));
   }
@@ -139,6 +162,12 @@
             ? `Вопросов в категории: ${available}. Тест включает все вопросы этой категории.`
             : `Вопросов в банке: ${available}. Полный тест включает все вопросы параграфа.`} Порядок вопросов и вариантов ответов перемешивается.</p>
         ${notice ? `<p class="notice" role="status">${escapeHtml(notice)}</p>` : ""}
+        <form class="student-token-form" id="student-token-form">
+          <label for="student-token-input">Доступ к облачной истории</label>
+          <div><input id="student-token-input" type="password" autocomplete="off" placeholder="Ученический токен">
+          <button class="secondary-button" type="submit">Подключить</button></div>
+          <small>${cloudAvailable ? "Облачная история подключена." : "Введи токен, который выдал родитель, чтобы видеть результаты на разных устройствах."}</small>
+        </form>
         ${!assessment ? `
           <section class="intro-progress" aria-label="Прогресс прохождения">
             <h2>Результаты прохождения</h2>
@@ -164,6 +193,11 @@
         `}
         ${incomplete ? `<div class="resume-panel"><div><strong>Есть незавершённая попытка</strong><p>${incomplete.confirmedQuestionIds.length} из ${incomplete.questions.length} ответов подтверждено</p></div><button class="secondary-button" id="resume-attempt" type="button">Продолжить</button></div>` : ""}
       </section>`;
+    app.querySelector("#student-token-form")?.addEventListener("submit", async (event) => {
+      event.preventDefault(); const value = app.querySelector("#student-token-input").value.trim(); if (!value) return;
+      try { localStorage.setItem(STUDENT_TOKEN_KEY, value); await loadCloudAttempts(); notice = "Облачная история подключена."; renderIntro(); }
+      catch (error) { localStorage.removeItem(STUDENT_TOKEN_KEY); cloudAvailable = false; notice = error.message; renderIntro(); }
+    });
     app.querySelector("#start-attempt")?.addEventListener("click", () => startAttempt("all"));
     app.querySelector("#resume-attempt")?.addEventListener("click", () => resumeAttempt(incomplete.id));
     app.querySelector("#intro-review-mistakes")?.addEventListener("click", () => {
@@ -279,6 +313,9 @@
       startedAt: attempt.startedAt,
       finishedAt: attempt.finishedAt,
       durationMs: attempt.durationMs,
+      categoryId: attempt.categoryId || null,
+      source: attempt.source || "full",
+      parentAttemptId: attempt.parentAttemptId || null,
       questions: attempt.questions,
       answers: attempt.answers
     };
@@ -287,11 +324,12 @@
       "https://andrix-learning-api.ariiskii13.workers.dev/api/attempts",
       {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type": "application/json", Authorization: "Bearer " + getStudentToken() },
         body: JSON.stringify(payload)
       }
     );
     const data = await response.json();
+    if (response.status === 401) throw new Error("Ученический токен не принят. Подключи его на стартовом экране.");
     if (!response.ok) throw new Error(data.error || "Ошибка облачного сохранения");
     return data;
   }
@@ -384,11 +422,13 @@
         if (!paragraph) throw new Error("Параграф не найден в каталоге.");
       }
       if (categoryId && !categoryTitles[categoryId]) throw new Error("Неизвестная категория вопросов.");
+      bankQuestions = questionData.questions;
       allQuestions = assessment
         ? questionData.questions.filter((question) => assessment.questionIds.includes(question.id))
         : questionData.questions.filter((question) => question.paragraphId === paragraphId &&
           (!categoryId || question.category === categoryId));
       if (new Set(allQuestions.map((question) => question.id)).size !== allQuestions.length) throw new Error("В JSON найдены повторяющиеся ID вопросов.");
+      if (getStudentToken()) { try { await loadCloudAttempts(); } catch (cloudError) { cloudAvailable = false; notice = cloudError.message; } }
       renderIntro();
     } catch (error) {
       app.innerHTML = `<p class="notice" role="alert">${escapeHtml(error.message)} <a href="./index.html">Вернуться в каталог</a>.</p>`;
