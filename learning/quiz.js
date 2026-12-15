@@ -28,6 +28,7 @@
   let currentIndex = 0;
   let notice = "";
   let bankQuestions = [];
+  let bankVersion = null;
   let cloudAttempts = [];
   let cloudAvailable = false;
   const API_BASE = "https://andrix-learning-api.ariiskii13.workers.dev";
@@ -63,6 +64,7 @@
     });
     return {
       id: row.client_attempt_key || row.id,
+      bankVersion: row.bank_version || null,
       databaseId: row.id,
       paragraphId: row.paragraph_id,
       categoryId: row.category_id || null,
@@ -100,6 +102,7 @@
     const now = new Date().toISOString();
     attempt = {
       id: `attempt-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
+      bankVersion,
       paragraphId,
       source,
       categoryId: attemptCategoryId,
@@ -368,6 +371,7 @@
 
     const payload = {
       id: attempt.id,
+      bankVersion: attempt.bankVersion || null,
       paragraphId: attempt.paragraphId,
       startedAt: attempt.startedAt,
       finishedAt: attempt.finishedAt,
@@ -482,6 +486,7 @@
       }
       if (categoryId && !categoryTitles[categoryId]) throw new Error("Неизвестная категория вопросов.");
       bankQuestions = questionData.questions;
+      bankVersion = questionData.bankVersion || null;
       allQuestions = assessment
         ? questionData.questions.filter((question) => assessment.questionIds.includes(question.id))
         : questionData.questions.filter((question) => question.paragraphId === paragraphId &&
