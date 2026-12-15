@@ -614,3 +614,32 @@ a:focus-visible {
 .paragraph-artwork { display: none !important; }
 .catalog-hero { grid-template-columns: minmax(0, 1fr); }
 .paragraph-card { display: block; }
+
+
+/* Real watercolor artwork in Greek history catalog */
+.paragraph-card {
+  display: grid !important;
+  grid-template-columns: 88px minmax(0, 1fr);
+  column-gap: 14px;
+  align-content: start;
+}
+.paragraph-artwork {
+  display: block !important;
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  width: 88px;
+  height: 88px;
+  object-fit: cover;
+  border: 1px solid #dfd1b7;
+  border-radius: 12px;
+  background: #eee4d1;
+  box-shadow: 0 3px 9px #5b45251a;
+}
+.paragraph-card h3 { grid-column: 2; align-self: end; }
+.paragraph-card > .paragraph-meta { grid-column: 2; align-self: start; }
+.paragraph-card > .paragraph-cloud-progress,
+.paragraph-card > .category-nav { grid-column: 1 / -1; }
+@media (max-width: 600px) {
+  .paragraph-card { grid-template-columns: 72px minmax(0, 1fr); column-gap: 11px; }
+  .paragraph-artwork { width: 72px; height: 72px; }
+}
