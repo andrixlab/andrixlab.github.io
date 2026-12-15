@@ -140,3 +140,8 @@ h1 { margin: 0 0 14px; font-size: clamp(2.5rem, 8vw, 4rem); line-height: 1; }
 .category-link:hover { border-color: var(--learning-accent); color: var(--learning-accent); }
 .category-link-full { border-color: #cbd7fb; color: var(--learning-accent); background: #f5f7ff; }
 .category-link.is-disabled { opacity: .48; cursor: not-allowed; }
+
+
+/* Cloud progress shown in paragraph cards */
+.paragraph-cloud-progress { margin-top: 12px; padding: 10px 12px; border-radius: 10px; color: var(--learning-muted); background: #f1f4f9; font-size: .84rem; line-height: 1.45; }
+.paragraph-cloud-progress.has-results { color: #245c3d; background: #edf7f0; }
