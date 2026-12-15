@@ -607,3 +607,10 @@ a:focus-visible {
     grid-column: 1 / -1;
   }
 }
+
+
+/* Disable unfinished placeholder artwork while the final illustrations are prepared */
+.catalog-mascot,
+.paragraph-artwork { display: none !important; }
+.catalog-hero { grid-template-columns: minmax(0, 1fr); }
+.paragraph-card { display: block; }
