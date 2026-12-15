@@ -96,17 +96,33 @@ function renderCatalog(query = "") {
       progress.className = "paragraph-cloud-progress";
       const summary = AndrixProgress.summarizeParagraph(allAttempts, paragraph.id);
       const fullProgress = summary.full;
+      const masteryLabels = { repeat: "нужно повторить", requires_review: "требует повторения", mastered: "освоен", excellent: "отличный результат" };
+      const masteryPercent = summary.masteryPercent || 0;
+      const track = document.createElement("div");
+      track.className = "paragraph-mastery-track";
+      track.setAttribute("role", "progressbar");
+      track.setAttribute("aria-label", "Прогресс освоения параграфа");
+      track.setAttribute("aria-valuemin", "0");
+      track.setAttribute("aria-valuemax", "100");
+      track.setAttribute("aria-valuenow", String(masteryPercent));
+      const fill = document.createElement("span");
+      fill.style.width = masteryPercent + "%";
+      track.append(fill);
+      const label = document.createElement("div");
+      label.className = "paragraph-mastery-label";
+      label.innerHTML = `<strong>Освоение: ${masteryPercent}%</strong><span>${fullProgress.count ? masteryLabels[summary.mastery] : "по категориям"}</span>`;
+      progress.append(label, track);
       if (fullProgress.count > 0) {
-        const date = fullProgress.lastCompletedAt
-          ? new Date(fullProgress.lastCompletedAt).toLocaleDateString("ru-RU")
-          : "дата не указана";
-        progress.textContent = `Полный тест: ${fullProgress.latestResult.percent}% · лучший: ${fullProgress.bestPercent}% · попыток: ${fullProgress.count} · ${date} · ${{repeat:"нужно повторить", requires_review:"требует повторения", mastered:"освоен", excellent:"отличный результат"}[summary.mastery] || ""}`;
+        const date = fullProgress.lastCompletedAt ? new Date(fullProgress.lastCompletedAt).toLocaleDateString("ru-RU") : "дата не указана";
+        const detail = document.createElement("p");
+        detail.textContent = `Полный тест: ${fullProgress.latestResult.percent}% · лучший: ${fullProgress.bestPercent}% · попыток: ${fullProgress.count} · ${date}`;
+        progress.append(detail);
         progress.classList.add("has-results");
       } else {
-        const categoryCount = Object.values(summary.categories).filter((item) => item.count > 0).length;
-        progress.textContent = categoryCount
-          ? `Полный тест ещё не пройден · проверено категорий: ${categoryCount} из 4`
-          : "Полный тест ещё не пройден";
+        const categoryCount = summary.checkedCategories || 0;
+        const detail = document.createElement("p");
+        detail.textContent = categoryCount ? `Полный тест ещё не пройден · проверено категорий: ${categoryCount} из 4` : "Полный тест ещё не пройден";
+        progress.append(detail);
       }
       card.append(progress);
 
