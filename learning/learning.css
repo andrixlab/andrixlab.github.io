@@ -856,3 +856,99 @@ a:focus-visible {
   .question-dot { width: 34px; height: 34px; }
   .results-view > h1 { width: 128px; height: 128px; font-size: 2.35rem; }
 }
+
+
+/* Capybara achievement collection */
+.achievement-section {
+  margin: 24px 0;
+  padding: 19px;
+  border: 1px solid #e5d9c2;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #fbf6e9, #f4f0e5);
+}
+.achievement-section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+.achievement-section-heading .eyebrow {
+  margin: 0 0 3px;
+  font-size: .7rem;
+}
+.achievement-section-heading h2 {
+  margin: 0;
+  color: #444b39;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
+}
+.achievement-section-heading > span {
+  padding: 5px 10px;
+  border: 1px solid #dfd1b7;
+  border-radius: 999px;
+  color: #79694e;
+  background: #fffaf0;
+  font-size: .8rem;
+  font-weight: 750;
+}
+.achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.achievement-card {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #e5dccb;
+  border-radius: 14px;
+  background: #fffdf8;
+}
+.achievement-card img {
+  display: block;
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+}
+.achievement-card strong {
+  display: block;
+  color: #414837;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: .92rem;
+}
+.achievement-card p {
+  margin: 4px 0 0;
+  color: #777768;
+  font-size: .78rem;
+  line-height: 1.35;
+}
+.achievement-card.is-locked img {
+  filter: grayscale(1);
+  opacity: .38;
+}
+.achievement-card.is-locked strong {
+  color: #777768;
+}
+.achievement-state {
+  grid-column: 2;
+  color: #8c7958;
+  font-size: .7rem;
+  font-weight: 750;
+}
+.achievement-card.is-earned {
+  border-color: #d9c59e;
+  background: #fffaf0;
+}
+.achievement-card.is-earned .achievement-state {
+  color: #63734f;
+}
+@media (max-width: 600px) {
+  .achievement-section { padding: 14px; }
+  .achievement-grid { grid-template-columns: 1fr; }
+  .achievement-card { grid-template-columns: 68px minmax(0, 1fr); }
+  .achievement-card img { width: 68px; height: 68px; }
+}
