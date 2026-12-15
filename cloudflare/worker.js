@@ -80,20 +80,43 @@ export default {
       }
 
       if (path === "/api/progress" && request.method === "GET") {
+        // Общий прогресс строится только по полным тестам.
+        // Категориальные тесты показываются отдельно, работа над ошибками исключается.
         const result = await env.DB.prepare(`
-          SELECT a.paragraph_id, COUNT(*) AS attempts_count,
-            (SELECT latest.percent FROM attempts latest
-              WHERE latest.student_id = a.student_id
-                AND latest.paragraph_id = a.paragraph_id
-                AND latest.status = 'completed'
-              ORDER BY latest.completed_at DESC LIMIT 1) AS latest_percent,
-            MAX(a.percent) AS best_percent,
-            MAX(a.completed_at) AS last_completed_at
-          FROM attempts a
-          WHERE a.student_id = ? AND a.status = 'completed'
-          GROUP BY a.student_id, a.paragraph_id
+          SELECT paragraph_id, category_id, percent, correct_count,
+            total_questions, completed_at, source
+          FROM attempts
+          WHERE student_id = ? AND status = 'completed'
+          ORDER BY completed_at DESC
         `).bind(STUDENT_ID).all();
-        return response({ progress: result.results });
+
+        const grouped = new Map();
+        for (const row of result.results) {
+          if (!grouped.has(row.paragraph_id)) {
+            grouped.set(row.paragraph_id, {
+              paragraph_id: row.paragraph_id,
+              full_test: { attempts_count: 0, latest_percent: null, best_percent: null, last_completed_at: null },
+              categories: {}
+            });
+          }
+          const item = grouped.get(row.paragraph_id);
+          if (row.source === "review") continue;
+
+          const target = row.category_id
+            ? (item.categories[row.category_id] ||= { attempts_count: 0, latest_percent: null, best_percent: null, last_completed_at: null })
+            : item.full_test;
+
+          target.attempts_count += 1;
+          if (target.latest_percent === null) {
+            target.latest_percent = row.percent;
+            target.last_completed_at = row.completed_at;
+          }
+          target.best_percent = target.best_percent === null
+            ? row.percent
+            : Math.max(target.best_percent, row.percent);
+        }
+
+        return response({ progress: [...grouped.values()] });
       }
 
       if (path === "/api/attempts" && request.method === "POST") {
