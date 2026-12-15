@@ -1,0 +1,71 @@
+{
+  "source": {
+    "title": "История. Всеобщая история. История Древнего мира. 5 класс",
+    "authors": "В. Р. Мединский, А. О. Чубарьян",
+    "edition": "3-е издание, 2025",
+    "pages": "185–195",
+    "url": "https://djvu.online/file/k5FdnPbtlRoe1"
+  },
+  "bankVersion": "2026.12.15.6",
+  "lastCommit": "9df11cb330bfcbd8667761b9eade33004d759bea",
+  "policy": "Incremental audit: never re-audit questions with status source_verified unless the source text changes or a specific defect is reported. Structural screening does not equal factual verification.",
+  "paragraphs": {
+    "greek-science": {
+      "pages": "185–188",
+      "status": "in_progress",
+      "lastBatch": "2026-12-15",
+      "sourceVerified": [
+        "greek-science-060",
+        "greek-science-061",
+        "greek-science-062",
+        "greek-science-063"
+      ],
+      "structurallyScreened": true,
+      "remaining": "Проверить по источнику оставшиеся исходные вопросы; отдельно пересмотреть вопросы о гражданстве/демократии как второстепенный материал."
+    },
+    "greek-theatre": {
+      "pages": "189–192",
+      "status": "in_progress",
+      "lastBatch": "2026-12-15",
+      "sourceVerified": [
+        "greek-theatre-058",
+        "greek-theatre-059",
+        "greek-theatre-060",
+        "greek-theatre-061"
+      ],
+      "structurallyScreened": true,
+      "corrections": [
+        "greek-theatre-007: исправлена опечатка «Диферамбы» на «Дифирамбы»"
+      ],
+      "remaining": "Проверить по источнику оставшиеся исходные вопросы, особенно драматургов, постановки, устройство театра и награды."
+    },
+    "olympic-games": {
+      "pages": "193–195",
+      "status": "in_progress",
+      "lastBatch": "2026-12-15",
+      "sourceVerified": [
+        "olympic-games-066",
+        "olympic-games-067",
+        "olympic-games-068",
+        "olympic-games-069"
+      ],
+      "structurallyScreened": true,
+      "corrections": [
+        "olympic-games-069: уточнён хронологический отвлекающий вариант"
+      ],
+      "remaining": "Проверить по источнику оставшиеся исходные вопросы и отдельно проверить согласованность упоминаний лаврового/оливкового венка."
+    }
+  },
+  "removedForRedundancy": [
+    "greek-science-047",
+    "greek-theatre-017",
+    "greek-theatre-018",
+    "greek-theatre-019",
+    "greek-theatre-022",
+    "greek-theatre-055",
+    "olympic-games-038",
+    "olympic-games-042",
+    "olympic-games-063"
+  ],
+  "nextAuditRule": "При следующем проходе пропускать sourceVerified; начинать с remaining и исходных вопросов без статуса source_verified."
+}
