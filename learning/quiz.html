@@ -5,10 +5,41 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Демонстрационный тренажёр Andrix Learning по истории.">
     <title>Тренажёр — Andrix Learning</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <meta name="theme-color" content="#f5efe2">
+    <link rel="icon" href="./assets/icon-192.png" type="image/png">
     <link rel="stylesheet" href="./learning.css">
+    <script>
+      (() => {
+        window.__andrixLearningReady = false;
+        window.__andrixLearningFail = (message) => {
+          if (window.__andrixLearningReady) return;
+          const app = document.querySelector("#quiz-app");
+          if (!app) return;
+          app.innerHTML = "";
+          const title = document.createElement("h1"); title.textContent = "Тест не загрузился";
+          const detail = document.createElement("p"); detail.textContent = message;
+          const retry = document.createElement("button"); retry.type = "button"; retry.className = "primary-button"; retry.textContent = "Попробовать снова"; retry.addEventListener("click", () => location.reload());
+          const back = document.createElement("a"); back.href = "./index.html"; back.textContent = "Вернуться в каталог";
+          app.append(title, detail, retry, back); app.setAttribute("aria-busy", "false");
+          window.__andrixLearningReady = true; clearTimeout(window.__andrixLearningBootTimer);
+        };
+        window.addEventListener("error", (event) => {
+          if (event.target?.tagName === "SCRIPT") window.__andrixLearningFail("Не загрузился файл сценария. Проверьте подключение и повторите попытку.");
+          else if (!window.__andrixLearningReady && event.error) window.__andrixLearningFail("Ошибка JavaScript: " + event.message);
+        }, true);
+        window.addEventListener("unhandledrejection", () => {
+          if (!window.__andrixLearningReady) window.__andrixLearningFail("Не удалось завершить загрузку данных. Повторите попытку.");
+        });
+        window.__andrixLearningBootTimer = setTimeout(() => {
+          if (!window.__andrixLearningReady) window.__andrixLearningFail("Загрузка не завершилась за 20 секунд.");
+        }, 20000);
+      })();
+    </script>
     <script src="./engine.js" defer></script>
     <script src="./progress.js" defer></script>
-    <script src="./quiz.js?v=20261215-cloud1" defer></script>
+    <script src="./quiz.js?v=20261215-loadingfix-pwa" defer></script>
+    <script src="./pwa.js" defer></script>
   </head>
   <body>
     <header class="learning-header">
