@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Родительская история результатов Andrix Learning.">
+    <title>Результаты — Andrix Learning</title>
+    <link rel="stylesheet" href="./learning.css">
+    <script src="./parent.js" defer></script>
+    <style>
+      .parent-panel { padding: 24px; border: 1px solid var(--learning-line); border-radius: 18px; background: var(--learning-panel); }
+      .parent-login { display: grid; gap: 12px; max-width: 460px; }
+      .parent-login input { min-height: 46px; padding: 10px 13px; border: 1px solid var(--learning-line); border-radius: 10px; font: inherit; }
+      .parent-button { min-height: 44px; padding: 10px 16px; border: 0; border-radius: 10px; color: white; background: var(--learning-accent); font: inherit; font-weight: 700; cursor: pointer; }
+      .parent-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 20px 0; }
+      .parent-table-wrap { overflow-x: auto; }
+      .parent-table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+      .parent-table th, .parent-table td { padding: 12px 10px; border-bottom: 1px solid var(--learning-line); text-align: left; white-space: nowrap; }
+      .parent-table th { color: var(--learning-muted); font-size: .82rem; }
+      .parent-table button { padding: 7px 10px; border: 1px solid var(--learning-line); border-radius: 8px; background: white; cursor: pointer; }
+      .parent-detail { margin-top: 22px; }
+      .answer-row { padding: 14px 0; border-bottom: 1px solid var(--learning-line); }
+      .answer-row p { margin: 6px 0; }
+      .answer-correct { color: #167447; }
+      .answer-wrong { color: #b42318; }
+      .parent-muted { color: var(--learning-muted); }
+      [hidden] { display: none !important; }
+      @media (max-width: 600px) { .parent-panel { padding: 17px; } .parent-toolbar { align-items: flex-start; flex-direction: column; } }
+    </style>
+  </head>
+  <body>
+    <header class="learning-header">
+      <a class="learning-brand" href="../index.html">Andrix Lab</a>
+      <nav aria-label="Навигация Andrix Learning">
+        <a href="./index.html">История</a>
+        <a href="./parent.html" aria-current="page">Результаты</a>
+      </nav>
+    </header>
+    <main class="learning-main">
+      <section class="catalog-intro">
+        <p class="eyebrow">Andrix Learning · родительский доступ</p>
+        <h1>Результаты</h1>
+        <p>История попыток и ответы по каждому вопросу. Для доступа требуется родительский токен.</p>
+      </section>
+
+      <section class="parent-panel" id="login-panel">
+        <form class="parent-login" id="login-form">
+          <label for="parent-token"><strong>Родительский токен</strong></label>
+          <input id="parent-token" type="password" autocomplete="current-password" required placeholder="Введите PARENT_TOKEN">
+          <button class="parent-button" type="submit">Открыть результаты</button>
+          <p class="parent-muted">Токен не сохраняется на сайте. Не передавайте его ребёнку и не публикуйте.</p>
+        </form>
+      </section>
+
+      <section id="results-panel" hidden>
+        <div class="parent-toolbar">
+          <p id="results-status" class="catalog-status" role="status">Загружаем результаты…</p>
+          <button class="parent-button" id="refresh-button" type="button">Обновить</button>
+        </div>
+        <div class="parent-panel parent-table-wrap">
+          <table class="parent-table">
+            <thead><tr><th>Дата</th><th>Параграф</th><th>Результат</th><th>Правильно</th><th></th></tr></thead>
+            <tbody id="attempts-body"></tbody>
+          </table>
+        </div>
+        <section class="parent-panel parent-detail" id="attempt-detail" hidden>
+          <h2 id="detail-title">Ответы</h2>
+          <div id="detail-content"></div>
+        </section>
+      </section>
+    </main>
+    <footer class="learning-footer">
+      <span>Andrix Learning</span>
+      <a href="./index.html">Вернуться к истории</a>
+    </footer>
+  </body>
+</html>
