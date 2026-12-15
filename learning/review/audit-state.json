@@ -6,7 +6,7 @@
     "pages": "185–195",
     "url": "https://djvu.online/file/k5FdnPbtlRoe1"
   },
-  "bankVersion": "2026.12.15.7",
+  "bankVersion": "2026.12.15.8",
   "lastCommit": "9df11cb330bfcbd8667761b9eade33004d759bea",
   "policy": "Incremental audit: never re-audit questions with status source_verified unless the source text changes or a specific defect is reported. Structural screening does not equal factual verification.",
   "paragraphs": {
@@ -67,7 +67,8 @@
         "greek-science-060",
         "greek-science-061",
         "greek-science-062",
-        "greek-science-063"
+        "greek-science-063",
+        "greek-science-064"
       ],
       "structurallyScreened": true,
       "remaining": "Содержательная сверка текущей версии завершена. Повторно не проверять без изменения учебника или сигнала об ошибке.",
@@ -181,7 +182,8 @@
       ],
       "structurallyScreened": true,
       "corrections": [
-        "olympic-games-069: уточнён хронологический отвлекающий вариант"
+        "olympic-games-069: уточнён хронологический отвлекающий вариант",
+        "olympic-games-071: категория уточнена с chronology на knowledge, поскольку вопрос проверяет содержание первого дня, а не последовательность дат."
       ],
       "remaining": "Содержательная сверка текущей версии завершена. Повторно не проверять без изменения учебника или сигнала об ошибке.",
       "verifiedAgainst": "Учебник Мединского и Чубарьяна, 2025, соответствующий параграф целиком: основной текст, подписи, итоги, вопросы, задания и блоки источников."
