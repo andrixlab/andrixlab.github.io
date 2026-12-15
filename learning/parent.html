@@ -4,9 +4,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Родительская история результатов Andrix Learning.">
+    <meta name="theme-color" content="#45533e">
     <title>Результаты — Andrix Learning</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./assets/icon-192.png" type="image/png">
     <link rel="stylesheet" href="./learning.css">
     <script src="./parent.js" defer></script>
+    <script src="./pwa.js" defer></script>
     <style>
       .parent-panel { padding: 24px; border: 1px solid var(--learning-line); border-radius: 18px; background: var(--learning-panel); }
       .parent-login { display: grid; gap: 12px; max-width: 460px; }
@@ -23,7 +27,16 @@
       .answer-row p { margin: 6px 0; }
       .answer-correct { color: #167447; }
       .answer-wrong { color: #b42318; }
+      .answer-skipped { color: #956d12; }
       .parent-muted { color: var(--learning-muted); }
+      .parent-analytics { display: grid; grid-template-columns: repeat(auto-fit,minmax(180px,1fr)); gap: 12px; margin: 0 0 20px; }
+      .parent-metric, .parent-report { padding: 16px; border: 1px solid var(--learning-line); border-radius: 14px; background: var(--learning-panel); }
+      .parent-metric strong { display:block; font-size:1.5rem; }
+      .parent-metric span, .parent-report small { color:var(--learning-muted); }
+      .parent-chart { display:flex; align-items:end; gap:8px; min-height:140px; padding:16px; overflow-x:auto; }
+      .parent-chart-item { display:grid; justify-items:center; gap:6px; min-width:36px; flex:1; }
+      .parent-chart-bar { width:100%; min-height:3px; border-radius:6px 6px 0 0; background:var(--learning-accent); }
+      .parent-report-list { display:grid; gap:9px; }
       [hidden] { display: none !important; }
       @media (max-width: 600px) { .parent-panel { padding: 17px; } .parent-toolbar { align-items: flex-start; flex-direction: column; } }
     </style>
@@ -42,7 +55,6 @@
         <h1>Результаты</h1>
         <p>История попыток и ответы по каждому вопросу. Для доступа требуется родительский токен.</p>
       </section>
-
       <section class="parent-panel" id="login-panel">
         <form class="parent-login" id="login-form">
           <label for="parent-token"><strong>Родительский токен</strong></label>
@@ -51,12 +63,12 @@
           <p class="parent-muted">Токен не сохраняется на сайте. Не передавайте его ребёнку и не публикуйте.</p>
         </form>
       </section>
-
       <section id="results-panel" hidden>
         <div class="parent-toolbar">
           <p id="results-status" class="catalog-status" role="status">Загружаем результаты…</p>
           <button class="parent-button" id="refresh-button" type="button">Обновить</button>
         </div>
+        <div id="parent-analytics"></div>
         <div class="parent-panel parent-table-wrap">
           <table class="parent-table">
             <thead><tr><th>Дата</th><th>Параграф</th><th>Режим</th><th>Результат</th><th>Правильно</th><th></th></tr></thead>
