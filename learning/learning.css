@@ -120,3 +120,16 @@ h1 { margin: 0 0 14px; font-size: clamp(2.5rem, 8vw, 4rem); line-height: 1; }
 .assessment-card .assessment-kicker { color: var(--learning-accent); font-size: .78rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
 .assessment-card .assessment-progress { font-size: .88rem; font-weight: 650; }
 @media (max-width: 600px) { .assessment-card { align-items: stretch; flex-direction: column; } }
+
+
+/* Priority paragraphs for the current study plan */
+.paragraph-card-priority {
+  border-color: #e5b94d;
+  background: #fffaf0;
+  box-shadow: 0 0 0 2px #e5b94d22;
+}
+.paragraph-card-priority .paragraph-link { color: #704b08; }
+.paragraph-priority-label {
+  color: #80570b;
+  font-weight: 800;
+}

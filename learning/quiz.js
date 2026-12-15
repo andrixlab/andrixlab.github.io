@@ -90,25 +90,14 @@
         <p class="eyebrow">${escapeHtml(paragraph.sectionTitle)} · История</p>
         <h1>${escapeHtml(paragraph.title)}</h1>
         <p class="intro-copy">${assessment
-          ? "15 вопросов: по 5 из каждого параграфа. Вопросы и варианты ответов перемешиваются при каждой попытке. Результат сохранится в этом браузере."
-          : `Вопросов в параграфе: ${available}. Выберите объём попытки.`}</p>
+          ? "Проверочная работа."
+          : `Вопросов в банке: ${available}. Тест включает все вопросы параграфа. Порядок вопросов и вариантов ответов перемешивается.`}</p>
         ${notice ? `<p class="notice" role="status">${escapeHtml(notice)}</p>` : ""}
         ${incomplete ? `<div class="resume-panel"><div><strong>Есть незавершённая попытка</strong><p>${incomplete.confirmedQuestionIds.length} из ${incomplete.questions.length} ответов подтверждено</p></div><button class="primary-button" id="resume-attempt" type="button">Продолжить</button></div>` : ""}
-        ${assessment ? "" : `<fieldset class="count-picker"><legend>Количество вопросов</legend>
-          <label><input type="radio" name="question-count" value="5" checked><span>5</span></label>
-          <label><input type="radio" name="question-count" value="10"><span>10</span></label>
-          <label><input type="radio" name="question-count" value="15"><span>15</span></label>
-          <label><input type="radio" name="question-count" value="all"><span>Все</span></label>
-        </fieldset>`}
+
         <button class="primary-button start-button" id="start-attempt" type="button">Начать тест</button>
       </section>`;
-    app.querySelector("#start-attempt").addEventListener("click", () => {
-      if (assessment) startAttempt("all");
-      else {
-        const count = app.querySelector('input[name="question-count"]:checked').value;
-        startAttempt(count === "all" ? "all" : Number(count));
-      }
-    });
+    app.querySelector("#start-attempt").addEventListener("click", () => startAttempt("all"));
     app.querySelector("#resume-attempt")?.addEventListener("click", () => resumeAttempt(incomplete.id));
   }
 
