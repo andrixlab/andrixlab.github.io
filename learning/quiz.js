@@ -127,11 +127,12 @@
     const selected = attempt.selectedAnswers[question.id] || [];
     const isMulti = question.type === "multiple_choice";
     const kindLabel = { single_choice: "Один ответ", multiple_choice: "Несколько ответов", true_false: "Верно или неверно" }[question.type];
+    const categoryLabel = categoryTitles[question.category] || "";
     app.innerHTML = `
       <section class="question-view">
         <div class="quiz-progress-row"><span>Вопрос ${currentIndex + 1} из ${attempt.questions.length}</span><span>${answeredCount} отвечено</span></div>
         <div class="progress-track" role="progressbar" aria-label="Прогресс теста" aria-valuemin="0" aria-valuemax="${attempt.questions.length}" aria-valuenow="${answeredCount}"><span style="width:${Math.round((answeredCount / attempt.questions.length) * 100)}%"></span></div>
-        <p class="question-kind">${kindLabel}${isMulti ? " · отметьте все подходящие" : ""}</p>
+        <p class="question-kind">${categoryLabel ? `${categoryLabel} · ` : ""}${kindLabel}${isMulti ? " · отметьте все подходящие" : ""}</p>
         <h1 class="question-title">${escapeHtml(question.text)}</h1>
         <div class="option-list">${question.options.map((option) => `
           <label class="option-card ${selected.includes(option.id) ? "is-selected" : ""}">
