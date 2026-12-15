@@ -557,3 +557,53 @@ a:focus-visible {
     align-self: end;
   }
 }
+
+
+/* Illustrated history cards */
+.paragraph-card {
+  display: grid;
+  grid-template-columns: 82px minmax(0, 1fr);
+  column-gap: 14px;
+  align-content: start;
+}
+.paragraph-artwork {
+  grid-column: 1;
+  grid-row: 1 / span 3;
+  display: block;
+  width: 82px;
+  height: 82px;
+  border: 1px solid #e1d3bc;
+  border-radius: 13px;
+  object-fit: cover;
+  background: #eee5d3;
+}
+.paragraph-card h3,
+.paragraph-card .paragraph-meta,
+.paragraph-card .paragraph-cloud-progress,
+.paragraph-card .category-nav {
+  grid-column: 2;
+}
+.paragraph-card h3 {
+  align-self: end;
+  margin-bottom: 7px;
+}
+.paragraph-card .paragraph-cloud-progress {
+  margin-top: 10px;
+}
+.paragraph-card .category-nav {
+  margin-top: 10px;
+}
+@media (max-width: 600px) {
+  .paragraph-card {
+    grid-template-columns: 68px minmax(0, 1fr);
+    column-gap: 11px;
+  }
+  .paragraph-artwork {
+    width: 68px;
+    height: 68px;
+  }
+  .paragraph-card .paragraph-cloud-progress,
+  .paragraph-card .category-nav {
+    grid-column: 1 / -1;
+  }
+}
