@@ -195,21 +195,6 @@
             </div>
             ${latest ? `<p class="intro-last-attempt">Последняя попытка: ${new Date(latest.finishedAt).toLocaleString("ru-RU", { dateStyle: "short", timeStyle: "short" })} · ${latestResult.correct}/${latestResult.total} правильных</p>` : '<p class="intro-last-attempt">Завершённых попыток пока нет.</p>'}
           </section>
-          ${!categoryId ? `
-          <section class="achievement-section" aria-label="Достижения">
-            <div class="achievement-section-heading">
-              <div><p class="eyebrow">Коллекция исследователя</p><h2>Награды</h2></div>
-              <span>${achievements.filter((item) => item.earned).length} / ${achievements.length}</span>
-            </div>
-            <div class="achievement-grid">
-              ${achievements.map((item) => `
-                <article class="achievement-card ${item.earned ? "is-earned" : "is-locked"}">
-                  <img src="./assets/badge-${item.id}.png" alt="" loading="lazy">
-                  <div><strong>${escapeHtml(item.title)}</strong><p>${escapeHtml(item.description)}</p></div>
-                  <span class="achievement-state">${item.earned ? "Получено" : "Пока закрыто"}</span>
-                </article>`).join("")}
-            </div>
-          </section>
           ` : ""}
         ` : ""}
         ${!assessment && !categoryId ? `
