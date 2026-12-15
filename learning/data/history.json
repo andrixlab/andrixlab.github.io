@@ -12,7 +12,7 @@
         {
           "id": "ancient-greece-civilization",
           "title": "Минойская и микенская цивилизации",
-          "questionCount": 35
+          "questionCount": 37
         },
         {
           "id": "ancient-greece-religion",
@@ -22,22 +22,22 @@
         {
           "id": "homer-poems",
           "title": "Поэмы Гомера",
-          "questionCount": 35
+          "questionCount": 37
         },
         {
           "id": "greek-polis",
           "title": "Государство-полис в Древней Греции",
-          "questionCount": 35
+          "questionCount": 36
         },
         {
           "id": "greek-colonization",
           "title": "Великая греческая колонизация",
-          "questionCount": 35
+          "questionCount": 36
         },
         {
           "id": "north-black-sea",
           "title": "Северное Причерноморье",
-          "questionCount": 35
+          "questionCount": 36
         },
         {
           "id": "ancient-athens",
@@ -52,12 +52,12 @@
         {
           "id": "greco-persian-wars",
           "title": "Греко-персидские войны",
-          "questionCount": 36
+          "questionCount": 37
         },
         {
           "id": "athenian-democracy",
           "title": "Афинская демократия",
-          "questionCount": 36
+          "questionCount": 37
         },
         {
           "id": "greek-culture",
@@ -67,7 +67,7 @@
         {
           "id": "greek-daily-life",
           "title": "Повседневная жизнь древних греков",
-          "questionCount": 50
+          "questionCount": 51
         },
         {
           "id": "greek-science",
@@ -77,12 +77,12 @@
         {
           "id": "greek-theatre",
           "title": "Театр в жизни древних греков",
-          "questionCount": 50
+          "questionCount": 51
         },
         {
           "id": "olympic-games",
           "title": "Священный огонь Олимпии",
-          "questionCount": 50
+          "questionCount": 51
         }
       ]
     }
