@@ -12517,35 +12517,6 @@
       "category": "knowledge"
     },
     {
-      "id": "ancient-sparta-018",
-      "paragraphId": "ancient-sparta",
-      "type": "single_choice",
-      "text": "Как назывался совет старейшин в Спарте?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Герусия"
-        },
-        {
-          "id": "b",
-          "text": "Ареопаг"
-        },
-        {
-          "id": "c",
-          "text": "Гелиэя"
-        },
-        {
-          "id": "d",
-          "text": "Булэ"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Совет старейшин Спарты назывался герусией.",
-      "category": "terms"
-    },
-    {
       "id": "ancient-sparta-019",
       "paragraphId": "ancient-sparta",
       "type": "single_choice",
@@ -13124,35 +13095,6 @@
       ],
       "explanation": "Театр вырос из сельских праздников в честь Диониса — Великих Дионисий.",
       "category": "terms"
-    },
-    {
-      "id": "olympic-games-051",
-      "paragraphId": "olympic-games",
-      "type": "single_choice",
-      "text": "Что происходило в первый день Олимпийских игр?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Торжественные жертвоприношения Зевсу"
-        },
-        {
-          "id": "b",
-          "text": "Награждение победителей"
-        },
-        {
-          "id": "c",
-          "text": "Гонки на колесницах"
-        },
-        {
-          "id": "d",
-          "text": "Выбор новых правителей полисов"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "В первый день проводили торжественные жертвоприношения Зевсу, после чего начинались состязания.",
-      "category": "knowledge"
     },
     {
       "id": "olympic-games-052",
