@@ -17,6 +17,9 @@
     if (!Array.isArray(question.options) || question.options.length < 2) throw new Error(`Вопрос ${question.id}: нужно не менее двух вариантов.`);
     const optionIds = question.options.map((option) => option.id);
     if (new Set(optionIds).size !== optionIds.length) throw new Error(`Вопрос ${question.id}: ID вариантов должны быть уникальны.`);
+    if (question.type === "true_false" && optionIds.length !== 2) {
+      throw new Error(`Вопрос ${question.id}: true_false должен содержать ровно два варианта.`);
+    }
     if (!Array.isArray(question.correctOptionIds) || question.correctOptionIds.length === 0 || question.correctOptionIds.some((id) => !optionIds.includes(id))) {
       throw new Error(`Вопрос ${question.id}: проверьте correctOptionIds.`);
     }
