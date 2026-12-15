@@ -3,9 +3,15 @@ const catalogStatus = document.querySelector("#catalog-status");
 const searchInput = document.querySelector("#catalog-search");
 let historyContent = null;
 let questionContent = null;
-let cloudAttempts = [];
-let cloudProgressAvailable = false;
-const API_URL = "https://andrix-learning-api.ariiskii13.workers.dev/api/parent/attempts";
+function getLocalAttempts(paragraphId) {
+  if (!window.AndrixProgress) return [];
+  return AndrixProgress.completedFor(paragraphId)
+    .map((attempt) => ({
+      ...attempt,
+      result: AndrixQuizEngine.calculateResult(attempt)
+    }))
+    .sort((a, b) => new Date(b.finishedAt) - new Date(a.finishedAt));
+}
 const learningCategories = [{"id":"knowledge","title":"Основные знания"},{"id":"terms","title":"Термины"},{"id":"chronology","title":"Даты и хронология"},{"id":"analysis","title":"Источники и анализ"}];
 
 function renderCatalog(query = "") {
@@ -70,21 +76,17 @@ function renderCatalog(query = "") {
 
       const progress = document.createElement("div");
       progress.className = "paragraph-cloud-progress";
-      const attempts = cloudAttempts
-        .filter((attempt) => attempt.paragraph_id === paragraph.id)
-        .sort((a, b) => new Date(b.completed_at) - new Date(a.completed_at));
+      const attempts = getLocalAttempts(paragraph.id);
       if (attempts.length) {
         const latest = attempts[0];
-        const best = Math.max(...attempts.map((attempt) => Number(attempt.percent) || 0));
-        const date = latest.completed_at
-          ? new Date(latest.completed_at).toLocaleDateString("ru-RU")
+        const best = Math.max(...attempts.map((attempt) => attempt.result.percent));
+        const date = latest.finishedAt
+          ? new Date(latest.finishedAt).toLocaleDateString("ru-RU")
           : "дата не указана";
-        progress.textContent = `Последний результат: ${latest.percent ?? 0}% · лучший: ${best}% · попыток: ${attempts.length} · ${date}`;
+        progress.textContent = `Последний результат: ${latest.result.percent}% · лучший: ${best}% · попыток на этом устройстве: ${attempts.length} · ${date}`;
         progress.classList.add("has-results");
-      } else if (cloudProgressAvailable) {
-        progress.textContent = "Пока нет завершённых попыток";
       } else {
-        progress.textContent = "Облачная статистика временно недоступна";
+        progress.textContent = "На этом устройстве попыток пока нет";
       }
       card.append(progress);
 
@@ -136,21 +138,6 @@ function renderAssessmentProgress() {
   target.textContent = `Последний результат: ${result.correct}/${result.total} (${result.percent}%) · ${date} · попыток: ${attempts.length}`;
 }
 
-async function loadCloudAttempts() {
-  try {
-    const response = await fetch(API_URL, {
-      headers: { Authorization: `Bearer ${window.ANDRIX_PARENT_TOKEN}` }
-    });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const data = await response.json();
-    cloudAttempts = Array.isArray(data.attempts) ? data.attempts : [];
-    cloudProgressAvailable = true;
-  } catch (error) {
-    console.error("Andrix Learning cloud progress:", error);
-    cloudProgressAvailable = false;
-  }
-}
-
 async function loadCatalog() {
   try {
     const [catalogResponse, questionsResponse] = await Promise.all([
@@ -159,7 +146,6 @@ async function loadCatalog() {
     ]);
     if (!catalogResponse.ok || !questionsResponse.ok) throw new Error("Не удалось загрузить данные каталога.");
     [historyContent, questionContent] = await Promise.all([catalogResponse.json(), questionsResponse.json()]);
-    await loadCloudAttempts();
     renderCatalog();
     catalogRoot.setAttribute("aria-busy", "false");
   } catch (error) {
