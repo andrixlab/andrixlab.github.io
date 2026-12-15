@@ -27,7 +27,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Минойская цивилизация развивалась на острове Крит."
+      "explanation": "Минойская цивилизация развивалась на острове Крит.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-greece-civilization-002",
@@ -55,7 +56,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Кносс был одним из главных центров минойской цивилизации."
+      "explanation": "Кносс был одним из главных центров минойской цивилизации.",
+      "category": "terms"
     },
     {
       "id": "ancient-greece-civilization-003",
@@ -83,7 +85,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Микенскую цивилизацию создали ахейцы."
+      "explanation": "Микенскую цивилизацию создали ахейцы.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-greece-civilization-004",
@@ -111,7 +114,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Мегарон был главным помещением дворца с очагом."
+      "explanation": "Мегарон был главным помещением дворца с очагом.",
+      "category": "terms"
     },
     {
       "id": "ancient-greece-civilization-005",
@@ -139,7 +143,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Генрих Шлиман проводил раскопки Трои и Микен."
+      "explanation": "Генрих Шлиман проводил раскопки Трои и Микен.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-greece-religion-001",
@@ -167,7 +172,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Главных богов представляли живущими на горе Олимп."
+      "explanation": "Главных богов представляли живущими на горе Олимп.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-greece-religion-002",
@@ -195,7 +201,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Зевс считался верховным богом."
+      "explanation": "Зевс считался верховным богом.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-greece-religion-003",
@@ -223,7 +230,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Посейдон был богом моря."
+      "explanation": "Посейдон был богом моря.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-greece-religion-004",
@@ -251,7 +259,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Аид был владыкой подземного царства."
+      "explanation": "Аид был владыкой подземного царства.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-greece-religion-005",
@@ -281,7 +290,8 @@
         "b",
         "c"
       ],
-      "explanation": "Греческие боги были бессмертными, но наделялись человеческими чертами."
+      "explanation": "Греческие боги были бессмертными, но наделялись человеческими чертами.",
+      "category": "knowledge"
     },
     {
       "id": "homer-poems-001",
@@ -309,7 +319,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "С именем Гомера традиционно связывают «Илиаду» и «Одиссею»."
+      "explanation": "С именем Гомера традиционно связывают «Илиаду» и «Одиссею».",
+      "category": "knowledge"
     },
     {
       "id": "homer-poems-002",
@@ -337,7 +348,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "«Илиада» посвящена событиям Троянской войны."
+      "explanation": "«Илиада» посвящена событиям Троянской войны.",
+      "category": "knowledge"
     },
     {
       "id": "homer-poems-003",
@@ -365,7 +377,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Центральное место в поэме занимает гнев Ахилла."
+      "explanation": "Центральное место в поэме занимает гнев Ахилла.",
+      "category": "knowledge"
     },
     {
       "id": "homer-poems-004",
@@ -393,7 +406,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Поэма завершается погребением Гектора."
+      "explanation": "Поэма завершается погребением Гектора.",
+      "category": "knowledge"
     },
     {
       "id": "homer-poems-005",
@@ -421,7 +435,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "«Одиссея» рассказывает о долгом возвращении героя домой."
+      "explanation": "«Одиссея» рассказывает о долгом возвращении героя домой.",
+      "category": "knowledge"
     },
     {
       "id": "greek-polis-001",
@@ -449,7 +464,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Полис объединял город и окружающую сельскую территорию."
+      "explanation": "Полис объединял город и окружающую сельскую территорию.",
+      "category": "knowledge"
     },
     {
       "id": "greek-polis-002",
@@ -477,7 +493,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Формирование полисов относится к VIII–VI векам до н. э."
+      "explanation": "Формирование полисов относится к VIII–VI векам до н. э.",
+      "category": "chronology"
     },
     {
       "id": "greek-polis-003",
@@ -505,7 +522,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Агора была общественным и торговым центром."
+      "explanation": "Агора была общественным и торговым центром.",
+      "category": "terms"
     },
     {
       "id": "greek-polis-004",
@@ -533,7 +551,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Демосом называли народ в противоположность аристократии."
+      "explanation": "Демосом называли народ в противоположность аристократии.",
+      "category": "terms"
     },
     {
       "id": "greek-polis-005",
@@ -553,7 +572,8 @@
       "correctOptionIds": [
         "false"
       ],
-      "explanation": "Политические права принадлежали гражданам; женщины, метеки и рабы не имели полного набора прав."
+      "explanation": "Политические права принадлежали гражданам; женщины, метеки и рабы не имели полного набора прав.",
+      "category": "knowledge"
     },
     {
       "id": "greek-colonization-001",
@@ -581,7 +601,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Великая греческая колонизация относится к VIII–VI векам до н. э."
+      "explanation": "Великая греческая колонизация относится к VIII–VI векам до н. э.",
+      "category": "chronology"
     },
     {
       "id": "greek-colonization-002",
@@ -609,7 +630,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Главными причинами были нехватка земли и перенаселение."
+      "explanation": "Главными причинами были нехватка земли и перенаселение.",
+      "category": "knowledge"
     },
     {
       "id": "greek-colonization-003",
@@ -637,7 +659,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Ойкист возглавлял экспедицию и новое поселение."
+      "explanation": "Ойкист возглавлял экспедицию и новое поселение.",
+      "category": "terms"
     },
     {
       "id": "greek-colonization-004",
@@ -665,7 +688,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Метрополия — город-основатель колонии."
+      "explanation": "Метрополия — город-основатель колонии.",
+      "category": "terms"
     },
     {
       "id": "greek-colonization-005",
@@ -695,7 +719,8 @@
         "b",
         "c"
       ],
-      "explanation": "Пантикапей, Фанагория и Херсонес были греческими колониями."
+      "explanation": "Пантикапей, Фанагория и Херсонес были греческими колониями.",
+      "category": "knowledge"
     },
     {
       "id": "north-black-sea-001",
@@ -723,7 +748,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Освоение железа связано с началом железного века."
+      "explanation": "Освоение железа связано с началом железного века.",
+      "category": "knowledge"
     },
     {
       "id": "north-black-sea-002",
@@ -751,7 +777,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Киммерийцы были древнейшими известными обитателями этой территории."
+      "explanation": "Киммерийцы были древнейшими известными обитателями этой территории.",
+      "category": "knowledge"
     },
     {
       "id": "north-black-sea-003",
@@ -779,7 +806,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Скифы пришли с востока, из районов Средней Азии и Южной Сибири."
+      "explanation": "Скифы пришли с востока, из районов Средней Азии и Южной Сибири.",
+      "category": "knowledge"
     },
     {
       "id": "north-black-sea-004",
@@ -807,7 +835,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Расцвет Скифского царства пришёлся на IV век до н. э."
+      "explanation": "Расцвет Скифского царства пришёлся на IV век до н. э.",
+      "category": "chronology"
     },
     {
       "id": "north-black-sea-005",
@@ -835,7 +864,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Звериный стиль использовал образы животных и фантастических существ."
+      "explanation": "Звериный стиль использовал образы животных и фантастических существ.",
+      "category": "terms"
     },
     {
       "id": "ancient-athens-001",
@@ -863,7 +893,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "В Афинах было девять архонтов."
+      "explanation": "В Афинах было девять архонтов.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-athens-002",
@@ -891,7 +922,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Законы Драконта относятся к 621 году до н. э."
+      "explanation": "Законы Драконта относятся к 621 году до н. э.",
+      "category": "chronology"
     },
     {
       "id": "ancient-athens-003",
@@ -919,7 +951,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Реформы Солона относятся к 594 году до н. э."
+      "explanation": "Реформы Солона относятся к 594 году до н. э.",
+      "category": "chronology"
     },
     {
       "id": "ancient-athens-004",
@@ -949,7 +982,8 @@
         "b",
         "c"
       ],
-      "explanation": "Солон ликвидировал долговую зависимость и помогал вернуть проданных за границу афинян."
+      "explanation": "Солон ликвидировал долговую зависимость и помогал вернуть проданных за границу афинян.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-athens-005",
@@ -977,7 +1011,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Остракизм позволял голосованием изгнать человека, считавшегося угрозой демократии."
+      "explanation": "Остракизм позволял голосованием изгнать человека, считавшегося угрозой демократии.",
+      "category": "terms"
     },
     {
       "id": "ancient-sparta-001",
@@ -1005,7 +1040,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Спарта возникла после завоевания Лаконики дорийцами."
+      "explanation": "Спарта возникла после завоевания Лаконики дорийцами.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-sparta-002",
@@ -1033,7 +1069,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Илоты обрабатывали землю и зависели от спартиатов."
+      "explanation": "Илоты обрабатывали землю и зависели от спартиатов.",
+      "category": "terms"
     },
     {
       "id": "ancient-sparta-003",
@@ -1061,7 +1098,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "В Спарте существовала власть двух царей."
+      "explanation": "В Спарте существовала власть двух царей.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-sparta-004",
@@ -1089,7 +1127,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Пять эфоров контролировали соблюдение законов и царей."
+      "explanation": "Пять эфоров контролировали соблюдение законов и царей.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-sparta-005",
@@ -1109,7 +1148,8 @@
       "correctOptionIds": [
         "true"
       ],
-      "explanation": "Спартанские девушки занимались гимнастикой и бегом."
+      "explanation": "Спартанские девушки занимались гимнастикой и бегом.",
+      "category": "knowledge"
     },
     {
       "id": "greco-persian-wars-001",
@@ -1137,7 +1177,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Афины и Эретрия помогли восставшим против Персии полисам Малой Азии."
+      "explanation": "Афины и Эретрия помогли восставшим против Персии полисам Малой Азии.",
+      "category": "knowledge"
     },
     {
       "id": "greco-persian-wars-002",
@@ -1165,7 +1206,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Марафонская битва произошла в 490 году до н. э."
+      "explanation": "Марафонская битва произошла в 490 году до н. э.",
+      "category": "chronology"
     },
     {
       "id": "greco-persian-wars-003",
@@ -1193,7 +1235,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Афинским войском командовал Мильтиад."
+      "explanation": "Афинским войском командовал Мильтиад.",
+      "category": "knowledge"
     },
     {
       "id": "greco-persian-wars-004",
@@ -1221,7 +1264,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Фемистокл считал сильный флот важнейшей защитой Афин."
+      "explanation": "Фемистокл считал сильный флот важнейшей защитой Афин.",
+      "category": "knowledge"
     },
     {
       "id": "greco-persian-wars-005",
@@ -1249,7 +1293,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Победы при Платеях и Микале относятся к 479 году до н. э."
+      "explanation": "Победы при Платеях и Микале относятся к 479 году до н. э.",
+      "category": "chronology"
     },
     {
       "id": "athenian-democracy-001",
@@ -1277,7 +1322,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Афинский морской союз объединил полисы после побед над персами."
+      "explanation": "Афинский морской союз объединил полисы после побед над персами.",
+      "category": "terms"
     },
     {
       "id": "athenian-democracy-002",
@@ -1305,7 +1351,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Казна союза первоначально находилась на острове Делос."
+      "explanation": "Казна союза первоначально находилась на острове Делос.",
+      "category": "knowledge"
     },
     {
       "id": "athenian-democracy-003",
@@ -1333,7 +1380,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Феты служили гребцами, и значение их участия в защите полиса возросло."
+      "explanation": "Феты служили гребцами, и значение их участия в защите полиса возросло.",
+      "category": "knowledge"
     },
     {
       "id": "athenian-democracy-004",
@@ -1361,7 +1409,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Плата позволяла небогатым гражданам исполнять государственные обязанности."
+      "explanation": "Плата позволяла небогатым гражданам исполнять государственные обязанности.",
+      "category": "knowledge"
     },
     {
       "id": "athenian-democracy-005",
@@ -1389,7 +1438,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Народное собрание созывалось три-четыре раза в месяц."
+      "explanation": "Народное собрание созывалось три-четыре раза в месяц.",
+      "category": "knowledge"
     },
     {
       "id": "greek-culture-001",
@@ -1476,7 +1526,7 @@
         "a"
       ],
       "explanation": "«Копьеносец» — произведение Поликлета.",
-      "category": "terms"
+      "category": "knowledge"
     },
     {
       "id": "greek-culture-004",
@@ -1505,7 +1555,7 @@
         "a"
       ],
       "explanation": "«Афродита Книдская» — произведение Праксителя.",
-      "category": "terms"
+      "category": "knowledge"
     },
     {
       "id": "greek-culture-005",
@@ -1562,7 +1612,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Агора была центром общественной и торговой жизни."
+      "explanation": "Агора была центром общественной и торговой жизни.",
+      "category": "terms"
     },
     {
       "id": "greek-daily-life-002",
@@ -1590,7 +1641,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Обучение мальчиков обычно начиналось с семи лет."
+      "explanation": "Обучение мальчиков обычно начиналось с семи лет.",
+      "category": "chronology"
     },
     {
       "id": "greek-daily-life-003",
@@ -1618,7 +1670,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Палестра предназначалась для борьбы и гимнастики."
+      "explanation": "Палестра предназначалась для борьбы и гимнастики.",
+      "category": "terms"
     },
     {
       "id": "greek-daily-life-004",
@@ -1646,7 +1699,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "В восемнадцать лет юноши переходили к эфебии."
+      "explanation": "В восемнадцать лет юноши переходили к эфебии.",
+      "category": "chronology"
     },
     {
       "id": "greek-daily-life-005",
@@ -1666,7 +1720,8 @@
       "correctOptionIds": [
         "true"
       ],
-      "explanation": "В учебнике указана двухлетняя продолжительность эфебии."
+      "explanation": "В учебнике указана двухлетняя продолжительность эфебии.",
+      "category": "chronology"
     },
     {
       "id": "greek-science-001",
@@ -2129,35 +2184,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Минос — легендарный царь Крита, с именем которого связывали могущество острова."
-    },
-    {
-      "id": "ancient-greece-civilization-007",
-      "paragraphId": "ancient-greece-civilization",
-      "type": "single_choice",
-      "text": "Как называлось помещение с очагом в центре микенского дворца?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Мегарон"
-        },
-        {
-          "id": "b",
-          "text": "Агора"
-        },
-        {
-          "id": "c",
-          "text": "Орхестра"
-        },
-        {
-          "id": "d",
-          "text": "Портик"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Мегарон был главным залом микенского дворца."
+      "explanation": "Минос — легендарный царь Крита, с именем которого связывали могущество острова.",
+      "category": "terms"
     },
     {
       "id": "ancient-greece-civilization-008",
@@ -2187,7 +2215,8 @@
         "b",
         "c"
       ],
-      "explanation": "Микенские дворцы представляли собой укреплённые центры с хозяйственными помещениями и мегароном."
+      "explanation": "Микенские дворцы представляли собой укреплённые центры с хозяйственными помещениями и мегароном.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-greece-civilization-009",
@@ -2207,7 +2236,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Линейное письмо Б удалось прочитать; оно использовалось для хозяйственных записей."
+      "explanation": "Линейное письмо Б удалось прочитать; оно использовалось для хозяйственных записей.",
+      "category": "terms"
     },
     {
       "id": "ancient-greece-civilization-010",
@@ -2231,63 +2261,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Дворцы были центрами власти, хранения запасов и управления хозяйством."
-    },
-    {
-      "id": "ancient-greece-religion-006",
-      "paragraphId": "ancient-greece-religion",
-      "type": "single_choice",
-      "text": "Кто считался верховным богом древних греков?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Зевс"
-        },
-        {
-          "id": "b",
-          "text": "Аид"
-        },
-        {
-          "id": "c",
-          "text": "Посейдон"
-        },
-        {
-          "id": "d",
-          "text": "Аполлон"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Зевс считался верховным богом олимпийцев."
-    },
-    {
-      "id": "ancient-greece-religion-007",
-      "paragraphId": "ancient-greece-religion",
-      "type": "single_choice",
-      "text": "Кто, согласно мифам, властвовал над морем?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Посейдон"
-        },
-        {
-          "id": "b",
-          "text": "Гефест"
-        },
-        {
-          "id": "c",
-          "text": "Гермес"
-        },
-        {
-          "id": "d",
-          "text": "Арес"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Посейдон был богом морей и вод."
+      "explanation": "Дворцы были центрами власти, хранения запасов и управления хозяйством.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-greece-religion-008",
@@ -2315,7 +2290,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Афина считалась богиней мудрости и покровительницей города Афины."
+      "explanation": "Афина считалась богиней мудрости и покровительницей города Афины.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-greece-religion-009",
@@ -2345,7 +2321,8 @@
         "b",
         "c"
       ],
-      "explanation": "Греческие боги имели человеческий облик и характер, а мифы объясняли устройство мира."
+      "explanation": "Греческие боги имели человеческий облик и характер, а мифы объясняли устройство мира.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-greece-religion-010",
@@ -2365,7 +2342,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Боги в греческих мифах были бессмертны, обладали человеческим обликом и чувствами."
+      "explanation": "Боги в греческих мифах были бессмертны, обладали человеческим обликом и чувствами.",
+      "category": "knowledge"
     },
     {
       "id": "homer-poems-006",
@@ -2393,7 +2371,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "«Одиссея» рассказывает о долгом возвращении Одиссея на Итаку."
+      "explanation": "«Одиссея» рассказывает о долгом возвращении Одиссея на Итаку.",
+      "category": "knowledge"
     },
     {
       "id": "homer-poems-007",
@@ -2421,35 +2400,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Одиссей был царём Итаки и стремился вернуться к своей семье."
-    },
-    {
-      "id": "homer-poems-008",
-      "paragraphId": "homer-poems",
-      "type": "single_choice",
-      "text": "Какое событие лежит в основе «Илиады»?",
-      "options": [
-        {
-          "id": "a",
-          "text": "События Троянской войны"
-        },
-        {
-          "id": "b",
-          "text": "Возвращение аргонавтов"
-        },
-        {
-          "id": "c",
-          "text": "Основание Рима"
-        },
-        {
-          "id": "d",
-          "text": "Поход Александра Македонского"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "«Илиада» посвящена событиям Троянской войны."
+      "explanation": "Одиссей был царём Итаки и стремился вернуться к своей семье.",
+      "category": "knowledge"
     },
     {
       "id": "homer-poems-009",
@@ -2469,63 +2421,8 @@
       "correctOptionIds": [
         "b"
       ],
-      "explanation": "Поэма посвящена событиям последнего периода войны, а не всей её десятилетней истории."
-    },
-    {
-      "id": "homer-poems-010",
-      "paragraphId": "homer-poems",
-      "type": "single_choice",
-      "text": "Чем заканчивается повествование «Илиады»?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Погребением Гектора"
-        },
-        {
-          "id": "b",
-          "text": "Падением Трои"
-        },
-        {
-          "id": "c",
-          "text": "Возвращением Одиссея"
-        },
-        {
-          "id": "d",
-          "text": "Свадьбой Ахилла"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "«Илиада» завершается рассказом о погребении Гектора."
-    },
-    {
-      "id": "greek-polis-006",
-      "paragraphId": "greek-polis",
-      "type": "single_choice",
-      "text": "Как называлась главная площадь греческого полиса?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Агора"
-        },
-        {
-          "id": "b",
-          "text": "Акрополь"
-        },
-        {
-          "id": "c",
-          "text": "Мегарон"
-        },
-        {
-          "id": "d",
-          "text": "Ипподром"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Агора была общественным центром и местом торговли."
+      "explanation": "Поэма посвящена событиям последнего периода войны, а не всей её десятилетней истории.",
+      "category": "knowledge"
     },
     {
       "id": "greek-polis-007",
@@ -2553,7 +2450,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Акрополь располагался на возвышенности и обычно имел укрепления и храмы."
+      "explanation": "Акрополь располагался на возвышенности и обычно имел укрепления и храмы.",
+      "category": "knowledge"
     },
     {
       "id": "greek-polis-008",
@@ -2583,7 +2481,8 @@
         "b",
         "c"
       ],
-      "explanation": "Женщины, рабы и метеки не участвовали в политическом управлении полисом."
+      "explanation": "Женщины, рабы и метеки не участвовали в политическом управлении полисом.",
+      "category": "knowledge"
     },
     {
       "id": "greek-polis-009",
@@ -2611,7 +2510,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Фаланга — плотное построение тяжеловооружённых пехотинцев."
+      "explanation": "Фаланга — плотное построение тяжеловооружённых пехотинцев.",
+      "category": "terms"
     },
     {
       "id": "greek-polis-010",
@@ -2631,35 +2531,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Греки заимствовали основу алфавита у финикийцев и приспособили его для своего языка."
-    },
-    {
-      "id": "greek-colonization-006",
-      "paragraphId": "greek-colonization",
-      "type": "single_choice",
-      "text": "Как называли человека, который руководил основанием греческой колонии?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ойкист"
-        },
-        {
-          "id": "b",
-          "text": "Архонт"
-        },
-        {
-          "id": "c",
-          "text": "Стратег"
-        },
-        {
-          "id": "d",
-          "text": "Геронт"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Ойкист возглавлял переселение и основание колонии."
+      "explanation": "Греки заимствовали основу алфавита у финикийцев и приспособили его для своего языка.",
+      "category": "knowledge"
     },
     {
       "id": "greek-colonization-007",
@@ -2687,7 +2560,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Метрополия — город, из которого выходили переселенцы и основывали колонию."
+      "explanation": "Метрополия — город, из которого выходили переселенцы и основывали колонию.",
+      "category": "knowledge"
     },
     {
       "id": "greek-colonization-008",
@@ -2717,7 +2591,8 @@
         "b",
         "c"
       ],
-      "explanation": "Колонизация была связана с земельной теснотой, ростом населения и экономическими интересами."
+      "explanation": "Колонизация была связана с земельной теснотой, ростом населения и экономическими интересами.",
+      "category": "knowledge"
     },
     {
       "id": "greek-colonization-009",
@@ -2737,7 +2612,8 @@
       "correctOptionIds": [
         "b"
       ],
-      "explanation": "Колонии обычно были самостоятельными полисами, хотя сохраняли связи с метрополией."
+      "explanation": "Колонии обычно были самостоятельными полисами, хотя сохраняли связи с метрополией.",
+      "category": "knowledge"
     },
     {
       "id": "greek-colonization-010",
@@ -2765,7 +2641,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Понт Эвксинский — древнегреческое название Чёрного моря."
+      "explanation": "Понт Эвксинский — древнегреческое название Чёрного моря.",
+      "category": "knowledge"
     },
     {
       "id": "north-black-sea-006",
@@ -2793,7 +2670,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Скифы заняли степные пространства к северу от Чёрного и Азовского морей."
+      "explanation": "Скифы заняли степные пространства к северу от Чёрного и Азовского морей.",
+      "category": "knowledge"
     },
     {
       "id": "north-black-sea-007",
@@ -2821,7 +2699,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Пантикапей был столицей Боспорского царства."
+      "explanation": "Пантикапей был столицей Боспорского царства.",
+      "category": "terms"
     },
     {
       "id": "north-black-sea-008",
@@ -2849,7 +2728,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Геродот описал скифов и другие народы в своём историческом труде."
+      "explanation": "Геродот описал скифов и другие народы в своём историческом труде.",
+      "category": "knowledge"
     },
     {
       "id": "north-black-sea-009",
@@ -2869,7 +2749,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Боспорское царство сложилось в V веке до н. э. на берегах Керченского пролива."
+      "explanation": "Боспорское царство сложилось в V веке до н. э. на берегах Керченского пролива.",
+      "category": "knowledge"
     },
     {
       "id": "north-black-sea-010",
@@ -2897,35 +2778,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Филипп II одержал победу над Атеем в 339 году до н. э."
-    },
-    {
-      "id": "ancient-athens-006",
-      "paragraphId": "ancient-athens",
-      "type": "single_choice",
-      "text": "В каком году Солон был избран архонтом Афин?",
-      "options": [
-        {
-          "id": "a",
-          "text": "594 год до н. э."
-        },
-        {
-          "id": "b",
-          "text": "621 год до н. э."
-        },
-        {
-          "id": "c",
-          "text": "560 год до н. э."
-        },
-        {
-          "id": "d",
-          "text": "510 год до н. э."
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "В 594 году до н. э. афиняне избрали Солона архонтом."
+      "explanation": "Филипп II одержал победу над Атеем в 339 году до н. э.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-athens-007",
@@ -2955,7 +2809,8 @@
         "b",
         "c"
       ],
-      "explanation": "Солон отменил долговое рабство, установил имущественные разряды и создал Совет четырёхсот."
+      "explanation": "Солон отменил долговое рабство, установил имущественные разряды и создал Совет четырёхсот.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-athens-008",
@@ -2983,7 +2838,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Писистрат установил в Афинах тиранию."
+      "explanation": "Писистрат установил в Афинах тиранию.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-athens-009",
@@ -3011,7 +2867,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Тирания сыновей Писистрата завершилась в 510 году до н. э."
+      "explanation": "Тирания сыновей Писистрата завершилась в 510 году до н. э.",
+      "category": "chronology"
     },
     {
       "id": "ancient-athens-010",
@@ -3039,35 +2896,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Гелиэя была народным судом, в котором могли участвовать граждане."
-    },
-    {
-      "id": "ancient-sparta-006",
-      "paragraphId": "ancient-sparta",
-      "type": "single_choice",
-      "text": "Как называли порабощённых жителей Лаконики и Мессении?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Илоты"
-        },
-        {
-          "id": "b",
-          "text": "Периэки"
-        },
-        {
-          "id": "c",
-          "text": "Метеки"
-        },
-        {
-          "id": "d",
-          "text": "Эфебы"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Илоты составляли зависимое и многочисленное население Спарты."
+      "explanation": "Гелиэя была народным судом, в котором могли участвовать граждане.",
+      "category": "terms"
     },
     {
       "id": "ancient-sparta-007",
@@ -3095,7 +2925,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Периэки могли заниматься ремеслом и торговлей, но не имели полного гражданства."
+      "explanation": "Периэки могли заниматься ремеслом и торговлей, но не имели полного гражданства.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-sparta-008",
@@ -3123,7 +2954,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "В герусию входили геронты и два царя."
+      "explanation": "В герусию входили геронты и два царя.",
+      "category": "terms"
     },
     {
       "id": "ancient-sparta-009",
@@ -3151,7 +2983,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Эфоры осуществляли надзор за законами и деятельностью царей."
+      "explanation": "Эфоры осуществляли надзор за законами и деятельностью царей.",
+      "category": "terms"
     },
     {
       "id": "ancient-sparta-010",
@@ -3171,63 +3004,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Государственное воспитание было направлено прежде всего на подготовку будущих воинов."
-    },
-    {
-      "id": "greco-persian-wars-006",
-      "paragraphId": "greco-persian-wars",
-      "type": "single_choice",
-      "text": "В каком году произошло Марафонское сражение?",
-      "options": [
-        {
-          "id": "a",
-          "text": "490 год до н. э."
-        },
-        {
-          "id": "b",
-          "text": "480 год до н. э."
-        },
-        {
-          "id": "c",
-          "text": "479 год до н. э."
-        },
-        {
-          "id": "d",
-          "text": "449 год до н. э."
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "В 490 году до н. э. афиняне победили персидское войско при Марафоне."
-    },
-    {
-      "id": "greco-persian-wars-007",
-      "paragraphId": "greco-persian-wars",
-      "type": "single_choice",
-      "text": "Кто командовал афинянами в Марафонском сражении?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Мильтиад"
-        },
-        {
-          "id": "b",
-          "text": "Фемистокл"
-        },
-        {
-          "id": "c",
-          "text": "Леонид"
-        },
-        {
-          "id": "d",
-          "text": "Перикл"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Афинским войском при Марафоне руководил Мильтиад."
+      "explanation": "Государственное воспитание было направлено прежде всего на подготовку будущих воинов.",
+      "category": "knowledge"
     },
     {
       "id": "greco-persian-wars-008",
@@ -3255,7 +3033,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Фемистокл считал, что «деревянные стены» Афин — это военные корабли."
+      "explanation": "Фемистокл считал, что «деревянные стены» Афин — это военные корабли.",
+      "category": "knowledge"
     },
     {
       "id": "greco-persian-wars-009",
@@ -3283,7 +3062,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Оба известных события относятся к 480 году до н. э."
+      "explanation": "Оба известных события относятся к 480 году до н. э.",
+      "category": "chronology"
     },
     {
       "id": "greco-persian-wars-010",
@@ -3303,7 +3083,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Победа при Платеях стала важным этапом в отражении персидского вторжения."
+      "explanation": "Победа при Платеях стала важным этапом в отражении персидского вторжения.",
+      "category": "knowledge"
     },
     {
       "id": "athenian-democracy-006",
@@ -3331,7 +3112,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Народное собрание стало высшим органом законодательной власти."
+      "explanation": "Народное собрание стало высшим органом законодательной власти.",
+      "category": "terms"
     },
     {
       "id": "athenian-democracy-007",
@@ -3359,7 +3141,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Реформы Клисфена ослабили влияние родовой знати и расширили участие граждан."
+      "explanation": "Реформы Клисфена ослабили влияние родовой знати и расширили участие граждан.",
+      "category": "knowledge"
     },
     {
       "id": "athenian-democracy-008",
@@ -3387,7 +3170,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "При остракизме граждане писали имя на черепке-остраконе."
+      "explanation": "При остракизме граждане писали имя на черепке-остраконе.",
+      "category": "terms"
     },
     {
       "id": "athenian-democracy-009",
@@ -3415,7 +3199,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Клисфен разделил граждан на десять территориальных фил."
+      "explanation": "Клисфен разделил граждан на десять территориальных фил.",
+      "category": "knowledge"
     },
     {
       "id": "athenian-democracy-010",
@@ -3435,7 +3220,8 @@
       "correctOptionIds": [
         "b"
       ],
-      "explanation": "Политические права принадлежали только афинским гражданам-мужчинам."
+      "explanation": "Политические права принадлежали только афинским гражданам-мужчинам.",
+      "category": "knowledge"
     },
     {
       "id": "greek-culture-006",
@@ -3493,7 +3279,7 @@
         "a"
       ],
       "explanation": "Скульптор Фидий руководил художественным оформлением Акрополя.",
-      "category": "terms"
+      "category": "knowledge"
     },
     {
       "id": "greek-culture-008",
@@ -3522,7 +3308,7 @@
         "a"
       ],
       "explanation": "Парфенон был главным храмом Акрополя, посвящённым богине Афине.",
-      "category": "terms"
+      "category": "knowledge"
     },
     {
       "id": "greek-culture-009",
@@ -3601,7 +3387,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Палестра была местом занятий борьбой и гимнастикой."
+      "explanation": "Палестра была местом занятий борьбой и гимнастикой.",
+      "category": "terms"
     },
     {
       "id": "greek-daily-life-007",
@@ -3629,7 +3416,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "В учебнике указано, что обучение в школе начиналось с семи лет."
+      "explanation": "В учебнике указано, что обучение в школе начиналось с семи лет.",
+      "category": "chronology"
     },
     {
       "id": "greek-daily-life-008",
@@ -3657,7 +3445,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Эфебы проходили спортивную и военную подготовку."
+      "explanation": "Эфебы проходили спортивную и военную подготовку.",
+      "category": "terms"
     },
     {
       "id": "greek-daily-life-009",
@@ -3687,7 +3476,8 @@
         "b",
         "c"
       ],
-      "explanation": "Программа включала грамоту, арифметику, музыку и физическое воспитание."
+      "explanation": "Программа включала грамоту, арифметику, музыку и физическое воспитание.",
+      "category": "knowledge"
     },
     {
       "id": "greek-daily-life-010",
@@ -3707,7 +3497,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Гимнасии предназначались для физических упражнений и содержались государством."
+      "explanation": "Гимнасии предназначались для физических упражнений и содержались государством.",
+      "category": "knowledge"
     },
     {
       "id": "greek-science-006",
@@ -4013,35 +3804,6 @@
       "category": "knowledge"
     },
     {
-      "id": "olympic-games-007",
-      "paragraphId": "olympic-games",
-      "type": "single_choice",
-      "text": "В каком году, согласно преданию, состоялись первые Олимпийские игры?",
-      "options": [
-        {
-          "id": "a",
-          "text": "776 год до н. э."
-        },
-        {
-          "id": "b",
-          "text": "594 год до н. э."
-        },
-        {
-          "id": "c",
-          "text": "490 год до н. э."
-        },
-        {
-          "id": "d",
-          "text": "431 год до н. э."
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Традиционной датой первых Олимпийских игр считается 776 год до н. э.",
-      "category": "chronology"
-    },
-    {
       "id": "olympic-games-008",
       "paragraphId": "olympic-games",
       "type": "single_choice",
@@ -4146,7 +3908,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Дворец был центром управления и хозяйства микенского государства; укрепления защищали его."
+      "explanation": "Дворец был центром управления и хозяйства микенского государства; укрепления защищали его.",
+      "category": "analysis"
     },
     {
       "id": "ancient-greece-civilization-012",
@@ -4176,7 +3939,8 @@
         "b",
         "c"
       ],
-      "explanation": "Кносс связан с минойским Критом; микенские центры отличались укреплениями и использованием линейного письма Б."
+      "explanation": "Кносс связан с минойским Критом; микенские центры отличались укреплениями и использованием линейного письма Б.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-greece-civilization-013",
@@ -4204,7 +3968,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Учебник не сводит упадок к одной бесспорной причине."
+      "explanation": "Учебник не сводит упадок к одной бесспорной причине.",
+      "category": "analysis"
     },
     {
       "id": "ancient-greece-civilization-014",
@@ -4224,7 +3989,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Мегарон — характерное помещение микенского дворца."
+      "explanation": "Мегарон — характерное помещение микенского дворца.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-greece-civilization-015",
@@ -4252,7 +4018,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Дворцовые центры выполняли административные и хозяйственные функции."
+      "explanation": "Дворцовые центры выполняли административные и хозяйственные функции.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-greece-religion-011",
@@ -4280,7 +4047,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Мифы объясняли происхождение мира, природные явления и отношения людей и богов."
+      "explanation": "Мифы объясняли происхождение мира, природные явления и отношения людей и богов.",
+      "category": "analysis"
     },
     {
       "id": "ancient-greece-religion-012",
@@ -4310,7 +4078,8 @@
         "b",
         "c"
       ],
-      "explanation": "Боги были бессмертны, но изображались похожими на людей и вмешивались в их жизнь."
+      "explanation": "Боги были бессмертны, но изображались похожими на людей и вмешивались в их жизнь.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-greece-religion-013",
@@ -4338,7 +4107,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Посейдон считался богом моря."
+      "explanation": "Посейдон считался богом моря.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-greece-religion-014",
@@ -4358,7 +4128,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Богам приписывались человеческие чувства и поступки."
+      "explanation": "Богам приписывались человеческие чувства и поступки.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-greece-religion-015",
@@ -4386,7 +4157,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Греческие боги были бессмертными, но наделялись человеческими чертами."
+      "explanation": "Греческие боги были бессмертными, но наделялись человеческими чертами.",
+      "category": "analysis"
     },
     {
       "id": "homer-poems-011",
@@ -4414,7 +4186,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Поэмы отражают представления о героизме, чести, семье и обычаях."
+      "explanation": "Поэмы отражают представления о героизме, чести, семье и обычаях.",
+      "category": "analysis"
     },
     {
       "id": "homer-poems-012",
@@ -4444,7 +4217,8 @@
         "b",
         "c"
       ],
-      "explanation": "«Илиада» и «Одиссея» затрагивают темы чести, верности, испытаний и возвращения домой."
+      "explanation": "«Илиада» и «Одиссея» затрагивают темы чести, верности, испытаний и возвращения домой.",
+      "category": "knowledge"
     },
     {
       "id": "homer-poems-013",
@@ -4472,7 +4246,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Поэмы имеют разные сюжетные центры: война под Троей и возвращение на Итаку."
+      "explanation": "Поэмы имеют разные сюжетные центры: война под Троей и возвращение на Итаку.",
+      "category": "knowledge"
     },
     {
       "id": "homer-poems-014",
@@ -4492,7 +4267,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Это центральная тема поэмы «Одиссея»."
+      "explanation": "Это центральная тема поэмы «Одиссея».",
+      "category": "knowledge"
     },
     {
       "id": "homer-poems-015",
@@ -4520,7 +4296,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Финал «Илиады» — погребение Гектора, а не рассказ о падении Трои."
+      "explanation": "Финал «Илиады» — погребение Гектора, а не рассказ о падении Трои.",
+      "category": "analysis"
     },
     {
       "id": "greek-polis-011",
@@ -4548,7 +4325,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Полис включал город и прилегающую территорию, объединённые гражданской общиной."
+      "explanation": "Полис включал город и прилегающую территорию, объединённые гражданской общиной.",
+      "category": "analysis"
     },
     {
       "id": "greek-polis-012",
@@ -4578,7 +4356,8 @@
         "b",
         "c"
       ],
-      "explanation": "Агора была общественным и торговым центром полиса."
+      "explanation": "Агора была общественным и торговым центром полиса.",
+      "category": "knowledge"
     },
     {
       "id": "greek-polis-013",
@@ -4606,7 +4385,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Плотное построение обеспечивало защиту и силу совместного удара."
+      "explanation": "Плотное построение обеспечивало защиту и силу совместного удара.",
+      "category": "analysis"
     },
     {
       "id": "greek-polis-014",
@@ -4634,7 +4414,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Женщины, рабы и метеки обычно не обладали политическими правами."
+      "explanation": "Женщины, рабы и метеки обычно не обладали политическими правами.",
+      "category": "knowledge"
     },
     {
       "id": "greek-polis-015",
@@ -4654,7 +4435,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Полисы представляли собой независимые городские государства."
+      "explanation": "Полисы представляли собой независимые городские государства.",
+      "category": "knowledge"
     },
     {
       "id": "greek-colonization-011",
@@ -4682,7 +4464,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Колонии расширяли торговые связи и доступ к ресурсам."
+      "explanation": "Колонии расширяли торговые связи и доступ к ресурсам.",
+      "category": "analysis"
     },
     {
       "id": "greek-colonization-012",
@@ -4712,7 +4495,8 @@
         "b",
         "c"
       ],
-      "explanation": "Колонии были самостоятельными, но сохраняли культурные и торговые связи с городом-метрополией."
+      "explanation": "Колонии были самостоятельными, но сохраняли культурные и торговые связи с городом-метрополией.",
+      "category": "knowledge"
     },
     {
       "id": "greek-colonization-013",
@@ -4740,27 +4524,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Колонизация способствовала развитию торговли и распространению греческой культуры."
-    },
-    {
-      "id": "greek-colonization-014",
-      "paragraphId": "greek-colonization",
-      "type": "true_false",
-      "text": "Метрополия — это город, из которого переселенцы отправлялись основывать колонию.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Верно"
-        },
-        {
-          "id": "b",
-          "text": "Неверно"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Метрополия буквально понималась как город-мать."
+      "explanation": "Колонизация способствовала развитию торговли и распространению греческой культуры.",
+      "category": "knowledge"
     },
     {
       "id": "greek-colonization-015",
@@ -4788,7 +4553,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Причерноморские поселения участвовали в торговле сельскохозяйственными и ремесленными товарами."
+      "explanation": "Причерноморские поселения участвовали в торговле сельскохозяйственными и ремесленными товарами.",
+      "category": "analysis"
     },
     {
       "id": "north-black-sea-011",
@@ -4816,7 +4582,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Контакты с местным населением были важной частью жизни колоний и торговли."
+      "explanation": "Контакты с местным населением были важной частью жизни колоний и торговли.",
+      "category": "analysis"
     },
     {
       "id": "north-black-sea-012",
@@ -4846,7 +4613,8 @@
         "b",
         "c"
       ],
-      "explanation": "Пантикапей, Фанагория и Херсонес — греческие города Северного Причерноморья."
+      "explanation": "Пантикапей, Фанагория и Херсонес — греческие города Северного Причерноморья.",
+      "category": "knowledge"
     },
     {
       "id": "north-black-sea-013",
@@ -4874,7 +4642,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Боспорское царство сложилось вокруг Керченского пролива и включало разные группы населения."
+      "explanation": "Боспорское царство сложилось вокруг Керченского пролива и включало разные группы населения.",
+      "category": "analysis"
     },
     {
       "id": "north-black-sea-014",
@@ -4894,7 +4663,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Торговля связывала греческие колонии и население степей."
+      "explanation": "Торговля связывала греческие колонии и население степей.",
+      "category": "knowledge"
     },
     {
       "id": "north-black-sea-015",
@@ -4922,7 +4692,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Для скифского искусства характерен звериный стиль."
+      "explanation": "Для скифского искусства характерен звериный стиль.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-athens-011",
@@ -4950,7 +4721,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Солон отменил долговое рабство и распорядился убрать долговые столбы."
+      "explanation": "Солон отменил долговое рабство и распорядился убрать долговые столбы.",
+      "category": "analysis"
     },
     {
       "id": "ancient-athens-012",
@@ -4980,7 +4752,8 @@
         "b",
         "c"
       ],
-      "explanation": "Реформы Солона изменили порядок участия граждан в управлении и суде."
+      "explanation": "Реформы Солона изменили порядок участия граждан в управлении и суде.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-athens-013",
@@ -5008,7 +4781,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Писистрат стремился укрепить власть, поддерживая занятость и экономическую активность."
+      "explanation": "Писистрат стремился укрепить власть, поддерживая занятость и экономическую активность.",
+      "category": "analysis"
     },
     {
       "id": "ancient-athens-014",
@@ -5028,7 +4802,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Десять территориальных фил ослабили влияние родовой знати."
+      "explanation": "Десять территориальных фил ослабили влияние родовой знати.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-athens-015",
@@ -5056,7 +4831,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Остракизм был направлен против возможного установления единоличной власти."
+      "explanation": "Остракизм был направлен против возможного установления единоличной власти.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-sparta-011",
@@ -5084,7 +4860,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Военная подготовка определяла воспитание и повседневную жизнь полноправных спартанцев."
+      "explanation": "Военная подготовка определяла воспитание и повседневную жизнь полноправных спартанцев.",
+      "category": "analysis"
     },
     {
       "id": "ancient-sparta-012",
@@ -5114,7 +4891,8 @@
         "b",
         "c"
       ],
-      "explanation": "Учебник выделяет спартиатов, периэков и илотов."
+      "explanation": "Учебник выделяет спартиатов, периэков и илотов.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-sparta-013",
@@ -5142,7 +4920,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Илоты были зависимым населением, обеспечивавшим хозяйственную основу спартанского общества."
+      "explanation": "Илоты были зависимым населением, обеспечивавшим хозяйственную основу спартанского общества.",
+      "category": "analysis"
     },
     {
       "id": "ancient-sparta-014",
@@ -5162,7 +4941,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Так описан порядок принятия решений в спартанском полисе."
+      "explanation": "Так описан порядок принятия решений в спартанском полисе.",
+      "category": "knowledge"
     },
     {
       "id": "ancient-sparta-015",
@@ -5190,7 +4970,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Государственное воспитание формировало дисциплину, выносливость и военные навыки."
+      "explanation": "Государственное воспитание формировало дисциплину, выносливость и военные навыки.",
+      "category": "knowledge"
     },
     {
       "id": "greco-persian-wars-011",
@@ -5218,7 +4999,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Учебник указывает помощь восставшим как повод Дария начать поход против материковой Греции."
+      "explanation": "Учебник указывает помощь восставшим как повод Дария начать поход против материковой Греции.",
+      "category": "analysis"
     },
     {
       "id": "greco-persian-wars-012",
@@ -5248,7 +5030,8 @@
         "b",
         "d"
       ],
-      "explanation": "В 480 году Ксеркс вторгся в Грецию, состоялись Фермопилы и Саламин; Марафон был в 490 году."
+      "explanation": "В 480 году Ксеркс вторгся в Грецию, состоялись Фермопилы и Саламин; Марафон был в 490 году.",
+      "category": "knowledge"
     },
     {
       "id": "greco-persian-wars-013",
@@ -5276,7 +5059,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Фемистокл считал сильный флот необходимым для обороны от морской державы Персии."
+      "explanation": "Фемистокл считал сильный флот необходимым для обороны от морской державы Персии.",
+      "category": "analysis"
     },
     {
       "id": "greco-persian-wars-014",
@@ -5296,7 +5080,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Победа афинян разрушила представление о непобедимости персов."
+      "explanation": "Победа афинян разрушила представление о непобедимости персов.",
+      "category": "knowledge"
     },
     {
       "id": "greco-persian-wars-015",
@@ -5324,7 +5109,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Союз полисов позволил организовать совместную оборону."
+      "explanation": "Союз полисов позволил организовать совместную оборону.",
+      "category": "analysis"
     },
     {
       "id": "athenian-democracy-011",
@@ -5352,7 +5138,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Смешанное территориальное деление ослабляло влияние родовой знати."
+      "explanation": "Смешанное территориальное деление ослабляло влияние родовой знати.",
+      "category": "analysis"
     },
     {
       "id": "athenian-democracy-012",
@@ -5382,7 +5169,8 @@
         "b",
         "c"
       ],
-      "explanation": "Народное собрание, Совет пятисот и коллегия стратегов были афинскими институтами; герусия относилась к Спарте."
+      "explanation": "Народное собрание, Совет пятисот и коллегия стратегов были афинскими институтами; герусия относилась к Спарте.",
+      "category": "knowledge"
     },
     {
       "id": "athenian-democracy-013",
@@ -5410,7 +5198,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Афинская демократия была прямой, но круг участников был ограничен."
+      "explanation": "Афинская демократия была прямой, но круг участников был ограничен.",
+      "category": "knowledge"
     },
     {
       "id": "athenian-democracy-014",
@@ -5430,7 +5219,8 @@
       "correctOptionIds": [
         "b"
       ],
-      "explanation": "Изгнанный сохранял гражданский статус и имущество, но временно исключался из политической борьбы."
+      "explanation": "Изгнанный сохранял гражданский статус и имущество, но временно исключался из политической борьбы.",
+      "category": "knowledge"
     },
     {
       "id": "athenian-democracy-015",
@@ -5458,7 +5248,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Народное собрание стало высшим законодательным органом."
+      "explanation": "Народное собрание стало высшим законодательным органом.",
+      "category": "knowledge"
     },
     {
       "id": "greek-culture-011",
@@ -5598,7 +5389,7 @@
         "a"
       ],
       "explanation": "Афина считалась покровительницей города и символом его защиты.",
-      "category": "analysis"
+      "category": "knowledge"
     },
     {
       "id": "greek-daily-life-011",
@@ -5626,7 +5417,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Агора была центром торговли, общения и общественной жизни."
+      "explanation": "Агора была центром торговли, общения и общественной жизни.",
+      "category": "analysis"
     },
     {
       "id": "greek-daily-life-012",
@@ -5656,7 +5448,8 @@
         "b",
         "c"
       ],
-      "explanation": "Школьная программа включала грамоту, счёт и музыкальное образование."
+      "explanation": "Школьная программа включала грамоту, счёт и музыкальное образование.",
+      "category": "knowledge"
     },
     {
       "id": "greek-daily-life-013",
@@ -5684,7 +5477,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "В учебнике палестра описана как школа борьбы и гимнастики, гимнасий — как специальное учреждение для упражнений."
+      "explanation": "В учебнике палестра описана как школа борьбы и гимнастики, гимнасий — как специальное учреждение для упражнений.",
+      "category": "analysis"
     },
     {
       "id": "greek-daily-life-014",
@@ -5704,7 +5498,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Эфебия включала физические упражнения и военное обучение."
+      "explanation": "Эфебия включала физические упражнения и военное обучение.",
+      "category": "knowledge"
     },
     {
       "id": "greek-daily-life-015",
@@ -5732,7 +5527,8 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "В учебнике говорится, что девочки обычно не посещали школу; в Спарте существовала отдельная система воспитания девочек."
+      "explanation": "В учебнике говорится, что девочки обычно не посещали школу; в Спарте существовала отдельная система воспитания девочек.",
+      "category": "analysis"
     },
     {
       "id": "greek-science-011",
@@ -6180,7 +5976,8 @@
         "a"
       ],
       "explanation": "Микенская цивилизация существовала задолго до колонизации VIII–VI веков до н. э.; греко-персидские войны относятся к началу V века до н. э., а расцвет Афин при Перикле — к середине V века до н. э.",
-      "taskGroup": "хронология"
+      "taskGroup": "хронология",
+      "category": "chronology"
     },
     {
       "id": "greece-skills-002",
@@ -6209,7 +6006,8 @@
         "a"
       ],
       "explanation": "Марафон произошёл в 490 году до н. э.; Фермопилы и Саламин — в 480 году; Платеи — в 479 году; окончание войн учебник относит к 449 году до н. э.",
-      "taskGroup": "хронология"
+      "taskGroup": "хронология",
+      "category": "chronology"
     },
     {
       "id": "greece-skills-003",
@@ -6238,7 +6036,8 @@
         "a"
       ],
       "explanation": "Солон провёл реформы раньше; позднее установилась тирания Писистрата, а после её падения реформы провёл Клисфен.",
-      "taskGroup": "хронология"
+      "taskGroup": "хронология",
+      "category": "chronology"
     },
     {
       "id": "greece-skills-004",
@@ -6267,7 +6066,8 @@
         "a"
       ],
       "explanation": "После распада микенского мира наступили так называемые Тёмные века; затем сформировались полисы, а в VIII–VI веках до н. э. развернулась колонизация.",
-      "taskGroup": "хронология"
+      "taskGroup": "хронология",
+      "category": "chronology"
     },
     {
       "id": "greece-skills-005",
@@ -6326,7 +6126,8 @@
         "a"
       ],
       "explanation": "Солон известен афинскими реформами, Фемистокл — флотом, Леонид — защитой Фермопил, Фидий — скульптурой и работами на Акрополе.",
-      "taskGroup": "исторические пары"
+      "taskGroup": "исторические пары",
+      "category": "knowledge"
     },
     {
       "id": "greece-skills-007",
@@ -6355,7 +6156,8 @@
         "a"
       ],
       "explanation": "Все четыре термина в первом варианте соответствуют определениям, приведённым в учебном материале.",
-      "taskGroup": "исторические пары"
+      "taskGroup": "исторические пары",
+      "category": "knowledge"
     },
     {
       "id": "greece-skills-008",
@@ -6384,7 +6186,8 @@
         "a"
       ],
       "explanation": "Такова социальная структура Спарты, описанная в параграфе о Древней Спарте.",
-      "taskGroup": "исторические пары"
+      "taskGroup": "исторические пары",
+      "category": "knowledge"
     },
     {
       "id": "greece-skills-009",
@@ -6473,7 +6276,8 @@
         "a"
       ],
       "explanation": "Спартанский образ жизни, воспитание и дисциплина подчинялись интересам государства. Эта цитата приведена в учебнике в разделе «Работаем с источником» к параграфу о Спарте.",
-      "taskGroup": "работа с источником"
+      "taskGroup": "работа с источником",
+      "category": "knowledge"
     },
     {
       "id": "greece-skills-012",
@@ -6532,7 +6336,8 @@
         "a"
       ],
       "explanation": "Клятва эфебов подчёркивает верность родному полису, законам и обязанность защищать отечество.",
-      "taskGroup": "работа с источником"
+      "taskGroup": "работа с источником",
+      "category": "analysis"
     },
     {
       "id": "greece-skills-014",
@@ -6621,7 +6426,8 @@
         "a"
       ],
       "explanation": "Фемистокл убеждал афинян строить военный флот, поскольку считал его необходимым для противостояния Персии.",
-      "taskGroup": "комплексное задание"
+      "taskGroup": "комплексное задание",
+      "category": "analysis"
     },
     {
       "id": "greece-skills-017",
@@ -6650,7 +6456,8 @@
         "a"
       ],
       "explanation": "Нехватка земли, рост населения и торговые интересы были среди причин Великой греческой колонизации.",
-      "taskGroup": "комплексное задание"
+      "taskGroup": "комплексное задание",
+      "category": "knowledge"
     },
     {
       "id": "greece-skills-018",
@@ -6679,7 +6486,8 @@
         "a"
       ],
       "explanation": "Афины и Спарта были самостоятельными полисами с различными политическими и социальными устройствами.",
-      "taskGroup": "комплексное задание"
+      "taskGroup": "комплексное задание",
+      "category": "analysis"
     },
     {
       "id": "greece-skills-019",
@@ -7863,35 +7671,6 @@
       "category": "terms"
     },
     {
-      "id": "greek-theatre-024",
-      "paragraphId": "greek-theatre",
-      "type": "single_choice",
-      "text": "Кто такой хорег?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Состоятельный гражданин, за свой счёт осуществлявший постановку"
-        },
-        {
-          "id": "b",
-          "text": "Руководитель хора"
-        },
-        {
-          "id": "c",
-          "text": "Главный актёр трагедии"
-        },
-        {
-          "id": "d",
-          "text": "Судья Олимпийских игр"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Постановку на собственные средства осуществлял хорег, которого выбирали из состоятельных граждан.",
-      "category": "terms"
-    },
-    {
       "id": "greek-theatre-025",
       "paragraphId": "greek-theatre",
       "type": "single_choice",
@@ -8179,37 +7958,6 @@
         "a"
       ],
       "explanation": "В учебнике описаны первоначальные награды: козёл для автора трагедии, корзина фиг и амфора вина для автора комедии.",
-      "category": "knowledge"
-    },
-    {
-      "id": "greek-theatre-035",
-      "paragraphId": "greek-theatre",
-      "type": "multiple_choice",
-      "text": "Какие элементы входили в устройство древнегреческого театра?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Места для зрителей на склоне холма"
-        },
-        {
-          "id": "b",
-          "text": "Орхестра"
-        },
-        {
-          "id": "c",
-          "text": "Скена"
-        },
-        {
-          "id": "d",
-          "text": "Ипподром"
-        }
-      ],
-      "correctOptionIds": [
-        "a",
-        "b",
-        "c"
-      ],
-      "explanation": "Ипподром служил для гонок; театр включал зрительские места, орхестру и скену.",
       "category": "knowledge"
     },
     {
@@ -8664,35 +8412,6 @@
       "category": "knowledge"
     },
     {
-      "id": "olympic-games-018",
-      "paragraphId": "olympic-games",
-      "type": "single_choice",
-      "text": "В честь какого бога проводились Олимпийские игры?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Зевса"
-        },
-        {
-          "id": "b",
-          "text": "Аполлона"
-        },
-        {
-          "id": "c",
-          "text": "Диониса"
-        },
-        {
-          "id": "d",
-          "text": "Посейдона"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "Олимпийские игры проводили в честь верховного бога Зевса.",
-      "category": "knowledge"
-    },
-    {
       "id": "olympic-games-019",
       "paragraphId": "olympic-games",
       "type": "single_choice",
@@ -8719,64 +8438,6 @@
         "a"
       ],
       "explanation": "Лента времени параграфа указывает 776 год до н. э.",
-      "category": "knowledge"
-    },
-    {
-      "id": "olympic-games-020",
-      "paragraphId": "olympic-games",
-      "type": "single_choice",
-      "text": "Как часто проводились Олимпийские игры?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Один раз в четыре года"
-        },
-        {
-          "id": "b",
-          "text": "Каждый год"
-        },
-        {
-          "id": "c",
-          "text": "Один раз в два года"
-        },
-        {
-          "id": "d",
-          "text": "Один раз в десять лет"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "После первых игр они проводились один раз в четыре года.",
-      "category": "knowledge"
-    },
-    {
-      "id": "olympic-games-021",
-      "paragraphId": "olympic-games",
-      "type": "single_choice",
-      "text": "Что объявляли на время проведения Олимпийских игр?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Священный мир во всей Элладе"
-        },
-        {
-          "id": "b",
-          "text": "Обязательное переселение жителей в Олимпию"
-        },
-        {
-          "id": "c",
-          "text": "Отмену всех законов полисов"
-        },
-        {
-          "id": "d",
-          "text": "Запрет на проведение любых праздников"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "На период игр войны прекращались и устанавливался священный мир.",
       "category": "knowledge"
     },
     {
@@ -8893,35 +8554,6 @@
         "a"
       ],
       "explanation": "Первый день начинался с торжественных жертвоприношений Зевсу.",
-      "category": "knowledge"
-    },
-    {
-      "id": "olympic-games-026",
-      "paragraphId": "olympic-games",
-      "type": "single_choice",
-      "text": "Какие состязания входили в программу древних Олимпийских игр?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Бег, метание копья и диска, прыжки, борьба и кулачный бой"
-        },
-        {
-          "id": "b",
-          "text": "Плавание, фехтование и стрельба из лука"
-        },
-        {
-          "id": "c",
-          "text": "Шахматы, гребля и верховая езда"
-        },
-        {
-          "id": "d",
-          "text": "Только бег и гонки на колесницах"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "В параграфе перечислены бег, метание копья и диска, прыжки, борьба, кулачный бой и гонки на колесницах.",
       "category": "knowledge"
     },
     {
@@ -9318,35 +8950,6 @@
       ],
       "explanation": "При счёте лет до н. э. через четыре года после 776 года наступает 772 год до н. э.",
       "category": "chronology"
-    },
-    {
-      "id": "olympic-games-041",
-      "paragraphId": "olympic-games",
-      "type": "single_choice",
-      "text": "Почему Олимпийские игры имели общегреческое значение?",
-      "options": [
-        {
-          "id": "a",
-          "text": "В Олимпию приезжали участники и зрители из разных областей, а также философы и поэты"
-        },
-        {
-          "id": "b",
-          "text": "В играх участвовали только жители одного полиса"
-        },
-        {
-          "id": "c",
-          "text": "Игры проводились отдельно в каждом городе в разные дни"
-        },
-        {
-          "id": "d",
-          "text": "Олимпия была столицей единого греческого государства"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "В тексте сказано, что в Олимпию приезжали люди со всех уголков Средиземноморья.",
-      "category": "analysis"
     },
     {
       "id": "olympic-games-042",
@@ -11092,35 +10695,6 @@
       "category": "knowledge"
     },
     {
-      "id": "greek-culture-030",
-      "paragraphId": "greek-culture",
-      "type": "single_choice",
-      "text": "Кто создал скульптуру «Копьеносец»?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Поликлет"
-        },
-        {
-          "id": "b",
-          "text": "Фидий"
-        },
-        {
-          "id": "c",
-          "text": "Пракситель"
-        },
-        {
-          "id": "d",
-          "text": "Калликрат"
-        }
-      ],
-      "correctOptionIds": [
-        "a"
-      ],
-      "explanation": "В параграфе «Копьеносец» назван одним из лучших образцов скульптуры Поликлета.",
-      "category": "terms"
-    },
-    {
       "id": "greek-culture-031",
       "paragraphId": "greek-culture",
       "type": "single_choice",
@@ -11352,7 +10926,7 @@
         "c"
       ],
       "explanation": "В источнике названы амфоры, кратеры и чаши-килики.",
-      "category": "analysis"
+      "category": "knowledge"
     },
     {
       "id": "greek-culture-039",
@@ -11381,7 +10955,7 @@
         "a"
       ],
       "explanation": "В тексте источника сказано, что темой росписей главным образом были мифологические сюжеты.",
-      "category": "analysis"
+      "category": "knowledge"
     },
     {
       "id": "greek-culture-040",
@@ -11938,7 +11512,7 @@
         "false"
       ],
       "explanation": "Так описана краснофигурная техника. В чернофигурной фигуры покрывали чёрным, а фон оставался красным.",
-      "category": "analysis"
+      "category": "knowledge"
     },
     {
       "id": "greek-culture-060",
@@ -11981,6 +11555,1604 @@
       ],
       "explanation": "В подписи к иллюстрации прямо сказано, что все работы на Акрополе выполняли афинские граждане.",
       "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-civilization-016",
+      "paragraphId": "ancient-greece-civilization",
+      "type": "single_choice",
+      "text": "Какую роль играли минойские дворцы в хозяйственной жизни Крита?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В них хранили и учитывали поступавшие продукты и изделия"
+        },
+        {
+          "id": "b",
+          "text": "Они служили только крепостями для войска"
+        },
+        {
+          "id": "c",
+          "text": "В них проходили выборы народного собрания"
+        },
+        {
+          "id": "d",
+          "text": "Они использовались исключительно как храмы"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Во дворце находились кладовые и архивы; чиновники учитывали поступавшую продукцию и её распределение.",
+      "category": "analysis"
+    },
+    {
+      "id": "ancient-greece-civilization-017",
+      "paragraphId": "ancient-greece-civilization",
+      "type": "multiple_choice",
+      "text": "Какие признаки свидетельствовали о развитии минойской цивилизации? Выберите все подходящие варианты.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Многолюдные города и развитая морская торговля"
+        },
+        {
+          "id": "b",
+          "text": "Дворцы с водопроводом и ванными комнатами"
+        },
+        {
+          "id": "c",
+          "text": "Использование письменности для учёта"
+        },
+        {
+          "id": "d",
+          "text": "Отсутствие ремесла и обмена"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Учебник описывает города, дворцы с инженерными удобствами, ремесло, торговлю и письменность.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-civilization-018",
+      "paragraphId": "ancient-greece-civilization",
+      "type": "single_choice",
+      "text": "Чем микенские дворцы отличались от критских?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Они были укреплёнными крепостями с мощными стенами"
+        },
+        {
+          "id": "b",
+          "text": "Они строились только из дерева на берегу моря"
+        },
+        {
+          "id": "c",
+          "text": "В них не было помещений для хранения запасов"
+        },
+        {
+          "id": "d",
+          "text": "Их центром была открытая торговая площадь"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Микенские дворцы, в отличие от критских, имели мощные оборонительные стены.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-civilization-019",
+      "paragraphId": "ancient-greece-civilization",
+      "type": "single_choice",
+      "text": "Как называли греческие племена, создавшие микенские государства?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ахейцы"
+        },
+        {
+          "id": "b",
+          "text": "Дорийцы"
+        },
+        {
+          "id": "c",
+          "text": "Ионийцы"
+        },
+        {
+          "id": "d",
+          "text": "Эолийцы"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Микенские дворцовые царства создали ахейские племена.",
+      "category": "terms"
+    },
+    {
+      "id": "ancient-greece-civilization-020",
+      "paragraphId": "ancient-greece-civilization",
+      "type": "single_choice",
+      "text": "Какой вывод о причинах гибели минойской цивилизации соответствует учебнику?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Единого мнения нет; большинство учёных связывает гибель с вторжением ахейцев"
+        },
+        {
+          "id": "b",
+          "text": "Она погибла исключительно из-за землетрясения"
+        },
+        {
+          "id": "c",
+          "text": "Её уничтожили персы"
+        },
+        {
+          "id": "d",
+          "text": "Она прекратила существование после объединения с Афинами"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Учебник подчёркивает отсутствие единого мнения и приводит наиболее распространённую версию о вторжении ахейцев.",
+      "category": "analysis"
+    },
+    {
+      "id": "ancient-greece-religion-016",
+      "paragraphId": "ancient-greece-religion",
+      "type": "single_choice",
+      "text": "Как древние греки представляли отношения между богами и людьми?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Боги могли вмешиваться в жизнь людей и влиять на их судьбы"
+        },
+        {
+          "id": "b",
+          "text": "Боги никогда не обращали внимания на людей"
+        },
+        {
+          "id": "c",
+          "text": "Люди считались сильнее богов"
+        },
+        {
+          "id": "d",
+          "text": "Боги не имели человеческих чувств"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "В мифах боги вмешивались в дела людей, помогали им или вредили, испытывали человеческие чувства.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-religion-017",
+      "paragraphId": "ancient-greece-religion",
+      "type": "multiple_choice",
+      "text": "Какие божества связаны с подземным царством в изложении учебника?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Аид"
+        },
+        {
+          "id": "b",
+          "text": "Персефона"
+        },
+        {
+          "id": "c",
+          "text": "Посейдон"
+        },
+        {
+          "id": "d",
+          "text": "Гермес"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b"
+      ],
+      "explanation": "Аид и Персефона представлены владыками подземного царства.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-religion-018",
+      "paragraphId": "ancient-greece-religion",
+      "type": "single_choice",
+      "text": "Кто, согласно мифу, помогал умершим попасть в царство Аида?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Харон"
+        },
+        {
+          "id": "b",
+          "text": "Цербер"
+        },
+        {
+          "id": "c",
+          "text": "Геракл"
+        },
+        {
+          "id": "d",
+          "text": "Гефест"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Харон перевозил души умерших через реку в подземное царство.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-religion-019",
+      "paragraphId": "ancient-greece-religion",
+      "type": "single_choice",
+      "text": "Какую роль в мифах выполнял Цербер?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Охранял вход в царство мёртвых"
+        },
+        {
+          "id": "b",
+          "text": "Перевозил души через реку"
+        },
+        {
+          "id": "c",
+          "text": "Сопровождал Зевса на Олимпе"
+        },
+        {
+          "id": "d",
+          "text": "Охранял храм Афины"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "В учебнике Цербер назван трёхглавым псом, сторожившим вход в царство мёртвых.",
+      "category": "knowledge"
+    },
+    {
+      "id": "homer-poems-016",
+      "paragraphId": "homer-poems",
+      "type": "single_choice",
+      "text": "Какой эпизод лежит в основе конфликта Ахилла с Агамемноном в «Илиаде»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Агамемнон отнял у Ахилла пленницу Брисеиду"
+        },
+        {
+          "id": "b",
+          "text": "Одиссей отказался отплыть на Итаку"
+        },
+        {
+          "id": "c",
+          "text": "Гектор похитил оружие Зевса"
+        },
+        {
+          "id": "d",
+          "text": "Приам изгнал Париса из Трои"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Ссора из-за Брисеиды становится причиной гнева Ахилла, с которого начинается поэма.",
+      "category": "knowledge"
+    },
+    {
+      "id": "homer-poems-017",
+      "paragraphId": "homer-poems",
+      "type": "single_choice",
+      "text": "Кто из героев «Илиады» был главным защитником Трои?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Гектор"
+        },
+        {
+          "id": "b",
+          "text": "Патрокл"
+        },
+        {
+          "id": "c",
+          "text": "Менелай"
+        },
+        {
+          "id": "d",
+          "text": "Агамемнон"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Гектор — троянский воин и главный защитник города.",
+      "category": "knowledge"
+    },
+    {
+      "id": "homer-poems-018",
+      "paragraphId": "homer-poems",
+      "type": "single_choice",
+      "text": "Как Одиссей спасся от циклопа Полифема?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Он и спутники выбрались из пещеры под брюхом баранов"
+        },
+        {
+          "id": "b",
+          "text": "Он победил циклопа в открытом бою"
+        },
+        {
+          "id": "c",
+          "text": "Ему помог Посейдон"
+        },
+        {
+          "id": "d",
+          "text": "Он построил подземный ход"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Одиссей спрятал спутников под баранами, которых циклоп выпускал из пещеры.",
+      "category": "knowledge"
+    },
+    {
+      "id": "homer-poems-019",
+      "paragraphId": "homer-poems",
+      "type": "single_choice",
+      "text": "Почему Одиссею было трудно вернуться на Итаку?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Боги и Посейдон препятствовали его возвращению"
+        },
+        {
+          "id": "b",
+          "text": "Итака была захвачена персами"
+        },
+        {
+          "id": "c",
+          "text": "Он забыл дорогу домой"
+        },
+        {
+          "id": "d",
+          "text": "Его корабль был уничтожен троянцами"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Путешествие осложнялось вмешательством богов; Посейдон преследовал Одиссея после ослепления Полифема.",
+      "category": "analysis"
+    },
+    {
+      "id": "greek-polis-018",
+      "paragraphId": "greek-polis",
+      "type": "single_choice",
+      "text": "Где обычно располагался акрополь по отношению к агоре?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На возвышении, рядом с которой находилась агора"
+        },
+        {
+          "id": "b",
+          "text": "В гавани за пределами городских стен"
+        },
+        {
+          "id": "c",
+          "text": "В сельской округе вдали от города"
+        },
+        {
+          "id": "d",
+          "text": "На равнине у границы полиса"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Агора обычно находилась у подножия акрополя, который строили на возвышении.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-polis-019",
+      "paragraphId": "greek-polis",
+      "type": "single_choice",
+      "text": "Как называли свободных чужеземцев, живших в греческом полисе, но не имевших гражданских прав?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Метеки"
+        },
+        {
+          "id": "b",
+          "text": "Гоплиты"
+        },
+        {
+          "id": "c",
+          "text": "Аристократы"
+        },
+        {
+          "id": "d",
+          "text": "Архонты"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Метеки были свободными чужеземцами без гражданских прав и собственного земельного надела.",
+      "category": "terms"
+    },
+    {
+      "id": "greek-polis-020",
+      "paragraphId": "greek-polis",
+      "type": "single_choice",
+      "text": "Почему торговля была особенно важна для греческих полисов?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Земли Греции не могли прокормить всё население, поэтому приходилось ввозить зерно и другие товары"
+        },
+        {
+          "id": "b",
+          "text": "Полисы не умели производить ремесленные изделия"
+        },
+        {
+          "id": "c",
+          "text": "Греки не занимались земледелием"
+        },
+        {
+          "id": "d",
+          "text": "Торговля была обязательным религиозным обрядом"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Из-за нехватки плодородной земли полисы ввозили продовольствие; торговля также обеспечивала сбыт ремесленных изделий.",
+      "category": "analysis"
+    },
+    {
+      "id": "greek-polis-021",
+      "paragraphId": "greek-polis",
+      "type": "single_choice",
+      "text": "Какое новшество греки внесли в финикийскую письменность при создании своего алфавита?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Добавили знаки для гласных звуков"
+        },
+        {
+          "id": "b",
+          "text": "Заменили все буквы рисунками"
+        },
+        {
+          "id": "c",
+          "text": "Отказались от обозначения согласных"
+        },
+        {
+          "id": "d",
+          "text": "Стали записывать слова только цифрами"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Греки использовали финикийскую основу и добавили знаки гласных звуков.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-polis-022",
+      "paragraphId": "greek-polis",
+      "type": "single_choice",
+      "text": "Кого называли гоплитами?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Тяжеловооружённых пеших воинов"
+        },
+        {
+          "id": "b",
+          "text": "Конных лучников"
+        },
+        {
+          "id": "c",
+          "text": "Чужеземных торговцев"
+        },
+        {
+          "id": "d",
+          "text": "Служителей храмов"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Гоплитами называли тяжеловооружённых пеших воинов.",
+      "category": "terms"
+    },
+    {
+      "id": "greek-colonization-016",
+      "paragraphId": "greek-colonization",
+      "type": "single_choice",
+      "text": "Почему переселенцы брали с собой священный огонь из родного полиса?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Он символизировал связь с родиной и её богами-покровителями"
+        },
+        {
+          "id": "b",
+          "text": "Он был нужен для плавки металла в пути"
+        },
+        {
+          "id": "c",
+          "text": "Он служил сигналом для торговых кораблей"
+        },
+        {
+          "id": "d",
+          "text": "Он использовался для освещения маяков"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Перед отплытием переселенцы приносили жертвы богам-покровителям и брали священный огонь с родных алтарей.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-colonization-017",
+      "paragraphId": "greek-colonization",
+      "type": "single_choice",
+      "text": "Какое название получил район греческих колоний на юге Италии и Сицилии?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Великая Греция"
+        },
+        {
+          "id": "b",
+          "text": "Малая Азия"
+        },
+        {
+          "id": "c",
+          "text": "Эллада Восточная"
+        },
+        {
+          "id": "d",
+          "text": "Понт Эвксинский"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Колонии на побережье Италии и Сицилии образовали район, называвшийся Великой Грецией.",
+      "category": "terms"
+    },
+    {
+      "id": "greek-colonization-018",
+      "paragraphId": "greek-colonization",
+      "type": "single_choice",
+      "text": "Какой город учебник называет самой северной греческой колонией?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Танаис"
+        },
+        {
+          "id": "b",
+          "text": "Фанагория"
+        },
+        {
+          "id": "c",
+          "text": "Пантикапей"
+        },
+        {
+          "id": "d",
+          "text": "Херсонес"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Танаис был основан в устье Дона и назван самой северной колонией.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-colonization-019",
+      "paragraphId": "greek-colonization",
+      "type": "single_choice",
+      "text": "Какой город стал столицей Боспорского царства?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Пантикапей"
+        },
+        {
+          "id": "b",
+          "text": "Ольвия"
+        },
+        {
+          "id": "c",
+          "text": "Танаис"
+        },
+        {
+          "id": "d",
+          "text": "Горгиппия"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Пантикапей после расширения территории по обе стороны Боспора Киммерийского стал столицей Боспорского царства.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-colonization-020",
+      "paragraphId": "greek-colonization",
+      "type": "single_choice",
+      "text": "Какое утверждение о колониях и метрополиях верно?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Колонии были самостоятельными государствами, но сохраняли дружеские связи с метрополией"
+        },
+        {
+          "id": "b",
+          "text": "Колонии являлись обычными провинциями метрополии"
+        },
+        {
+          "id": "c",
+          "text": "Метрополия не поддерживала никаких связей с колониями"
+        },
+        {
+          "id": "d",
+          "text": "Колонии не имели права вести торговлю"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Колонии не зависели политически от метрополии, но поддерживали с ней дружеские отношения.",
+      "category": "analysis"
+    },
+    {
+      "id": "north-black-sea-016",
+      "paragraphId": "north-black-sea",
+      "type": "single_choice",
+      "text": "Какой народ сменил скифов в господстве над степями Причерноморья со II века до н. э.?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сарматы"
+        },
+        {
+          "id": "b",
+          "text": "Киммерийцы"
+        },
+        {
+          "id": "c",
+          "text": "Готы"
+        },
+        {
+          "id": "d",
+          "text": "Финикийцы"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Со II века до н. э. в степях Причерноморья господствовали сарматы.",
+      "category": "knowledge"
+    },
+    {
+      "id": "north-black-sea-017",
+      "paragraphId": "north-black-sea",
+      "type": "single_choice",
+      "text": "Как назывался характерный художественный стиль скифов?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Звериный стиль"
+        },
+        {
+          "id": "b",
+          "text": "Краснофигурный стиль"
+        },
+        {
+          "id": "c",
+          "text": "Дорический стиль"
+        },
+        {
+          "id": "d",
+          "text": "Геометрический стиль"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Для скифского искусства характерны изображения животных в определённых позах — звериный стиль.",
+      "category": "terms"
+    },
+    {
+      "id": "north-black-sea-018",
+      "paragraphId": "north-black-sea",
+      "type": "single_choice",
+      "text": "В каком году погиб царь скифов Атей в сражении с войском Филиппа II?",
+      "options": [
+        {
+          "id": "a",
+          "text": "339 году до н. э."
+        },
+        {
+          "id": "b",
+          "text": "490 году до н. э."
+        },
+        {
+          "id": "c",
+          "text": "776 году до н. э."
+        },
+        {
+          "id": "d",
+          "text": "338 году до н. э."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Учебник указывает поражение скифов и гибель Атея в 339 году до н. э.",
+      "category": "chronology"
+    },
+    {
+      "id": "north-black-sea-019",
+      "paragraphId": "north-black-sea",
+      "type": "single_choice",
+      "text": "Какие товары составляли основу торговли Боспорского царства?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Хлеб, рыба, скот, кожа и меха"
+        },
+        {
+          "id": "b",
+          "text": "Только оливковое масло и мрамор"
+        },
+        {
+          "id": "c",
+          "text": "Только оружие и военные корабли"
+        },
+        {
+          "id": "d",
+          "text": "Шёлк, чай и фарфор"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Боспоряне продавали хлеб и другие продукты, а также торговали скотом, кожей, рыбой и мехами.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-athens-016",
+      "paragraphId": "ancient-athens",
+      "type": "single_choice",
+      "text": "Как назывался совет афинской знати, заседавший на холме Ареса?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ареопаг"
+        },
+        {
+          "id": "b",
+          "text": "Совет пятисот"
+        },
+        {
+          "id": "c",
+          "text": "Гелиэя"
+        },
+        {
+          "id": "d",
+          "text": "Народное собрание"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Название ареопаг связано с холмом Ареса, где проходили заседания совета знати.",
+      "category": "terms"
+    },
+    {
+      "id": "ancient-athens-017",
+      "paragraphId": "ancient-athens",
+      "type": "single_choice",
+      "text": "Какую главную проблему афинского крестьянства помогли решить реформы Солона?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Долговую зависимость и долговое рабство"
+        },
+        {
+          "id": "b",
+          "text": "Недостаток военных кораблей"
+        },
+        {
+          "id": "c",
+          "text": "Отсутствие храмов"
+        },
+        {
+          "id": "d",
+          "text": "Запрет на участие в торговле"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Солон отменил долговое рабство и освободил афинян, попавших в зависимость из-за долгов.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-athens-018",
+      "paragraphId": "ancient-athens",
+      "type": "single_choice",
+      "text": "Как называлась форма единоличной власти, установленная Писистратом в Афинах?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Тирания"
+        },
+        {
+          "id": "b",
+          "text": "Демократия"
+        },
+        {
+          "id": "c",
+          "text": "Олигархия"
+        },
+        {
+          "id": "d",
+          "text": "Аристократия"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Писистрат установил в Афинах тиранию.",
+      "category": "terms"
+    },
+    {
+      "id": "ancient-athens-019",
+      "paragraphId": "ancient-athens",
+      "type": "single_choice",
+      "text": "Какое событие произошло в Афинах в 510 году до н. э.?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Падение тирании"
+        },
+        {
+          "id": "b",
+          "text": "Запись законов Драконта"
+        },
+        {
+          "id": "c",
+          "text": "Избрание Солона архонтом"
+        },
+        {
+          "id": "d",
+          "text": "Начало Пелопоннесской войны"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "В 510 году до н. э. в Афинах пала тирания.",
+      "category": "chronology"
+    },
+    {
+      "id": "ancient-sparta-016",
+      "paragraphId": "ancient-sparta",
+      "type": "single_choice",
+      "text": "Как назывались полноправные граждане Спарты?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Спартиаты"
+        },
+        {
+          "id": "b",
+          "text": "Илоты"
+        },
+        {
+          "id": "c",
+          "text": "Периэки"
+        },
+        {
+          "id": "d",
+          "text": "Метеки"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Спартиаты составляли привилегированную группу полноправных граждан Спарты.",
+      "category": "terms"
+    },
+    {
+      "id": "ancient-sparta-017",
+      "paragraphId": "ancient-sparta",
+      "type": "single_choice",
+      "text": "Какую роль играли периэки в спартанском обществе?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Были лично свободными жителями, занимавшимися ремеслом и торговлей, но не имели политических прав"
+        },
+        {
+          "id": "b",
+          "text": "Были рабами, обрабатывавшими землю спартиатов"
+        },
+        {
+          "id": "c",
+          "text": "Избирали царей и эфоров"
+        },
+        {
+          "id": "d",
+          "text": "Составляли только царскую охрану"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Периэки были свободными, но не участвовали в управлении Спартой.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-sparta-019",
+      "paragraphId": "ancient-sparta",
+      "type": "single_choice",
+      "text": "Почему спартанское государство уделяло большое внимание воспитанию мальчиков?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Оно стремилось подготовить дисциплинированных и выносливых воинов"
+        },
+        {
+          "id": "b",
+          "text": "Оно готовило будущих мореплавателей и торговцев"
+        },
+        {
+          "id": "c",
+          "text": "Оно стремилось обучить всех граждан философии"
+        },
+        {
+          "id": "d",
+          "text": "Оно заменяло семейное воспитание изучением ремёсел"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Государственное воспитание было направлено прежде всего на военную подготовку и дисциплину.",
+      "category": "analysis"
+    },
+    {
+      "id": "greco-persian-wars-016",
+      "paragraphId": "greco-persian-wars",
+      "type": "single_choice",
+      "text": "Какое сражение произошло в 480 году до н. э. в узком проливе у острова Саламин?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Морское сражение при Саламине"
+        },
+        {
+          "id": "b",
+          "text": "Марафонское сражение"
+        },
+        {
+          "id": "c",
+          "text": "Битва при Платеях"
+        },
+        {
+          "id": "d",
+          "text": "Битва при Херонее"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Саламинское морское сражение произошло 28 сентября 480 года до н. э.",
+      "category": "chronology"
+    },
+    {
+      "id": "greco-persian-wars-017",
+      "paragraphId": "greco-persian-wars",
+      "type": "single_choice",
+      "text": "Почему греческие триеры получили преимущество в Саламинском проливе?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В узком проливе персидские корабли потеряли строй и манёвренность"
+        },
+        {
+          "id": "b",
+          "text": "Персидский флот отказался вступать в бой"
+        },
+        {
+          "id": "c",
+          "text": "Греческие корабли были значительно крупнее"
+        },
+        {
+          "id": "d",
+          "text": "Персы не имели гребцов"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "В узком проливе персидские корабли сбивались в кучу и теряли управление, что облегчило атаки греков.",
+      "category": "analysis"
+    },
+    {
+      "id": "greco-persian-wars-018",
+      "paragraphId": "greco-persian-wars",
+      "type": "single_choice",
+      "text": "В каком году произошло сражение при Платеях?",
+      "options": [
+        {
+          "id": "a",
+          "text": "479 году до н. э."
+        },
+        {
+          "id": "b",
+          "text": "490 году до н. э."
+        },
+        {
+          "id": "c",
+          "text": "480 году до н. э."
+        },
+        {
+          "id": "d",
+          "text": "449 году до н. э."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "В 479 году до н. э. объединённое греческое войско победило персов при Платеях.",
+      "category": "chronology"
+    },
+    {
+      "id": "greco-persian-wars-019",
+      "paragraphId": "greco-persian-wars",
+      "type": "single_choice",
+      "text": "Как завершились греко-персидские войны согласно учебнику?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В 449 году до н. э. был заключён мир, признавший независимость греческих полисов"
+        },
+        {
+          "id": "b",
+          "text": "Персия подчинила себе все греческие полисы"
+        },
+        {
+          "id": "c",
+          "text": "Афины заключили союз с Ксерксом против Спарты"
+        },
+        {
+          "id": "d",
+          "text": "Греки переселились в Малую Азию"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "В 449 году до н. э. был заключён мир; персы признали независимость греческих полисов.",
+      "category": "chronology"
+    },
+    {
+      "id": "athenian-democracy-016",
+      "paragraphId": "athenian-democracy",
+      "type": "single_choice",
+      "text": "Какой орган готовил вопросы для обсуждения Народным собранием Афин?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Совет пятисот"
+        },
+        {
+          "id": "b",
+          "text": "Ареопаг"
+        },
+        {
+          "id": "c",
+          "text": "Гелиэя"
+        },
+        {
+          "id": "d",
+          "text": "Коллегия эфоров"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Вопросы для Народного собрания готовил Совет пятисот.",
+      "category": "knowledge"
+    },
+    {
+      "id": "athenian-democracy-017",
+      "paragraphId": "athenian-democracy",
+      "type": "single_choice",
+      "text": "На какой срок избирали высших должностных лиц — магистратов в Афинах?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На один год"
+        },
+        {
+          "id": "b",
+          "text": "На пять лет"
+        },
+        {
+          "id": "c",
+          "text": "Пожизненно"
+        },
+        {
+          "id": "d",
+          "text": "На четыре года"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Магистратов избирали сроком на один год, после чего они отчитывались о работе.",
+      "category": "knowledge"
+    },
+    {
+      "id": "athenian-democracy-018",
+      "paragraphId": "athenian-democracy",
+      "type": "single_choice",
+      "text": "Как назывался афинский суд, в который ежегодно избирали 6000 человек?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Гелиэя"
+        },
+        {
+          "id": "b",
+          "text": "Ареопаг"
+        },
+        {
+          "id": "c",
+          "text": "Совет пятисот"
+        },
+        {
+          "id": "d",
+          "text": "Герусия"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Гелиэя была судом присяжных; ежегодно в неё избирали 6000 человек.",
+      "category": "terms"
+    },
+    {
+      "id": "athenian-democracy-019",
+      "paragraphId": "athenian-democracy",
+      "type": "single_choice",
+      "text": "Откуда Перикл брал средства на крупное строительство и украшение Афин?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Из казны Афинского морского союза"
+        },
+        {
+          "id": "b",
+          "text": "Из казны Персидской державы"
+        },
+        {
+          "id": "c",
+          "text": "Из личной казны царя Спарты"
+        },
+        {
+          "id": "d",
+          "text": "Из налогов македонских колоний"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Учебник отмечает, что Перикл использовал для строительства средства казны Афинского морского союза.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-culture-062",
+      "paragraphId": "greek-culture",
+      "type": "single_choice",
+      "text": "Какое сооружение служило парадным входом в ансамбль Афинского Акрополя?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Пропилеи"
+        },
+        {
+          "id": "b",
+          "text": "Эрехтейон"
+        },
+        {
+          "id": "c",
+          "text": "Парфенон"
+        },
+        {
+          "id": "d",
+          "text": "Храм Ники"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Пропилеи представляли собой монументальные ворота, через которые входили на Акрополь.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-culture-063",
+      "paragraphId": "greek-culture",
+      "type": "single_choice",
+      "text": "Какой материал использовали для изготовления античных ваз, описанных в параграфе?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Глину"
+        },
+        {
+          "id": "b",
+          "text": "Слоновую кость"
+        },
+        {
+          "id": "c",
+          "text": "Чистое золото"
+        },
+        {
+          "id": "d",
+          "text": "Железо"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Вазы изготавливали из глины; роспись наносили на поверхность сосуда.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-daily-life-057",
+      "paragraphId": "greek-daily-life",
+      "type": "single_choice",
+      "text": "Какую функцию выполняли гимнасии помимо физических упражнений?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Были местом общения, где философы и поэты беседовали и учили красиво говорить"
+        },
+        {
+          "id": "b",
+          "text": "Служили только рынками для продажи оружия"
+        },
+        {
+          "id": "c",
+          "text": "Использовались исключительно как военные казармы"
+        },
+        {
+          "id": "d",
+          "text": "В них проводили заседания Народного собрания"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "В гимнасиях находились помещения для бесед философов и поэтов; желающие могли учиться красиво говорить.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-daily-life-058",
+      "paragraphId": "greek-daily-life",
+      "type": "single_choice",
+      "text": "Что происходило с афинскими юношами после завершения двухлетней эфебии?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Они считались полноправными гражданами"
+        },
+        {
+          "id": "b",
+          "text": "Они становились рабами государства"
+        },
+        {
+          "id": "c",
+          "text": "Их отправляли в колонии"
+        },
+        {
+          "id": "d",
+          "text": "Они получали право стать архонтами пожизненно"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "После двухлетней подготовки эфебы считались полноправными гражданами.",
+      "category": "chronology"
+    },
+    {
+      "id": "greek-daily-life-059",
+      "paragraphId": "greek-daily-life",
+      "type": "single_choice",
+      "text": "Какую роль играли поэмы Гомера в обучении греческих мальчиков?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На их примерах ученики знакомились с языком и учились на поступках героев"
+        },
+        {
+          "id": "b",
+          "text": "Их использовали только для обучения арифметике"
+        },
+        {
+          "id": "c",
+          "text": "Их изучали исключительно будущие жрецы"
+        },
+        {
+          "id": "d",
+          "text": "Они заменяли все занятия физической подготовкой"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Чтение и декламация «Илиады» и «Одиссеи» знакомили учеников с литературным языком и примерами героев.",
+      "category": "analysis"
+    },
+    {
+      "id": "greek-science-051",
+      "paragraphId": "greek-science",
+      "type": "single_choice",
+      "text": "Какое различие между Геродотом и Фукидидом подчёркивает учебник?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Геродот опирался в том числе на устные рассказы, а Фукидид стремился отбирать наиболее достоверные свидетельства и объяснять события без вмешательства богов"
+        },
+        {
+          "id": "b",
+          "text": "Геродот занимался медициной, а Фукидид — математикой"
+        },
+        {
+          "id": "c",
+          "text": "Фукидид писал мифы, а Геродот создавал философские диалоги"
+        },
+        {
+          "id": "d",
+          "text": "Оба объясняли все события исключительно волей богов"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Учебник сопоставляет методы историков: Геродот собирал рассказы и впечатления, Фукидид критически отбирал свидетельства и избегал сверхъестественных объяснений.",
+      "category": "analysis"
+    },
+    {
+      "id": "greek-science-052",
+      "paragraphId": "greek-science",
+      "type": "single_choice",
+      "text": "Какую надпись на храме Аполлона в Дельфах связывали с философией Сократа?",
+      "options": [
+        {
+          "id": "a",
+          "text": "«Познай самого себя»"
+        },
+        {
+          "id": "b",
+          "text": "«Побеждай врагов»"
+        },
+        {
+          "id": "c",
+          "text": "«Сила в богатстве»"
+        },
+        {
+          "id": "d",
+          "text": "«Знай своё место»"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Надпись «Познай самого себя» стала девизом Сократа.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-science-053",
+      "paragraphId": "greek-science",
+      "type": "single_choice",
+      "text": "Какую идею Аристотель развивал в учении о логике?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Основы доказательства и последовательного обоснования мысли"
+        },
+        {
+          "id": "b",
+          "text": "Правила строительства военных кораблей"
+        },
+        {
+          "id": "c",
+          "text": "Способы обработки земли"
+        },
+        {
+          "id": "d",
+          "text": "Систему олимпийских состязаний"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Аристотель разрабатывал доказательства и заложил основы логики.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-theatre-051",
+      "paragraphId": "greek-theatre",
+      "type": "single_choice",
+      "text": "Как называли руководителя хора в древнегреческой трагедии?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Корифей"
+        },
+        {
+          "id": "b",
+          "text": "Хорег"
+        },
+        {
+          "id": "c",
+          "text": "Сатир"
+        },
+        {
+          "id": "d",
+          "text": "Эфеб"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Руководителя хора называли корифеем; хорег же организовывал постановку на свои средства.",
+      "category": "terms"
+    },
+    {
+      "id": "greek-theatre-052",
+      "paragraphId": "greek-theatre",
+      "type": "single_choice",
+      "text": "Какую роль играли маски и обувь на высокой подошве в трагедии?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Помогали актёрам быть заметными зрителям на больших театральных площадках"
+        },
+        {
+          "id": "b",
+          "text": "Обозначали принадлежность актёра к определённому полису"
+        },
+        {
+          "id": "c",
+          "text": "Использовались только во время комедий"
+        },
+        {
+          "id": "d",
+          "text": "Заменяли декорации и сценическую постройку"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Длинные одежды, высокая обувь и маски делали актёров хорошо видимыми даже с верхних рядов.",
+      "category": "analysis"
+    },
+    {
+      "id": "greek-theatre-053",
+      "paragraphId": "greek-theatre",
+      "type": "single_choice",
+      "text": "Как назывались праздники в честь Диониса, из которых выросли театральные представления в Афинах?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Великие Дионисии"
+        },
+        {
+          "id": "b",
+          "text": "Панафинеи"
+        },
+        {
+          "id": "c",
+          "text": "Олимпийские игры"
+        },
+        {
+          "id": "d",
+          "text": "Карнеи"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Театр вырос из сельских праздников в честь Диониса — Великих Дионисий.",
+      "category": "terms"
+    },
+    {
+      "id": "olympic-games-052",
+      "paragraphId": "olympic-games",
+      "type": "single_choice",
+      "text": "Кто не допускался к участию в древних Олимпийских играх согласно учебнику?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Женщины"
+        },
+        {
+          "id": "b",
+          "text": "Полноправные граждане-мужчины"
+        },
+        {
+          "id": "c",
+          "text": "Владельцы колесниц"
+        },
+        {
+          "id": "d",
+          "text": "Бегуны"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "В состязаниях участвовали полноправные граждане, а женщинам запрещалось присутствовать на выступлениях.",
+      "category": "knowledge"
+    },
+    {
+      "id": "olympic-games-053",
+      "paragraphId": "olympic-games",
+      "type": "single_choice",
+      "text": "Какую роль играли Олимпийские игры для общения греков помимо спортивных состязаний?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Они становились местом встреч, бесед философов и поэтов и знакомства с новыми произведениями"
+        },
+        {
+          "id": "b",
+          "text": "Они служили только для подготовки к войне"
+        },
+        {
+          "id": "c",
+          "text": "Они заменяли торговлю между полисами"
+        },
+        {
+          "id": "d",
+          "text": "Они были собранием для выбора единого царя"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "В Олимпию приезжали философы и поэты, проводили беседы и читали новые произведения.",
+      "category": "analysis"
     }
   ]
 }
