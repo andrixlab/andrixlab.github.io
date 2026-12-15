@@ -196,7 +196,6 @@
             ${latest ? `<p class="intro-last-attempt">Последняя попытка: ${new Date(latest.finishedAt).toLocaleString("ru-RU", { dateStyle: "short", timeStyle: "short" })} · ${latestResult.correct}/${latestResult.total} правильных</p>` : '<p class="intro-last-attempt">Завершённых попыток пока нет.</p>'}
           </section>
           ` : ""}
-        ` : ""}
         ${!assessment && !categoryId ? `
           <section class="intro-category-section">
             <h2>Проверка знаний по категориям</h2>
