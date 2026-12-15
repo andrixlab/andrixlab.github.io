@@ -17,6 +17,24 @@ function getLocalAttempts(paragraphId) {
     .sort((a, b) => new Date(b.finishedAt) - new Date(a.finishedAt));
 }
 const learningCategories = [{"id":"knowledge","title":"Основные знания"},{"id":"terms","title":"Термины"},{"id":"chronology","title":"Даты и хронология"},{"id":"analysis","title":"Источники и анализ"}];
+const paragraphArtwork = {
+  "ancient-greece-civilization": "greek-palace.jpg",
+  "ancient-greece-religion": "greek-amphora.jpg",
+  "homer-poems": "greek-amphora.jpg",
+  "greek-polis": "greek-palace.jpg",
+  "greek-colonization": "greek-ship.jpg",
+  "north-black-sea": "greek-ship.jpg",
+  "ancient-athens": "greek-palace.jpg",
+  "ancient-sparta": "greek-torch.jpg",
+  "greco-persian-wars": "greek-ship.jpg",
+  "athenian-democracy": "greek-owl.jpg",
+  "greek-culture": "greek-amphora.jpg",
+  "greek-daily-life": "greek-amphora.jpg",
+  "greek-science": "greek-owl.jpg",
+  "greek-theatre": "greek-theatre.jpg",
+  "olympic-games": "greek-torch.jpg"
+};
+
 
 function renderCatalog(query = "") {
   const normalizedQuery = query.trim().toLocaleLowerCase("ru");
@@ -62,6 +80,11 @@ function renderCatalog(query = "") {
       const card = document.createElement("article");
       card.className = `paragraph-card${isPriority ? " paragraph-card-priority" : ""}`;
       card.id = `paragraph-${paragraph.id}`;
+      const artwork = document.createElement("img");
+      artwork.className = "paragraph-artwork";
+      artwork.src = `./assets/${paragraphArtwork[paragraph.id] || "greek-palace.jpg"}`;
+      artwork.alt = "";
+      artwork.loading = "lazy";
       const paragraphTitle = document.createElement("h3");
       const paragraphLink = document.createElement("a");
       paragraphLink.className = "paragraph-link";
@@ -76,7 +99,7 @@ function renderCatalog(query = "") {
       status.textContent = isPriority ? "Приоритет · пройти тест" : paragraph.questionCount > 0 ? "Открыть параграф →" : "Вопросы готовятся";
       if (isPriority) status.className = "paragraph-priority-label";
       meta.append(questions, status);
-      card.append(paragraphTitle, meta);
+      card.append(artwork, paragraphTitle, meta);
 
       const progress = document.createElement("div");
       progress.className = "paragraph-cloud-progress";
