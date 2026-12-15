@@ -37,7 +37,7 @@ async function loadQuestionBank() {
 
 async function getAttempts(env, includeAnswers) {
   const rows = await env.DB.prepare(`
-    SELECT a.id, a.paragraph_id, p.title AS paragraph_title,
+    SELECT a.id, a.client_attempt_key, a.paragraph_id, p.title AS paragraph_title,
       a.started_at, a.completed_at, a.total_questions, a.correct_count,
       a.percent, a.status, a.category_id, a.source, a.parent_attempt_id
     FROM attempts a
@@ -153,8 +153,8 @@ export default {
         }
         if (parentAttemptId) {
           const parent = await env.DB.prepare(
-            "SELECT id FROM attempts WHERE id = ? AND student_id = ?"
-          ).bind(parentAttemptId, STUDENT_ID).first();
+            "SELECT id FROM attempts WHERE (id = ? OR client_attempt_key = ?) AND student_id = ?"
+          ).bind(parentAttemptId, parentAttemptId, STUDENT_ID).first();
           if (!parent) return response({ error: "Исходная попытка не найдена" }, 400);
         }
 
