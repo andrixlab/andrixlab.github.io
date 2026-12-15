@@ -34,7 +34,7 @@
     if (!AndrixProgress.saveAttempt(attempt)) notice = "Браузер не разрешил сохранить попытку. Оставьте эту вкладку открытой.";
   };
 
-  function makeAttempt(questions, source = "full", selectedIds = null, requestedCount = questions.length) {
+  function makeAttempt(questions, source = "full", selectedIds = null, requestedCount = questions.length, parentAttemptId = null, attemptCategoryId = categoryId) {
     const selected = selectedIds ? questions.filter((question) => selectedIds.includes(question.id)) : questions;
     const shuffled = AndrixQuizEngine.shuffle(selected).map((question) => ({
       ...JSON.parse(JSON.stringify(question)),
@@ -45,6 +45,8 @@
       id: `attempt-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
       paragraphId,
       source,
+      categoryId: attemptCategoryId,
+      parentAttemptId,
       status: "in_progress",
       startedAt: now,
       updatedAt: now,
@@ -89,9 +91,43 @@
     }
   }
 
+  function getCompletedAttemptsForScope() {
+    return AndrixProgress.completedFor(paragraphId)
+      .filter((item) => categoryId ? item.categoryId === categoryId : !item.categoryId)
+      .sort((a, b) => new Date(b.finishedAt) - new Date(a.finishedAt));
+  }
+
   function renderIntro() {
-    const available = allQuestions.filter((question) => question.paragraphId === paragraphId).length;
+    const available = allQuestions.length;
     const incomplete = AndrixProgress.latestIncomplete(paragraphId);
+    const completedAttempts = getCompletedAttemptsForScope();
+    const latest = completedAttempts[0] || null;
+    const latestResult = latest ? AndrixQuizEngine.calculateResult(latest) : null;
+    const bestPercent = completedAttempts.length
+      ? Math.max(...completedAttempts.map((item) => AndrixQuizEngine.calculateResult(item).percent))
+      : null;
+    const latestMistakes = latestResult
+      ? latestResult.review.filter((item) => !item.correct).map((item) => item.question.id)
+      : [];
+    const categoryCards = !assessment && !categoryId
+      ? Object.entries(categoryTitles).map(([id, title]) => {
+          const count = allQuestions.filter((question) => question.category === id).length;
+          const categoryAttempts = AndrixProgress.completedFor(paragraphId)
+            .filter((item) => item.categoryId === id)
+            .sort((a, b) => new Date(b.finishedAt) - new Date(a.finishedAt));
+          const categoryLatest = categoryAttempts[0];
+          const categoryPercent = categoryLatest
+            ? AndrixQuizEngine.calculateResult(categoryLatest).percent
+            : null;
+          return `
+            <a class="intro-category-card ${count ? "" : "is-disabled"}" ${count ? `href="./quiz.html?paragraph=${encodeURIComponent(paragraphId)}&category=${id}"` : 'aria-disabled="true"'}>
+              <strong>${escapeHtml(title)}</strong>
+              <span>${count} вопросов</span>
+              <small>${categoryPercent === null ? "Ещё не проходили" : `Последний результат: ${categoryPercent}%`}</small>
+            </a>`;
+        }).join("")
+      : "";
+
     app.innerHTML = `
       <section class="quiz-intro">
         <p class="eyebrow">${escapeHtml(paragraph.sectionTitle)} · История</p>
@@ -101,14 +137,38 @@
           ? "Проверочная работа."
           : categoryId
             ? `Вопросов в категории: ${available}. Тест включает все вопросы этой категории.`
-            : `Вопросов в банке: ${available}. Тест включает все вопросы параграфа.`} Порядок вопросов и вариантов ответов перемешивается.</p>
+            : `Вопросов в банке: ${available}. Полный тест включает все вопросы параграфа.`} Порядок вопросов и вариантов ответов перемешивается.</p>
         ${notice ? `<p class="notice" role="status">${escapeHtml(notice)}</p>` : ""}
-        ${incomplete ? `<div class="resume-panel"><div><strong>Есть незавершённая попытка</strong><p>${incomplete.confirmedQuestionIds.length} из ${incomplete.questions.length} ответов подтверждено</p></div><button class="primary-button" id="resume-attempt" type="button">Продолжить</button></div>` : ""}
-
-        <button class="primary-button start-button" id="start-attempt" type="button">Начать тест</button>
+        ${!assessment ? `
+          <section class="intro-progress" aria-label="Прогресс прохождения">
+            <h2>Результаты прохождения</h2>
+            <div class="intro-progress-stats">
+              <div><strong>${completedAttempts.length}</strong><span>попыток</span></div>
+              <div><strong>${latestResult ? latestResult.percent + "%" : "—"}</strong><span>последний результат</span></div>
+              <div><strong>${bestPercent === null ? "—" : bestPercent + "%"}</strong><span>лучший результат</span></div>
+            </div>
+            ${latest ? `<p class="intro-last-attempt">Последняя попытка: ${new Date(latest.finishedAt).toLocaleString("ru-RU", { dateStyle: "short", timeStyle: "short" })} · ${latestResult.correct}/${latestResult.total} правильных</p>` : '<p class="intro-last-attempt">Завершённых попыток пока нет на этом устройстве.</p>'}
+          </section>
+        ` : ""}
+        ${!assessment && !categoryId ? `
+          <section class="intro-category-section">
+            <h2>Проверка знаний по категориям</h2>
+            <div class="intro-category-grid">${categoryCards}</div>
+          </section>
+          <button class="primary-button start-button" id="start-attempt" type="button">Полный тест · ${available} вопросов</button>
+        ` : `
+          ${categoryId ? '<a class="intro-back-link" href="./quiz.html?paragraph=' + encodeURIComponent(paragraphId) + '">← Все функции параграфа</a>' : ""}
+          ${latestMistakes.length ? `<button class="primary-button review-mistakes-button" id="intro-review-mistakes" type="button">Работа над ошибками · ${latestMistakes.length}</button>` : ""}
+          <button class="primary-button start-button" id="start-attempt" type="button">${categoryId ? "Начать тест по категории" : "Начать тест"}</button>
+        `}
+        ${incomplete ? `<div class="resume-panel"><div><strong>Есть незавершённая попытка</strong><p>${incomplete.confirmedQuestionIds.length} из ${incomplete.questions.length} ответов подтверждено</p></div><button class="secondary-button" id="resume-attempt" type="button">Продолжить</button></div>` : ""}
       </section>`;
-    app.querySelector("#start-attempt").addEventListener("click", () => startAttempt("all"));
+    app.querySelector("#start-attempt")?.addEventListener("click", () => startAttempt("all"));
     app.querySelector("#resume-attempt")?.addEventListener("click", () => resumeAttempt(incomplete.id));
+    app.querySelector("#intro-review-mistakes")?.addEventListener("click", () => {
+      if (!latest || !latestMistakes.length) return;
+      makeAttempt(latest.questions, "review", latestMistakes, latest.questions.length, latest.id, latest.categoryId || null);
+    });
   }
 
   function resumeAttempt(id) {
@@ -302,7 +362,7 @@
         .filter((item) => !item.correct)
         .map((item) => item.question.id);
       if (!mistakes.length) return;
-      makeAttempt(attempt.questions, "review", mistakes);
+      makeAttempt(attempt.questions, "review", mistakes, attempt.questions.length, attempt.id, attempt.categoryId || null);
     });
   }
 
