@@ -271,6 +271,7 @@
 
   function renderResults() {
     const result = AndrixQuizEngine.calculateResult(attempt);
+    const mistakeCount = result.incorrect + result.skipped;
     const formatted = result.review.map(({ question, answer, correct }, index) => {
       const answerLabels = (ids) => ids.map((id) => question.options.find((option) => option.id === id)?.text || id).join(", ") || "Пропущен";
       return `<article class="review-card ${correct ? "review-correct" : "review-incorrect"}">
@@ -288,7 +289,7 @@
         <p id="cloud-sync-status" class="notice" role="status">Отправляем результат в облако...</p>
         <p class="result-subtitle">Правильных ответов</p>
         <div class="result-stats"><div><strong>${result.correct}</strong><span>правильно</span></div><div><strong>${result.incorrect}</strong><span>неправильно</span></div><div><strong>${result.skipped}</strong><span>пропущено</span></div><div><strong>${escapeHtml(formatDuration(attempt.durationMs))}</strong><span>затрачено</span></div></div>
-        <div class="result-actions"><button id="repeat-test" class="primary-button" type="button">Повторить тест</button><button id="review-mistakes" class="secondary-button" type="button" ${result.incorrect + result.skipped ? "" : "disabled"}>Работа над ошибками</button><a class="secondary-button" href="./index.html">Вернуться в каталог</a></div>
+        <div class="result-actions"><button id="repeat-test" class="primary-button" type="button">Повторить тест</button><button id="review-mistakes" class="primary-button review-mistakes-button" type="button" ${mistakeCount ? "" : "disabled"}>${mistakeCount ? "Работа над ошибками · " + mistakeCount : "Ошибок нет"}</button><a class="secondary-button" href="./index.html">Вернуться в каталог</a></div>
         <h2 class="review-heading">Разбор вопросов</h2>
         <div class="review-list">${formatted}</div>
       </section>`;
@@ -297,7 +298,10 @@
       else startAttempt(attempt.questionLimit);
     });
     app.querySelector("#review-mistakes").addEventListener("click", () => {
-      const mistakes = result.review.filter((item) => !item.correct).map((item) => item.question.id);
+      const mistakes = result.review
+        .filter((item) => !item.correct)
+        .map((item) => item.question.id);
+      if (!mistakes.length) return;
       makeAttempt(attempt.questions, "review", mistakes);
     });
   }
