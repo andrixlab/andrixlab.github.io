@@ -221,6 +221,8 @@
       if (!latest || !latestMistakes.length) return;
       makeAttempt(latest.questions, "review", latestMistakes, latest.questions.length, latest.id, latest.categoryId || null);
     });
+    window.__andrixLearningReady = true;
+    clearTimeout(window.__andrixLearningBootTimer);
   }
 
   function resumeAttempt(id) {
@@ -454,6 +456,8 @@
       renderIntro();
     } catch (error) {
       app.innerHTML = `<p class="notice" role="alert">${escapeHtml(error.message)} <a href="./index.html">Вернуться в каталог</a>.</p>`;
+      window.__andrixLearningReady = true;
+      clearTimeout(window.__andrixLearningBootTimer);
     }
   }
 
