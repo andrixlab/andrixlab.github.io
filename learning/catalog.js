@@ -3,19 +3,8 @@ const catalogStatus = document.querySelector("#catalog-status");
 const searchInput = document.querySelector("#catalog-search");
 let historyContent = null;
 let questionContent = null;
-let cloudProgress = new Map();
-let cloudProgressAvailable = false;
-const PROGRESS_API_URL = "https://andrix-learning-api.ariiskii13.workers.dev/api/progress";
-
-function getLocalAttempts(paragraphId) {
-  if (!window.AndrixProgress) return [];
-  return AndrixProgress.completedFor(paragraphId)
-    .map((attempt) => ({
-      ...attempt,
-      result: AndrixQuizEngine.calculateResult(attempt)
-    }))
-    .sort((a, b) => new Date(b.finishedAt) - new Date(a.finishedAt));
-}
+let allAttempts = [];
+let historyNotice = "";
 const learningCategories = [{"id":"knowledge","title":"Основные знания"},{"id":"terms","title":"Термины"},{"id":"chronology","title":"Даты и хронология"},{"id":"analysis","title":"Источники и анализ"}];
 const paragraphArtwork = {
   "ancient-greece-civilization": "greek-palace.jpg",
@@ -56,6 +45,7 @@ function renderCatalog(query = "") {
 
   const totalParagraphs = sections.reduce((sum, section) => sum + section.paragraphs.length, 0);
   catalogStatus.textContent = `${sections.length} ${sections.length === 1 ? "раздел" : "раздела"} · ${totalParagraphs} параграфов`;
+  if (historyNotice) catalogStatus.textContent += ` · ${historyNotice}`;
 
   sections.forEach((section) => {
     const sectionCard = document.createElement("section");
@@ -75,7 +65,8 @@ function renderCatalog(query = "") {
     const paragraphList = document.createElement("div");
     paragraphList.className = "paragraph-list";
     section.paragraphs.forEach((paragraph, paragraphIndex) => {
-      const paragraphNumber = 20 + paragraphIndex;
+      const paragraphNumber = paragraph.number ?? (20 + paragraphIndex);
+      const questionCount = questionContent.questions.filter((question) => question.paragraphId === paragraph.id).length;
       const isPriority = ["greek-science", "greek-theatre", "olympic-games"].includes(paragraph.id);
       const card = document.createElement("article");
       card.className = `paragraph-card${isPriority ? " paragraph-card-priority" : ""}`;
@@ -94,39 +85,28 @@ function renderCatalog(query = "") {
       const meta = document.createElement("div");
       meta.className = "paragraph-meta";
       const questions = document.createElement("span");
-      questions.textContent = `${paragraph.questionCount} вопросов в банке`;
+      questions.textContent = `${questionCount} вопросов в банке`;
       const status = document.createElement("span");
-      status.textContent = isPriority ? "Приоритет · пройти тест" : paragraph.questionCount > 0 ? "Открыть параграф →" : "Вопросы готовятся";
+      status.textContent = isPriority ? "Приоритет · пройти тест" : questionCount > 0 ? "Открыть параграф →" : "Вопросы готовятся";
       if (isPriority) status.className = "paragraph-priority-label";
       meta.append(questions, status);
       card.append(artwork, paragraphTitle, meta);
 
       const progress = document.createElement("div");
       progress.className = "paragraph-cloud-progress";
-      const cloud = cloudProgress.get(paragraph.id);
-      const localAttempts = getLocalAttempts(paragraph.id);
-      const fullProgress = cloud?.full_test;
-      const localFullAttempts = localAttempts.filter((attempt) =>
-        !attempt.categoryId && attempt.source !== "review"
-      );
-      if (fullProgress?.attempts_count > 0) {
-        const date = fullProgress.last_completed_at
-          ? new Date(fullProgress.last_completed_at).toLocaleDateString("ru-RU")
+      const summary = AndrixProgress.summarizeParagraph(allAttempts, paragraph.id);
+      const fullProgress = summary.full;
+      if (fullProgress.count > 0) {
+        const date = fullProgress.lastCompletedAt
+          ? new Date(fullProgress.lastCompletedAt).toLocaleDateString("ru-RU")
           : "дата не указана";
-        progress.textContent = `Полный тест: ${fullProgress.latest_percent}% · лучший: ${fullProgress.best_percent}% · попыток: ${fullProgress.attempts_count} · ${date}`;
+        progress.textContent = `Полный тест: ${fullProgress.latestResult.percent}% · лучший: ${fullProgress.bestPercent}% · попыток: ${fullProgress.count} · ${date} · ${{repeat:"нужно повторить", requires_review:"требует повторения", mastered:"освоен", excellent:"отличный результат"}[summary.mastery] || ""}`;
         progress.classList.add("has-results");
-      } else if (localFullAttempts.length) {
-        const latest = localFullAttempts[0];
-        const best = Math.max(...localFullAttempts.map((attempt) => attempt.result.percent));
-        progress.textContent = `Полный тест: ${latest.result.percent}% · лучший: ${best}% · локальных попыток: ${localFullAttempts.length}`;
-        progress.classList.add("has-results");
-      } else if (cloudProgressAvailable) {
-        const categoryCount = Object.values(cloud?.categories || {}).filter((item) => item.attempts_count > 0).length;
+      } else {
+        const categoryCount = Object.values(summary.categories).filter((item) => item.count > 0).length;
         progress.textContent = categoryCount
           ? `Полный тест ещё не пройден · проверено категорий: ${categoryCount} из 4`
           : "Полный тест ещё не пройден";
-      } else {
-        progress.textContent = "Облачная статистика временно недоступна";
       }
       card.append(progress);
 
@@ -145,7 +125,8 @@ function renderCatalog(query = "") {
         const link = document.createElement("a");
         link.className = "category-link";
         link.href = "./quiz.html?paragraph=" + encodeURIComponent(paragraph.id) + "&category=" + category.id;
-        link.textContent = category.title + " · " + (categoryCounts[category.id] || 0);
+        const catProgress = summary.categories[category.id];
+        link.textContent = category.title + " · " + (categoryCounts[category.id] || 0) + (catProgress?.latestResult ? ` · ${catProgress.latestResult.percent}%` : "");
         if (!categoryCounts[category.id]) {
           link.classList.add("is-disabled");
           link.setAttribute("aria-disabled", "true");
@@ -165,8 +146,8 @@ function renderCatalog(query = "") {
 function renderAssessmentProgress() {
   const target = document.querySelector("#assessment-progress");
   if (!target || !window.AndrixProgress) return;
-  const attempts = AndrixProgress.readProgress().attempts
-    .filter((attempt) => attempt.paragraphId === "assessment-greek-32-34" && attempt.status === "completed")
+  const attempts = allAttempts
+    .filter((attempt) => attempt.paragraphId === "assessment-greek-32-34" && AndrixProgress.activityType(attempt) === "assessment" && attempt.status === "completed")
     .sort((a, b) => b.finishedAt.localeCompare(a.finishedAt));
   if (!attempts.length) {
     target.textContent = "Попытки ещё не выполнялись";
@@ -178,20 +159,6 @@ function renderAssessmentProgress() {
   target.textContent = `Последний результат: ${result.correct}/${result.total} (${result.percent}%) · ${date} · попыток: ${attempts.length}`;
 }
 
-async function loadCloudProgress() {
-  try {
-    const response = await fetch(PROGRESS_API_URL, { method: "GET", cache: "no-store" });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const data = await response.json();
-    const rows = Array.isArray(data.progress) ? data.progress : [];
-    cloudProgress = new Map(rows.map((row) => [row.paragraph_id, row]));
-    cloudProgressAvailable = true;
-  } catch (error) {
-    console.warn("Andrix Learning public progress:", error);
-    cloudProgressAvailable = false;
-  }
-}
-
 async function loadCatalog() {
   try {
     const [catalogResponse, questionsResponse] = await Promise.all([
@@ -200,8 +167,11 @@ async function loadCatalog() {
     ]);
     if (!catalogResponse.ok || !questionsResponse.ok) throw new Error("Не удалось загрузить данные каталога.");
     [historyContent, questionContent] = await Promise.all([catalogResponse.json(), questionsResponse.json()]);
-    await loadCloudProgress();
+    const history = await AndrixProgress.loadHistory(questionContent.questions, { syncPending: true });
+    allAttempts = history.attempts;
+    historyNotice = history.error || "";
     renderCatalog();
+    renderAssessmentProgress();
     catalogRoot.setAttribute("aria-busy", "false");
   } catch (error) {
     catalogStatus.textContent = "Не удалось загрузить каталог. Обновите страницу или проверьте подключение.";
