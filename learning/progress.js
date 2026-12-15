@@ -37,21 +37,38 @@
     if (attempt.categoryId) return "category";
     return "full";
   }
+  function resultPercent(attempt) {
+    if (root.AndrixQuizEngine && Array.isArray(attempt.questions)) {
+      try { return root.AndrixQuizEngine.calculateResult(attempt).percent; } catch (error) {}
+    }
+    if (Number.isFinite(Number(attempt.percent))) return Number(attempt.percent);
+    const total = Number(attempt.total || attempt.totalQuestions || attempt.questions?.length || 0);
+    const correct = Number(attempt.correct ?? attempt.correctCount ?? 0);
+    return total ? Math.round(correct / total * 100) : 0;
+  }
   function summarizeAttempts(items) {
-    const completed = items.filter((a) => a.status === "completed").sort((a,b) => String(a.finishedAt || "").localeCompare(String(b.finishedAt || "")));
+    const completed = items.filter((a) => a.status === "completed")
+      .sort((a, b) => String(a.finishedAt || "").localeCompare(String(b.finishedAt || "")));
     if (!completed.length) return { count: 0, latestResult: null, bestPercent: 0, lastCompletedAt: null };
     const latest = completed[completed.length - 1];
-    const percent = (a) => Number(a.percent ?? (a.total ? Math.round((Number(a.correct || 0) / Number(a.total)) * 100) : 0)) || 0;
-    return { count: completed.length, latestResult: { percent: percent(latest) }, bestPercent: Math.max(...completed.map(percent)), lastCompletedAt: latest.finishedAt || null };
+    return {
+      count: completed.length,
+      latestResult: { percent: resultPercent(latest) },
+      bestPercent: Math.max(...completed.map(resultPercent)),
+      lastCompletedAt: latest.finishedAt || null
+    };
   }
   function summarizeParagraph(attempts, paragraphId) {
     const related = attempts.filter((a) => a.paragraphId === paragraphId);
     const full = summarizeAttempts(related.filter((a) => activityType(a) === "full"));
-    const categories = Object.fromEntries(CATEGORY_IDS.map((id) => [id, summarizeAttempts(related.filter((a) => a.categoryId === id || a.category === id))]));
+    const categories = Object.fromEntries(CATEGORY_IDS.map((id) => [
+      id, summarizeAttempts(related.filter((a) => a.categoryId === id || a.category === id))
+    ]));
+    const checkedCategories = CATEGORY_IDS.filter((id) => categories[id].count > 0).length;
     const score = full.latestResult?.percent ?? 0;
     const mastery = !full.count ? "repeat" : score >= 90 ? "excellent" : score >= 80 ? "mastered" : score < 60 ? "repeat" : "requires_review";
-    return { full, categories, mastery };
+    return { full, categories, mastery, checkedCategories, masteryPercent: full.count ? score : Math.round(checkedCategories / CATEGORY_IDS.length * 100) };
   }
   async function loadHistory() { return { attempts: readProgress().attempts, error: null }; }
-  root.AndrixProgress = { STORAGE_KEY, SCHEMA_VERSION, readProgress, writeProgress, saveAttempt, findAttempt, latestIncomplete, completedFor, activityType, summarizeParagraph, loadHistory };
+  root.AndrixProgress = { STORAGE_KEY, SCHEMA_VERSION, readProgress, writeProgress, saveAttempt, findAttempt, latestIncomplete, completedFor, activityType, summarizeParagraph, loadHistory, resultPercent };
 })(typeof globalThis !== "undefined" ? globalThis : window);
