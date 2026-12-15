@@ -495,3 +495,65 @@ button:focus-visible,
 a:focus-visible {
   outline-color: #a85f4355;
 }
+
+
+/* Catalog hero and Andrix guide mascot */
+.catalog-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 340px);
+  align-items: center;
+  gap: 18px;
+  min-height: 250px;
+  margin-bottom: 30px;
+  padding: 26px 34px 18px;
+  overflow: hidden;
+  border: 1px solid #dfd1b7;
+  border-radius: 24px;
+  background:
+    radial-gradient(ellipse at 78% 20%, #e5e9d7 0, transparent 34%),
+    linear-gradient(115deg, #fffaf0 0%, #f4ead7 100%);
+  box-shadow: 0 12px 30px #59482a0c;
+}
+.catalog-hero .catalog-intro {
+  max-width: 620px;
+  margin: 0;
+}
+.catalog-hero h1 {
+  margin-bottom: 12px;
+  font-size: clamp(2.4rem, 6vw, 3.8rem);
+  line-height: .98;
+}
+.catalog-hero .catalog-intro > p:last-child {
+  max-width: 540px;
+  margin-bottom: 10px;
+  color: #666b5b;
+  font-size: 1.04rem;
+  line-height: 1.55;
+}
+.catalog-mascot {
+  display: block;
+  width: 100%;
+  max-height: 235px;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 9px 7px #70512b18);
+}
+@media (max-width: 600px) {
+  .catalog-hero {
+    grid-template-columns: minmax(0, 1fr) 116px;
+    gap: 4px;
+    min-height: 0;
+    padding: 20px 15px 12px;
+    border-radius: 18px;
+  }
+  .catalog-hero h1 {
+    font-size: clamp(2rem, 9vw, 2.7rem);
+  }
+  .catalog-hero .catalog-intro > p:last-child {
+    font-size: .9rem;
+  }
+  .catalog-mascot {
+    max-height: 150px;
+    align-self: end;
+  }
+}
