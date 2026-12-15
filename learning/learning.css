@@ -952,3 +952,32 @@ a:focus-visible {
   .achievement-card { grid-template-columns: 68px minmax(0, 1fr); }
   .achievement-card img { width: 68px; height: 68px; }
 }
+
+
+/* Global achievements page */
+.achievements-hero { margin-bottom: 26px; }
+.achievement-page-section { margin-top: 0; }
+.achievement-page-summary {
+  margin: 0 0 20px;
+  color: #737768;
+  line-height: 1.55;
+}
+.achievement-page-section .achievement-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.achievement-card small {
+  display: block;
+  margin-top: 5px;
+  color: #8b806e;
+  font-size: .78rem;
+  line-height: 1.4;
+}
+.achievement-sync-status {
+  margin: 18px 0 0;
+  color: #737768;
+  font-size: .86rem;
+}
+.achievement-token-form { margin-top: 18px; }
+@media (max-width: 650px) {
+  .achievement-page-section .achievement-grid { grid-template-columns: 1fr; }
+}
