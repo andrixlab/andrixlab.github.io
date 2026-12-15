@@ -207,6 +207,34 @@
     if (window.confirm(`Завершить тест?\nОтвечено: ${answered}\nПропущено: ${skipped}`)) finishAttempt();
   }
 
+  async function sendAttemptToCloud() {
+    // Составную работу §§32–34 пока не отправляем:
+    // её идентификатор не является paragraph_id в таблице paragraphs.
+    if (assessment) return { status: "skipped" };
+
+    const payload = {
+      id: attempt.id,
+      paragraphId: attempt.paragraphId,
+      startedAt: attempt.startedAt,
+      finishedAt: attempt.finishedAt,
+      durationMs: attempt.durationMs,
+      questions: attempt.questions,
+      answers: attempt.answers
+    };
+
+    const response = await fetch(
+      "https://andrix-learning-api.ariiskii13.workers.dev/api/attempts",
+      {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      }
+    );
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.error || "Ошибка облачного сохранения");
+    return data;
+  }
+
   function finishAttempt() {
     const now = Date.now();
     attempt.durationMs += Math.max(0, now - (attempt.openedAtMs || now));
@@ -216,6 +244,23 @@
     attempt.currentIndex = currentIndex;
     save();
     renderResults();
+
+    sendAttemptToCloud()
+      .then((data) => {
+        const status = app.querySelector("#cloud-sync-status");
+        if (!status) return;
+        status.textContent = data.status === "skipped"
+          ? "Эта проверочная работа пока не синхронизируется с облаком."
+          : data.status === "already_saved" || data.status === "saved"
+            ? "Результат сохранён в облаке."
+            : "Результат сохранён локально; облачная копия уже существует.";
+      })
+      .catch((error) => {
+        console.error("Andrix Learning cloud sync:", error);
+        const status = app.querySelector("#cloud-sync-status");
+        if (status) status.textContent =
+          "Не удалось сохранить в облаке. Локальная копия сохранена.";
+      });
   }
 
   function formatDuration(milliseconds) {
@@ -240,6 +285,7 @@
       <section class="results-view">
         <p class="eyebrow">Результат · ${escapeHtml(paragraph.title)}</p>
         <h1>${result.percent}%</h1>
+        <p id="cloud-sync-status" class="notice" role="status">Отправляем результат в облако...</p>
         <p class="result-subtitle">Правильных ответов</p>
         <div class="result-stats"><div><strong>${result.correct}</strong><span>правильно</span></div><div><strong>${result.incorrect}</strong><span>неправильно</span></div><div><strong>${result.skipped}</strong><span>пропущено</span></div><div><strong>${escapeHtml(formatDuration(attempt.durationMs))}</strong><span>затрачено</span></div></div>
         <div class="result-actions"><button id="repeat-test" class="primary-button" type="button">Повторить тест</button><button id="review-mistakes" class="secondary-button" type="button" ${result.incorrect + result.skipped ? "" : "disabled"}>Работа над ошибками</button><a class="secondary-button" href="./index.html">Вернуться в каталог</a></div>
