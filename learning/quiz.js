@@ -155,6 +155,7 @@
             <h2>Проверка знаний по категориям</h2>
             <div class="intro-category-grid">${categoryCards}</div>
           </section>
+          ${latestMistakes.length ? `<button class="primary-button review-mistakes-button" id="intro-review-mistakes" type="button">Работа над ошибками · ${latestMistakes.length}</button>` : ""}
           <button class="primary-button start-button" id="start-attempt" type="button">Полный тест · ${available} вопросов</button>
         ` : `
           ${categoryId ? '<a class="intro-back-link" href="./quiz.html?paragraph=' + encodeURIComponent(paragraphId) + '">← Все функции параграфа</a>' : ""}
