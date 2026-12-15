@@ -3,8 +3,19 @@
 
   const app = document.querySelector("#quiz-app");
   const params = new URLSearchParams(window.location.search);
-  const paragraphId = params.get("paragraph");
-  let paragraph = null;
+  const assessmentId = params.get("assessment");
+  const assessment = assessmentId === "greek-32-34" ? {
+    id: "assessment-greek-32-34",
+    title: "Проверочная работа по §§32–34",
+    sectionTitle: "Древняя Греция",
+    questionIds: [
+      "greek-science-002", "greek-science-003", "greek-science-007", "greek-science-011", "greek-science-013",
+      "greek-theatre-001", "greek-theatre-005", "greek-theatre-007", "greek-theatre-010", "greek-theatre-012",
+      "olympic-games-001", "olympic-games-004", "olympic-games-005", "olympic-games-010", "olympic-games-012"
+    ]
+  } : null;
+  const paragraphId = assessment ? assessment.id : params.get("paragraph");
+  let paragraph = assessment ? { title: assessment.title, sectionTitle: assessment.sectionTitle } : null;
   let allQuestions = [];
   let attempt = null;
   let currentIndex = 0;
@@ -47,7 +58,18 @@
 
   function startAttempt(count) {
     try {
-      const questions = AndrixQuizEngine.buildAttempt(allQuestions, paragraphId, count);
+      const sourceQuestions = assessment
+        ? allQuestions.filter((question) => assessment.questionIds.includes(question.id))
+        : allQuestions;
+      if (assessment && sourceQuestions.length !== assessment.questionIds.length) {
+        throw new Error("Не все вопросы проверочной работы найдены в банке. Проверьте идентификаторы вопросов.");
+      }
+      const questions = assessment
+        ? AndrixQuizEngine.shuffle(sourceQuestions).map((question) => ({
+          ...JSON.parse(JSON.stringify(question)),
+          options: AndrixQuizEngine.shuffle(question.options)
+        }))
+        : AndrixQuizEngine.buildAttempt(sourceQuestions, paragraphId, count);
       if (!questions.length) {
         notice = "Для этого параграфа демонстрационные вопросы пока не добавлены.";
         renderIntro();
@@ -67,20 +89,25 @@
       <section class="quiz-intro">
         <p class="eyebrow">${escapeHtml(paragraph.sectionTitle)} · История</p>
         <h1>${escapeHtml(paragraph.title)}</h1>
-        <p class="intro-copy">Демонстрационный набор: ${available} вопросов. Выберите объём попытки.</p>
+        <p class="intro-copy">${assessment
+          ? "15 вопросов: по 5 из каждого параграфа. Вопросы и варианты ответов перемешиваются при каждой попытке. Результат сохранится в этом браузере."
+          : `Вопросов в параграфе: ${available}. Выберите объём попытки.`}</p>
         ${notice ? `<p class="notice" role="status">${escapeHtml(notice)}</p>` : ""}
         ${incomplete ? `<div class="resume-panel"><div><strong>Есть незавершённая попытка</strong><p>${incomplete.confirmedQuestionIds.length} из ${incomplete.questions.length} ответов подтверждено</p></div><button class="primary-button" id="resume-attempt" type="button">Продолжить</button></div>` : ""}
-        <fieldset class="count-picker"><legend>Количество вопросов</legend>
+        ${assessment ? "" : `<fieldset class="count-picker"><legend>Количество вопросов</legend>
           <label><input type="radio" name="question-count" value="5" checked><span>5</span></label>
           <label><input type="radio" name="question-count" value="10"><span>10</span></label>
           <label><input type="radio" name="question-count" value="15"><span>15</span></label>
           <label><input type="radio" name="question-count" value="all"><span>Все</span></label>
-        </fieldset>
+        </fieldset>`}
         <button class="primary-button start-button" id="start-attempt" type="button">Начать тест</button>
       </section>`;
     app.querySelector("#start-attempt").addEventListener("click", () => {
-      const count = app.querySelector('input[name="question-count"]:checked').value;
-      startAttempt(count === "all" ? "all" : Number(count));
+      if (assessment) startAttempt("all");
+      else {
+        const count = app.querySelector('input[name="question-count"]:checked').value;
+        startAttempt(count === "all" ? "all" : Number(count));
+      }
     });
     app.querySelector("#resume-attempt")?.addEventListener("click", () => resumeAttempt(incomplete.id));
   }
@@ -215,7 +242,7 @@
         <h1>${result.percent}%</h1>
         <p class="result-subtitle">Правильных ответов</p>
         <div class="result-stats"><div><strong>${result.correct}</strong><span>правильно</span></div><div><strong>${result.incorrect}</strong><span>неправильно</span></div><div><strong>${result.skipped}</strong><span>пропущено</span></div><div><strong>${escapeHtml(formatDuration(attempt.durationMs))}</strong><span>затрачено</span></div></div>
-        <div class="result-actions"><button id="repeat-test" class="primary-button" type="button">Повторить тест</button><button id="review-mistakes" class="secondary-button" type="button" ${result.incorrect + result.skipped ? "" : "disabled"}>Работа над ошибками</button><a class="secondary-button" href="./index.html#paragraph-${encodeURIComponent(paragraphId)}">Вернуться к параграфу</a></div>
+        <div class="result-actions"><button id="repeat-test" class="primary-button" type="button">Повторить тест</button><button id="review-mistakes" class="secondary-button" type="button" ${result.incorrect + result.skipped ? "" : "disabled"}>Работа над ошибками</button><a class="secondary-button" href="./index.html">Вернуться в каталог</a></div>
         <h2 class="review-heading">Разбор вопросов</h2>
         <div class="review-list">${formatted}</div>
       </section>`;
@@ -238,12 +265,16 @@
       const [catalogResponse, questionsResponse] = await Promise.all([fetch("./data/history.json"), fetch("./data/questions.json")]);
       if (!catalogResponse.ok || !questionsResponse.ok) throw new Error("Не удалось загрузить данные каталога.");
       const [catalog, questionData] = await Promise.all([catalogResponse.json(), questionsResponse.json()]);
-      for (const section of catalog.sections) {
-        const match = section.paragraphs.find((item) => item.id === paragraphId);
-        if (match) paragraph = { ...match, sectionTitle: section.title };
+      if (!assessment) {
+        for (const section of catalog.sections) {
+          const match = section.paragraphs.find((item) => item.id === paragraphId);
+          if (match) paragraph = { ...match, sectionTitle: section.title };
+        }
+        if (!paragraph) throw new Error("Параграф не найден в каталоге.");
       }
-      if (!paragraph) throw new Error("Параграф не найден в каталоге.");
-      allQuestions = questionData.questions.filter((question) => question.paragraphId === paragraphId);
+      allQuestions = assessment
+        ? questionData.questions.filter((question) => assessment.questionIds.includes(question.id))
+        : questionData.questions.filter((question) => question.paragraphId === paragraphId);
       if (new Set(allQuestions.map((question) => question.id)).size !== allQuestions.length) throw new Error("В JSON найдены повторяющиеся ID вопросов.");
       renderIntro();
     } catch (error) {

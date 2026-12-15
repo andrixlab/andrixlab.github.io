@@ -6,28 +6,84 @@
   },
   "sections": [
     {
-      "id": "ancient-rus",
-      "title": "Древняя Русь",
+      "id": "ancient-greece",
+      "title": "Древняя Греция",
       "paragraphs": [
-        { "id": "formation-of-rus", "title": "Образование Древнерусского государства", "questionCount": 5 },
-        { "id": "rurikids", "title": "Первые князья династии Рюриковичей", "questionCount": 0 },
-        { "id": "baptism-of-rus", "title": "Крещение Руси", "questionCount": 0 }
-      ]
-    },
-    {
-      "id": "medieval-rus",
-      "title": "Русь в XI–XIII веках",
-      "paragraphs": [
-        { "id": "fragmentation", "title": "Политическая раздробленность Руси", "questionCount": 0 },
-        { "id": "mongol-invasion", "title": "Нашествие Батыя и его последствия", "questionCount": 0 }
-      ]
-    },
-    {
-      "id": "unification-rus",
-      "title": "Объединение русских земель",
-      "paragraphs": [
-        { "id": "rise-of-moscow", "title": "Возвышение Москвы", "questionCount": 0 },
-        { "id": "end-of-orda-rule", "title": "Освобождение от ордынской зависимости", "questionCount": 0 }
+        {
+          "id": "ancient-greece-civilization",
+          "title": "Минойская и микенская цивилизации",
+          "questionCount": 16
+        },
+        {
+          "id": "ancient-greece-religion",
+          "title": "Религия древних греков",
+          "questionCount": 15
+        },
+        {
+          "id": "homer-poems",
+          "title": "Поэмы Гомера",
+          "questionCount": 15
+        },
+        {
+          "id": "greek-polis",
+          "title": "Государство-полис в Древней Греции",
+          "questionCount": 17
+        },
+        {
+          "id": "greek-colonization",
+          "title": "Великая греческая колонизация",
+          "questionCount": 16
+        },
+        {
+          "id": "north-black-sea",
+          "title": "Северное Причерноморье",
+          "questionCount": 15
+        },
+        {
+          "id": "ancient-athens",
+          "title": "Древние Афины",
+          "questionCount": 17
+        },
+        {
+          "id": "ancient-sparta",
+          "title": "Древняя Спарта",
+          "questionCount": 18
+        },
+        {
+          "id": "greco-persian-wars",
+          "title": "Греко-персидские войны",
+          "questionCount": 17
+        },
+        {
+          "id": "athenian-democracy",
+          "title": "Афинская демократия",
+          "questionCount": 15
+        },
+        {
+          "id": "greek-culture",
+          "title": "Культура Древней Греции",
+          "questionCount": 18
+        },
+        {
+          "id": "greek-daily-life",
+          "title": "Повседневная жизнь древних греков",
+          "questionCount": 16
+        },
+        {
+          "id": "greek-science",
+          "title": "Наука в Древней Греции",
+          "questionCount": 18
+        },
+        {
+          "id": "greek-theatre",
+          "title": "Театр в жизни древних греков",
+          "questionCount": 16
+        },
+        {
+          "id": "olympic-games",
+          "title": "Священный огонь Олимпии",
+          "questionCount": 16
+        }
       ]
     }
   ]

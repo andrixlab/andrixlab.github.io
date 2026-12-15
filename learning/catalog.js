@@ -67,6 +67,22 @@ function renderCatalog(query = "") {
   });
 }
 
+function renderAssessmentProgress() {
+  const target = document.querySelector("#assessment-progress");
+  if (!target || !window.AndrixProgress) return;
+  const attempts = AndrixProgress.readProgress().attempts
+    .filter((attempt) => attempt.paragraphId === "assessment-greek-32-34" && attempt.status === "completed")
+    .sort((a, b) => b.finishedAt.localeCompare(a.finishedAt));
+  if (!attempts.length) {
+    target.textContent = "Попытки ещё не выполнялись";
+    return;
+  }
+  const latest = attempts[0];
+  const result = AndrixQuizEngine.calculateResult(latest);
+  const date = new Date(latest.finishedAt).toLocaleString("ru-RU", { dateStyle: "short", timeStyle: "short" });
+  target.textContent = `Последний результат: ${result.correct}/${result.total} (${result.percent}%) · ${date} · попыток: ${attempts.length}`;
+}
+
 async function loadCatalog() {
   try {
     const response = await fetch("./data/history.json");
@@ -85,3 +101,4 @@ searchInput.addEventListener("input", () => {
 });
 
 loadCatalog();
+renderAssessmentProgress();

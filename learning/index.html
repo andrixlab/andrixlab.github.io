@@ -6,6 +6,8 @@
     <meta name="description" content="Каталог материалов по истории Andrix Learning.">
     <title>История — Andrix Learning</title>
     <link rel="stylesheet" href="./learning.css">
+    <script src="./engine.js" defer></script>
+    <script src="./progress.js" defer></script>
     <script src="./catalog.js" defer></script>
   </head>
   <body>
@@ -20,7 +22,17 @@
       <section class="catalog-intro" aria-labelledby="catalog-title">
         <p class="eyebrow">Andrix Learning · подготовка к экзамену</p>
         <h1 id="catalog-title">История</h1>
-        <p>Выберите раздел и найдите нужный параграф. Учебные вопросы будут добавлены отдельно.</p>
+        <p>Выберите проверочную работу или откройте отдельный параграф для тренировки.</p>
+      </section>
+
+      <section class="assessment-card" aria-labelledby="assessment-title">
+        <div>
+          <p class="assessment-kicker">Проверочная работа · сегодня</p>
+          <h2 id="assessment-title">Древняя Греция: §§32–34</h2>
+          <p>15 вопросов по темам «Наука», «Театр» и «Олимпийские игры».</p>
+          <p class="assessment-progress" id="assessment-progress" aria-live="polite">Попытки ещё не выполнялись</p>
+        </div>
+        <a class="primary-button" href="./quiz.html?assessment=greek-32-34">Начать проверочную</a>
       </section>
 
       <section class="catalog-tools" aria-label="Поиск по каталогу">
