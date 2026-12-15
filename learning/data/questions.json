@@ -15158,6 +15158,1398 @@
       ],
       "explanation": "Описание соответствует тактике греков в Марафонской битве 490 года до н. э.",
       "category": "analysis"
+    },
+    {
+      "id": "ancient-greece-civilization-026",
+      "paragraphId": "ancient-greece-civilization",
+      "type": "single_choice",
+      "text": "Что было главным центром минойского государства?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Дворец в Кноссе"
+        },
+        {
+          "id": "b",
+          "text": "Акрополь в Афинах"
+        },
+        {
+          "id": "c",
+          "text": "Дворец в Микенах"
+        },
+        {
+          "id": "d",
+          "text": "Агора в Спарте"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Кносский дворец был важнейшим центром минойской цивилизации.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-civilization-027",
+      "paragraphId": "ancient-greece-civilization",
+      "type": "single_choice",
+      "text": "Какую роль выполняли минойские дворцы помимо проживания правителя?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Они были только военными крепостями"
+        },
+        {
+          "id": "b",
+          "text": "Они были центрами управления, хозяйства и хранения запасов"
+        },
+        {
+          "id": "c",
+          "text": "Они служили исключительно храмами"
+        },
+        {
+          "id": "d",
+          "text": "Они использовались только как гавани"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Дворцы организовывали хозяйственную жизнь: в них собирали, учитывали и хранили продукцию.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-civilization-028",
+      "paragraphId": "ancient-greece-civilization",
+      "type": "single_choice",
+      "text": "Почему минойцы активно развивали морскую торговлю?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На Крите не было пригодных для земледелия земель"
+        },
+        {
+          "id": "b",
+          "text": "Островное положение Крита способствовало морским связям"
+        },
+        {
+          "id": "c",
+          "text": "Минойцам запрещали торговать по суше"
+        },
+        {
+          "id": "d",
+          "text": "Все соседние государства были частью одного царства"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Критяне использовали выгодное положение острова для торговли в Восточном Средиземноморье.",
+      "category": "analysis"
+    },
+    {
+      "id": "ancient-greece-civilization-029",
+      "paragraphId": "ancient-greece-civilization",
+      "type": "single_choice",
+      "text": "Какая письменность использовалась в минойских дворцах для хозяйственного учёта?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Кириллица"
+        },
+        {
+          "id": "b",
+          "text": "Линейное письмо Б"
+        },
+        {
+          "id": "c",
+          "text": "Линейное письмо А"
+        },
+        {
+          "id": "d",
+          "text": "Финикийский алфавит"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "В минойских дворцах применяли линейное письмо А; его прочитать учёным пока не удалось.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-civilization-030",
+      "paragraphId": "ancient-greece-civilization",
+      "type": "single_choice",
+      "text": "Что ахейцы переняли у минойцев?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Некоторые достижения культуры и дворцовой организации"
+        },
+        {
+          "id": "b",
+          "text": "Греческий алфавит в готовом виде"
+        },
+        {
+          "id": "c",
+          "text": "Римское право"
+        },
+        {
+          "id": "d",
+          "text": "Строительство пирамид"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Микенцы испытали влияние более ранней минойской цивилизации.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-civilization-031",
+      "paragraphId": "ancient-greece-civilization",
+      "type": "single_choice",
+      "text": "Какое обстоятельство помогло микенским царям контролировать хозяйство?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Каждая семья самостоятельно управляла всем царством"
+        },
+        {
+          "id": "b",
+          "text": "Дворцы собирали и распределяли продукты и ремесленные изделия"
+        },
+        {
+          "id": "c",
+          "text": "Торговля полностью находилась в руках финикийцев"
+        },
+        {
+          "id": "d",
+          "text": "В царствах отсутствовали ремесленники"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Дворцовые центры вели учёт и распределение хозяйственных ресурсов.",
+      "category": "analysis"
+    },
+    {
+      "id": "ancient-greece-civilization-032",
+      "paragraphId": "ancient-greece-civilization",
+      "type": "single_choice",
+      "text": "Что возникло раньше?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Микенские дворцовые царства"
+        },
+        {
+          "id": "b",
+          "text": "Великая греческая колонизация"
+        },
+        {
+          "id": "c",
+          "text": "Минойская цивилизация на Крите"
+        },
+        {
+          "id": "d",
+          "text": "Греко-персидские войны"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Минойская цивилизация на Крите относится к III–II тысячелетиям до н. э. и старше микенских центров.",
+      "category": "chronology"
+    },
+    {
+      "id": "ancient-greece-civilization-033",
+      "paragraphId": "ancient-greece-civilization",
+      "type": "single_choice",
+      "text": "Почему причины упадка микенской цивилизации нельзя свести к одному событию?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Учебник указывает только на землетрясение"
+        },
+        {
+          "id": "b",
+          "text": "Микенцы добровольно отказались от городов"
+        },
+        {
+          "id": "c",
+          "text": "Учебник перечисляет природные бедствия, раздоры и военные конфликты"
+        },
+        {
+          "id": "d",
+          "text": "Микенские царства были завоёваны Римом"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "В учебнике названы несколько возможных причин ослабления микенских царств; отдельно упомянута традиция о переселении дорийцев.",
+      "category": "analysis"
+    },
+    {
+      "id": "ancient-greece-religion-025",
+      "paragraphId": "ancient-greece-religion",
+      "type": "single_choice",
+      "text": "Кто из богов считался покровителем искусств и солнечного света?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Арес"
+        },
+        {
+          "id": "b",
+          "text": "Аполлон"
+        },
+        {
+          "id": "c",
+          "text": "Гефест"
+        },
+        {
+          "id": "d",
+          "text": "Посейдон"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Аполлон связывался с солнечным светом и покровительством искусствам.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-religion-026",
+      "paragraphId": "ancient-greece-religion",
+      "type": "single_choice",
+      "text": "Какую сферу жизни олицетворяла Деметра?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Мореплавание"
+        },
+        {
+          "id": "b",
+          "text": "Военное дело"
+        },
+        {
+          "id": "c",
+          "text": "Плодородие и земледелие"
+        },
+        {
+          "id": "d",
+          "text": "Кузнечное ремесло"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Деметра была богиней плодородия и земледелия.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-religion-027",
+      "paragraphId": "ancient-greece-religion",
+      "type": "single_choice",
+      "text": "Кто считался богом кузнечного дела и ремёсел?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Гефест"
+        },
+        {
+          "id": "b",
+          "text": "Гермес"
+        },
+        {
+          "id": "c",
+          "text": "Дионис"
+        },
+        {
+          "id": "d",
+          "text": "Аполлон"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Гефест покровительствовал кузнечному делу и ремёслам.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-religion-028",
+      "paragraphId": "ancient-greece-religion",
+      "type": "single_choice",
+      "text": "Какие существа, согласно верованиям греков, населяли рощи, горы и долины?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Кентавры"
+        },
+        {
+          "id": "b",
+          "text": "Нимфы"
+        },
+        {
+          "id": "c",
+          "text": "Мойры"
+        },
+        {
+          "id": "d",
+          "text": "Эринии"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Нимф представляли как природных духов, живущих в рощах, горах, долинах и других местах.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-religion-029",
+      "paragraphId": "ancient-greece-religion",
+      "type": "single_choice",
+      "text": "Как называли детей, рождённых от союза бога и смертного человека?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Олимпийцы"
+        },
+        {
+          "id": "b",
+          "text": "Титаны"
+        },
+        {
+          "id": "c",
+          "text": "Герои"
+        },
+        {
+          "id": "d",
+          "text": "Метеки"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Героями в мифах называли потомков богов и смертных.",
+      "category": "terms"
+    },
+    {
+      "id": "ancient-greece-religion-030",
+      "paragraphId": "ancient-greece-religion",
+      "type": "single_choice",
+      "text": "Как миф о мойрах отражал представления греков о судьбе?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Человек мог полностью изменить судьбу молитвой"
+        },
+        {
+          "id": "b",
+          "text": "Судьба считалась силой, которой подчинялись даже боги"
+        },
+        {
+          "id": "c",
+          "text": "Зевс единолично назначал каждому срок жизни"
+        },
+        {
+          "id": "d",
+          "text": "Судьба зависела только от богатства человека"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Мойры определяли судьбу людей и самого Зевса, поэтому судьба мыслилась выше власти отдельных богов.",
+      "category": "analysis"
+    },
+    {
+      "id": "ancient-greece-religion-031",
+      "paragraphId": "ancient-greece-religion",
+      "type": "single_choice",
+      "text": "Кто из олимпийских богов покровительствовал охоте?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Афродита"
+        },
+        {
+          "id": "b",
+          "text": "Гестия"
+        },
+        {
+          "id": "c",
+          "text": "Артемида"
+        },
+        {
+          "id": "d",
+          "text": "Деметра"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Артемида считалась богиней охоты и покровительницей всего живого.",
+      "category": "knowledge"
+    },
+    {
+      "id": "ancient-greece-religion-032",
+      "paragraphId": "ancient-greece-religion",
+      "type": "single_choice",
+      "text": "Какой бог был связан с виноделием и растительностью?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Дионис"
+        },
+        {
+          "id": "b",
+          "text": "Арес"
+        },
+        {
+          "id": "c",
+          "text": "Гермес"
+        },
+        {
+          "id": "d",
+          "text": "Гефест"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Дионис был богом виноделия и растительности.",
+      "category": "knowledge"
+    },
+    {
+      "id": "homer-poems-025",
+      "paragraphId": "homer-poems",
+      "type": "single_choice",
+      "text": "Кто помог Одиссею и его спутникам выбраться из пещеры Полифема благодаря хитрости с баранами?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Агамемнон"
+        },
+        {
+          "id": "b",
+          "text": "Патрокл"
+        },
+        {
+          "id": "c",
+          "text": "Гектор"
+        },
+        {
+          "id": "d",
+          "text": "Сам Одиссей"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Одиссей придумал спрятаться под животами баранов, чтобы циклоп не обнаружил беглецов.",
+      "category": "knowledge"
+    },
+    {
+      "id": "homer-poems-026",
+      "paragraphId": "homer-poems",
+      "type": "single_choice",
+      "text": "Кто был отцом циклопа Полифема?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Зевс"
+        },
+        {
+          "id": "b",
+          "text": "Посейдон"
+        },
+        {
+          "id": "c",
+          "text": "Аид"
+        },
+        {
+          "id": "d",
+          "text": "Аполлон"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Полифем в поэме назван сыном Посейдона.",
+      "category": "knowledge"
+    },
+    {
+      "id": "homer-poems-027",
+      "paragraphId": "homer-poems",
+      "type": "single_choice",
+      "text": "Как звали жену Одиссея, которая ждала его возвращения?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Елена"
+        },
+        {
+          "id": "b",
+          "text": "Андромаха"
+        },
+        {
+          "id": "c",
+          "text": "Пенелопа"
+        },
+        {
+          "id": "d",
+          "text": "Калипсо"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Пенелопа сохраняла верность Одиссею, несмотря на давление женихов.",
+      "category": "knowledge"
+    },
+    {
+      "id": "homer-poems-028",
+      "paragraphId": "homer-poems",
+      "type": "single_choice",
+      "text": "Почему Одиссей приказал привязать себя к мачте во время встречи с сиренами?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Чтобы подать сигнал троянцам"
+        },
+        {
+          "id": "b",
+          "text": "Чтобы услышать их пение и не броситься за ними"
+        },
+        {
+          "id": "c",
+          "text": "Чтобы удержать корабль на месте во время шторма"
+        },
+        {
+          "id": "d",
+          "text": "Чтобы спрятаться от Полифема"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Одиссей хотел услышать сирен, но знал об опасности их чарующего пения.",
+      "category": "analysis"
+    },
+    {
+      "id": "homer-poems-029",
+      "paragraphId": "homer-poems",
+      "type": "single_choice",
+      "text": "Кто убил Патрокла у стен Трои?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Приам"
+        },
+        {
+          "id": "b",
+          "text": "Гектор"
+        },
+        {
+          "id": "c",
+          "text": "Менелай"
+        },
+        {
+          "id": "d",
+          "text": "Агамемнон"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Гектор поразил Патрокла копьём, когда тот сражался в доспехах Ахилла.",
+      "category": "knowledge"
+    },
+    {
+      "id": "homer-poems-030",
+      "paragraphId": "homer-poems",
+      "type": "single_choice",
+      "text": "Почему Ахилл вернулся в бой после гибели Патрокла?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Он получил приказ от Агамемнона"
+        },
+        {
+          "id": "b",
+          "text": "Он хотел захватить царский трон"
+        },
+        {
+          "id": "c",
+          "text": "Он хотел отомстить за смерть друга"
+        },
+        {
+          "id": "d",
+          "text": "Он решил прекратить осаду Трои"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Гибель Патрокла побудила Ахилла примириться с Агамемноном и вернуться к сражениям.",
+      "category": "analysis"
+    },
+    {
+      "id": "homer-poems-031",
+      "paragraphId": "homer-poems",
+      "type": "single_choice",
+      "text": "Кто попросил Ахилла вернуть тело Гектора для погребения?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Царь Приам"
+        },
+        {
+          "id": "b",
+          "text": "Одиссей"
+        },
+        {
+          "id": "c",
+          "text": "Менелай"
+        },
+        {
+          "id": "d",
+          "text": "Телемах"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Приам пришёл в лагерь ахейцев с дарами и просил отдать тело сына.",
+      "category": "knowledge"
+    },
+    {
+      "id": "homer-poems-032",
+      "paragraphId": "homer-poems",
+      "type": "single_choice",
+      "text": "Как назывался деревянный конь, с помощью которого ахейцы проникли в Трою?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Крылатый конь"
+        },
+        {
+          "id": "b",
+          "text": "Конь Посейдона"
+        },
+        {
+          "id": "c",
+          "text": "Троянский конь"
+        },
+        {
+          "id": "d",
+          "text": "Конь Ахилла"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Внутри деревянного коня спрятались воины, а троянцы сами ввезли его в город.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-polis-028",
+      "paragraphId": "greek-polis",
+      "type": "single_choice",
+      "text": "Кто имел право участвовать в Народном собрании полиса согласно учебнику?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Все жители, включая рабов"
+        },
+        {
+          "id": "b",
+          "text": "Только аристократы"
+        },
+        {
+          "id": "c",
+          "text": "Граждане-мужчины"
+        },
+        {
+          "id": "d",
+          "text": "Только иностранные купцы"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Политические права и обязанности принадлежали гражданам-мужчинам.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-polis-029",
+      "paragraphId": "greek-polis",
+      "type": "single_choice",
+      "text": "Какие обязанности были связаны с гражданством в греческом полисе?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Только уплата торговых пошлин"
+        },
+        {
+          "id": "b",
+          "text": "Участие в управлении и защита полиса"
+        },
+        {
+          "id": "c",
+          "text": "Служба исключительно на флоте"
+        },
+        {
+          "id": "d",
+          "text": "Обязательное переселение в колонии"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Гражданин участвовал в Народном собрании и народном ополчении, защищая родину и законы.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-polis-030",
+      "paragraphId": "greek-polis",
+      "type": "single_choice",
+      "text": "Как называли тяжеловооружённых пеших воинов греческого полиса?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Метеки"
+        },
+        {
+          "id": "b",
+          "text": "Гоплиты"
+        },
+        {
+          "id": "c",
+          "text": "Ойкисты"
+        },
+        {
+          "id": "d",
+          "text": "Илоты"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Гоплиты были тяжеловооружёнными пешими воинами.",
+      "category": "terms"
+    },
+    {
+      "id": "greek-polis-031",
+      "paragraphId": "greek-polis",
+      "type": "single_choice",
+      "text": "Какие товары греческие полисы обычно вывозили в другие страны?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Зерно и папирус"
+        },
+        {
+          "id": "b",
+          "text": "Оливковое масло, вино и ремесленные изделия"
+        },
+        {
+          "id": "c",
+          "text": "Шёлк и фарфор"
+        },
+        {
+          "id": "d",
+          "text": "Лес и янтарь"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Греки вывозили масло, вино и изделия ремесленников, а зерно преимущественно ввозили.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-polis-032",
+      "paragraphId": "greek-polis",
+      "type": "single_choice",
+      "text": "Какую монету учебник называет наиболее распространённой в Древней Греции?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Денарий"
+        },
+        {
+          "id": "b",
+          "text": "Статер"
+        },
+        {
+          "id": "c",
+          "text": "Драхму"
+        },
+        {
+          "id": "d",
+          "text": "Шекель"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Наиболее распространённой монетой была серебряная драхма.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-polis-033",
+      "paragraphId": "greek-polis",
+      "type": "single_choice",
+      "text": "Почему полис поддерживал инвалидов, вдов и сирот?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Это были только богатые торговцы"
+        },
+        {
+          "id": "b",
+          "text": "Полис рассматривался как община, отвечавшая за своих граждан"
+        },
+        {
+          "id": "c",
+          "text": "Их содержание полностью оплачивали метэки"
+        },
+        {
+          "id": "d",
+          "text": "Так требовали персидские законы"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Учебник подчёркивает взаимные обязанности гражданина и полиса: община защищала своих граждан.",
+      "category": "analysis"
+    },
+    {
+      "id": "greek-polis-034",
+      "paragraphId": "greek-polis",
+      "type": "single_choice",
+      "text": "Что защищали щиты гоплитов при построении фаланги?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Только командира"
+        },
+        {
+          "id": "b",
+          "text": "Соседних воинов и строй в целом"
+        },
+        {
+          "id": "c",
+          "text": "Только знаменосца"
+        },
+        {
+          "id": "d",
+          "text": "Воинов, стоявших далеко позади"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Плотный строй и взаимное прикрытие щитами обеспечивали устойчивость фаланги.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-polis-035",
+      "paragraphId": "greek-polis",
+      "type": "single_choice",
+      "text": "Почему нехватка зерна усиливала значение морской торговли для греков?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Греки не умели выращивать оливки"
+        },
+        {
+          "id": "b",
+          "text": "Собственных земель не хватало, чтобы прокормить население"
+        },
+        {
+          "id": "c",
+          "text": "Законы запрещали местное земледелие"
+        },
+        {
+          "id": "d",
+          "text": "Все полисы находились на островах"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Ограниченность пахотных земель заставляла полисы ввозить зерно морем.",
+      "category": "analysis"
+    },
+    {
+      "id": "greek-colonization-028",
+      "paragraphId": "greek-colonization",
+      "type": "single_choice",
+      "text": "Как называли район греческих колоний на юге Италии и Сицилии?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Новая Эллада"
+        },
+        {
+          "id": "b",
+          "text": "Великая Греция"
+        },
+        {
+          "id": "c",
+          "text": "Иония"
+        },
+        {
+          "id": "d",
+          "text": "Лаконика"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Колонии на юге Италии и Сицилии образовали район, известный как Великая Греция.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-colonization-029",
+      "paragraphId": "greek-colonization",
+      "type": "single_choice",
+      "text": "Как греки называли Чёрное море?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Эгейское море"
+        },
+        {
+          "id": "b",
+          "text": "Понт Эвксинский"
+        },
+        {
+          "id": "c",
+          "text": "Ионическое море"
+        },
+        {
+          "id": "d",
+          "text": "Мраморное море"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Греки называли Чёрное море Понтом Эвксинским — Гостеприимным морем.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-colonization-030",
+      "paragraphId": "greek-colonization",
+      "type": "single_choice",
+      "text": "Какая колония считалась самой северной среди названных в учебнике?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Фанагория"
+        },
+        {
+          "id": "b",
+          "text": "Ольвия"
+        },
+        {
+          "id": "c",
+          "text": "Танаис"
+        },
+        {
+          "id": "d",
+          "text": "Пантикапей"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Танаис был основан в устье Дона и назван самой северной колонией.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-colonization-031",
+      "paragraphId": "greek-colonization",
+      "type": "single_choice",
+      "text": "Какой город стал столицей Боспорского царства?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Херсонес"
+        },
+        {
+          "id": "b",
+          "text": "Фанагория"
+        },
+        {
+          "id": "c",
+          "text": "Танаис"
+        },
+        {
+          "id": "d",
+          "text": "Пантикапей"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Пантикапей расширил владения по обе стороны Керченского пролива и стал столицей Боспорского царства.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-colonization-032",
+      "paragraphId": "greek-colonization",
+      "type": "single_choice",
+      "text": "Почему колонии выбирали места с удобной гаванью?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Это позволяло отказаться от земледелия"
+        },
+        {
+          "id": "b",
+          "text": "Это облегчало морское сообщение и торговлю"
+        },
+        {
+          "id": "c",
+          "text": "Так требовали местные племена"
+        },
+        {
+          "id": "d",
+          "text": "Гавани защищали от землетрясений"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Удобная гавань была важна для прибытия переселенцев, связи с метрополией и торговых контактов.",
+      "category": "analysis"
+    },
+    {
+      "id": "greek-colonization-033",
+      "paragraphId": "greek-colonization",
+      "type": "single_choice",
+      "text": "Кто обычно составлял первую группу переселенцев, прибывавших основывать колонию согласно тексту?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Мужчины"
+        },
+        {
+          "id": "b",
+          "text": "Только семьи с детьми"
+        },
+        {
+          "id": "c",
+          "text": "Только жрецы"
+        },
+        {
+          "id": "d",
+          "text": "Наёмные персидские воины"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "В учебнике указано, что прибывавшие на новое место переселенцы были только мужчинами.",
+      "category": "knowledge"
+    },
+    {
+      "id": "greek-colonization-034",
+      "paragraphId": "greek-colonization",
+      "type": "single_choice",
+      "text": "Почему колонии сохраняли сходный с метрополией уклад жизни?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Метрополия назначала всех местных правителей"
+        },
+        {
+          "id": "b",
+          "text": "Переселенцы переносили в новые поселения традиции и обычаи Эллады"
+        },
+        {
+          "id": "c",
+          "text": "Колонии не имели собственного населения"
+        },
+        {
+          "id": "d",
+          "text": "В колониях запрещали строить храмы"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Греки обустраивали колонии подобно родным полисам и сохраняли традиции Эллады.",
+      "category": "analysis"
+    },
+    {
+      "id": "greek-colonization-035",
+      "paragraphId": "greek-colonization",
+      "type": "single_choice",
+      "text": "Как называли людей, не говоривших по-гречески, в представлении эллинов?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Илотами"
+        },
+        {
+          "id": "b",
+          "text": "Варварами"
+        },
+        {
+          "id": "c",
+          "text": "Спартиатами"
+        },
+        {
+          "id": "d",
+          "text": "Гоплитами"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Греки называли варварами тех, кто не говорил по-гречески.",
+      "category": "knowledge"
+    },
+    {
+      "id": "north-black-sea-025",
+      "paragraphId": "north-black-sea",
+      "type": "single_choice",
+      "text": "Какой народ, согласно учебнику, появился в Северном Причерноморье после киммерийцев?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сарматы"
+        },
+        {
+          "id": "b",
+          "text": "Скифы"
+        },
+        {
+          "id": "c",
+          "text": "Фракийцы"
+        },
+        {
+          "id": "d",
+          "text": "Дорийцы"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Скифы пришли в Северное Причерноморье с востока в VII веке до н. э.",
+      "category": "knowledge"
+    },
+    {
+      "id": "north-black-sea-026",
+      "paragraphId": "north-black-sea",
+      "type": "single_choice",
+      "text": "Какой образный стиль был характерен для искусства скифов?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Геометрический стиль"
+        },
+        {
+          "id": "b",
+          "text": "Звериный стиль"
+        },
+        {
+          "id": "c",
+          "text": "Краснофигурный стиль"
+        },
+        {
+          "id": "d",
+          "text": "Ионический стиль"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Для скифского искусства характерны изображения животных, получившие название звериного стиля.",
+      "category": "knowledge"
+    },
+    {
+      "id": "north-black-sea-027",
+      "paragraphId": "north-black-sea",
+      "type": "single_choice",
+      "text": "Как называли кочевое занятие, игравшее важную роль в хозяйстве скифов?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Морское рыболовство"
+        },
+        {
+          "id": "b",
+          "text": "Кочевое скотоводство"
+        },
+        {
+          "id": "c",
+          "text": "Выращивание риса"
+        },
+        {
+          "id": "d",
+          "text": "Плантационное виноградарство"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Скифы вели кочевой образ жизни и занимались, в частности, коневодством.",
+      "category": "knowledge"
+    },
+    {
+      "id": "north-black-sea-028",
+      "paragraphId": "north-black-sea",
+      "type": "single_choice",
+      "text": "Какой город был столицей Боспорского царства?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ольвия"
+        },
+        {
+          "id": "b",
+          "text": "Херсонес"
+        },
+        {
+          "id": "c",
+          "text": "Пантикапей"
+        },
+        {
+          "id": "d",
+          "text": "Танаис"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Столицей Боспорского царства был Пантикапей.",
+      "category": "knowledge"
+    },
+    {
+      "id": "north-black-sea-029",
+      "paragraphId": "north-black-sea",
+      "type": "single_choice",
+      "text": "В каком веке до н. э. скифы пришли в Северное Причерноморье?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В X веке до н. э."
+        },
+        {
+          "id": "b",
+          "text": "В VII веке до н. э."
+        },
+        {
+          "id": "c",
+          "text": "В V веке до н. э."
+        },
+        {
+          "id": "d",
+          "text": "В III веке до н. э."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Учебник относит приход скифов с востока к VII веку до н. э.",
+      "category": "chronology"
+    },
+    {
+      "id": "north-black-sea-030",
+      "paragraphId": "north-black-sea",
+      "type": "single_choice",
+      "text": "С каким македонским царём сражался скифский царь Атей?",
+      "options": [
+        {
+          "id": "a",
+          "text": "С Александром Македонским"
+        },
+        {
+          "id": "b",
+          "text": "С Филиппом II"
+        },
+        {
+          "id": "c",
+          "text": "С Периклом"
+        },
+        {
+          "id": "d",
+          "text": "С Леонидом"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Атей погиб в сражении с войском македонского царя Филиппа II в 339 году до н. э.",
+      "category": "knowledge"
+    },
+    {
+      "id": "north-black-sea-031",
+      "paragraphId": "north-black-sea",
+      "type": "single_choice",
+      "text": "Почему греческие города Северного Причерноморья были заинтересованы в торговле со скифами?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Скифы строили для греков храмы"
+        },
+        {
+          "id": "b",
+          "text": "Скифские земли поставляли сельскохозяйственные продукты и другие товары"
+        },
+        {
+          "id": "c",
+          "text": "Греки получали от скифов военные корабли"
+        },
+        {
+          "id": "d",
+          "text": "Скифы управляли всеми греческими полисами"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Торговля связывала греческие города с окружающими народами и обеспечивала обмен нужными товарами.",
+      "category": "analysis"
+    },
+    {
+      "id": "north-black-sea-032",
+      "paragraphId": "north-black-sea",
+      "type": "single_choice",
+      "text": "Как называли свободных, но неполноправных жителей Боспорского царства, если они принадлежали к греческой городской общине?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Илоты"
+        },
+        {
+          "id": "b",
+          "text": "Граждане полиса"
+        },
+        {
+          "id": "c",
+          "text": "Мойры"
+        },
+        {
+          "id": "d",
+          "text": "Ойкисты"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Греческие города сохраняли полисную организацию, хотя входили в состав Боспорского царства.",
+      "category": "knowledge"
     }
   ]
 }
