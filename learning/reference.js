@@ -8,6 +8,7 @@
   const root = document.querySelector("#reference-groups");
   let entries = [];
   let paragraphs = new Map();
+  const kindLabels = {event:"Событие",period:"Период",sequence:"Последовательность",age:"Возрастной этап",duration:"Продолжительность"};
 
   function makeCard(entry) {
     const card = document.createElement("article");
@@ -17,11 +18,17 @@
     eyebrow.textContent = `§${entry.paragraphNumber || "—"} · ${entry.paragraphTitle}`;
     const heading = document.createElement("h3");
     heading.className = isDates ? "reference-card-date" : "reference-card-term";
-    heading.textContent = isDates ? (entry.date || "Последовательность событий") : entry.term;
+    heading.textContent = isDates ? (entry.date || "Хронологическая последовательность") : entry.term;
     const description = document.createElement("p");
     description.className = "reference-card-description";
     description.textContent = isDates ? entry.event : entry.definition;
     card.append(eyebrow, heading, description);
+    if (isDates && entry.kind) {
+      const badge = document.createElement("span");
+      badge.className = "reference-kind-badge";
+      badge.textContent = kindLabels[entry.kind] || "Хронология";
+      card.append(badge);
+    }
     if (isDates && entry.details) {
       const note = document.createElement("p");
       note.className = "reference-card-note";
@@ -44,8 +51,7 @@
       const searchable = isDates
         ? [entry.date, entry.event, entry.details]
         : [entry.term, entry.definition];
-      const textMatches = !query || searchable.join(" ").toLocaleLowerCase("ru").includes(query);
-      return paragraphMatches && textMatches;
+      return paragraphMatches && (!query || searchable.join(" ").toLocaleLowerCase("ru").includes(query));
     });
     root.replaceChildren();
     if (!filtered.length) {
@@ -61,7 +67,7 @@
       if (!groups.has(entry.paragraphId)) groups.set(entry.paragraphId, []);
       groups.get(entry.paragraphId).push(entry);
     });
-    summary.textContent = `${filtered.length} ${isDates ? "записей хронологии" : "терминов"} · ${groups.size} параграфов`;
+    summary.textContent = `${filtered.length} ${isDates ? "хронологических записей" : "терминов"} · ${groups.size} параграфов`;
     groups.forEach((items, paragraphId) => {
       const paragraph = paragraphs.get(paragraphId) || { title: paragraphId, number: "" };
       const section = document.createElement("section");
@@ -70,7 +76,7 @@
       heading.textContent = `${paragraph.number ? "§" + paragraph.number + ". " : ""}${paragraph.title}`;
       const sub = document.createElement("p");
       sub.className = "reference-group-subtitle";
-      sub.textContent = `${items.length} ${isDates ? "событий и хронологических записей" : "понятий"}`;
+      sub.textContent = `${items.length} ${isDates ? "записей хронологии" : "понятий"}`;
       const cards = document.createElement("div");
       cards.className = "reference-cards";
       items.forEach((entry) => cards.append(makeCard(entry)));
