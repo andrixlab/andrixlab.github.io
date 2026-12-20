@@ -1068,3 +1068,44 @@ a:focus-visible {
   .reference-toolbar { grid-template-columns: 1fr; }
   .reference-group { padding: 15px; }
 }
+
+/* Structured reference records */
+.reference-card-meta {
+  margin: 0 0 8px;
+  color: #7a806f;
+  font-size: .76rem;
+  line-height: 1.4;
+}
+.reference-card-date,
+.reference-card-term {
+  margin: 0 0 8px;
+  color: #35472e;
+  font-size: 1.15rem;
+  line-height: 1.35;
+}
+.reference-card-date { font-size: 1.28rem; }
+.reference-card-description {
+  margin: 0 0 10px;
+  color: #343b30;
+  line-height: 1.55;
+}
+.reference-card-note {
+  margin: 10px 0;
+  padding: 10px 12px;
+  border-left: 3px solid #c9b88e;
+  border-radius: 0 8px 8px 0;
+  background: #f7f2e8;
+  color: #69634f;
+  font-size: .88rem;
+  line-height: 1.5;
+}
+.reference-kind-badge {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 4px 9px;
+  border-radius: 99px;
+  color: #526047;
+  background: #edf1e6;
+  font-size: .73rem;
+  font-weight: 750;
+}
