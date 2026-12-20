@@ -1,8 +1,98 @@
 {
   "version": "1.0",
   "generatedFromBankVersion": "2026.12.20.1",
-  "description": "Нормализованный справочник дат, исторических событий, периодов и последовательностей на основе вопросов категории chronology. Повторы объединены; исходные ID вопросов сохранены.",
+  "description": "Отредактированный справочник событий, дат, периодов и хронологических последовательностей. Повторы объединены. Расчётная дата 772 года до н. э. исключена: она выводилась арифметически, но отдельно в учебнике не дана. Исходные ID вопросов сохранены.",
   "entries": [
+    {
+      "id": "timeline-023",
+      "kind": "event",
+      "date": "Середина XV века до н. э.",
+      "event": "Окончательное прекращение существования минойской цивилизации (после извержения на Фере)",
+      "details": "Учебник подчёркивает: извержение вызвало разрушения на Крите, однако минойская цивилизация пережила бедствие и прекратила существование позднее (§20, с. 123).",
+      "paragraphId": "ancient-greece-civilization",
+      "paragraphNumber": 20,
+      "paragraphTitle": "Минойская и микенская цивилизации",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-greece-civilization-013"
+      ],
+      "sortKey": -1450
+    },
+    {
+      "id": "timeline-037",
+      "kind": "event",
+      "date": "Середина XV века до н. э.",
+      "event": "Окончательное прекращение существования минойской цивилизации",
+      "details": "Учебник относит окончательное прекращение минойской цивилизации к середине XV века до н. э.",
+      "paragraphId": "ancient-greece-civilization",
+      "paragraphNumber": 20,
+      "paragraphTitle": "Минойская и микенская цивилизации",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-greece-civilization-022"
+      ],
+      "sortKey": -1450
+    },
+    {
+      "id": "timeline-024",
+      "kind": "sequence",
+      "date": "",
+      "event": "Возникновение микенских центров → Великая греческая колонизация → греко-персидские войны → расцвет Афин при Перикле",
+      "details": "Микенская цивилизация существовала задолго до колонизации VIII–VI веков до н. э.; греко-персидские войны относятся к началу V века до н. э., а расцвет Афин при Перикле — к середине V века до н. э.",
+      "paragraphId": "ancient-greece-civilization",
+      "paragraphNumber": 20,
+      "paragraphTitle": "Минойская и микенская цивилизации",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greece-skills-001"
+      ],
+      "sortKey": 1000000000
+    },
+    {
+      "id": "timeline-042",
+      "kind": "period",
+      "date": "III–II тысячелетия до н. э.",
+      "event": "Минойская цивилизация на Крите (раньше микенских центров)",
+      "details": "Минойская цивилизация на Крите относится к III–II тысячелетиям до н. э. и старше микенских центров.",
+      "paragraphId": "ancient-greece-civilization",
+      "paragraphNumber": 20,
+      "paragraphTitle": "Минойская и микенская цивилизации",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-greece-civilization-032"
+      ],
+      "sortKey": 1000000000
+    },
+    {
+      "id": "timeline-038",
+      "kind": "duration",
+      "date": "10 лет",
+      "event": "Продолжительность Троянской войны согласно изложению учебника",
+      "details": "В учебнике сказано, что война продолжалась десять лет.",
+      "paragraphId": "homer-poems",
+      "paragraphNumber": 22,
+      "paragraphTitle": "Поэмы Гомера",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "homer-poems-021"
+      ],
+      "sortKey": 1000000000
+    },
+    {
+      "id": "timeline-039",
+      "kind": "duration",
+      "date": "10 лет",
+      "event": "Продолжительность странствий Одиссея после Троянской войны",
+      "details": "Учебник указывает, что скитания Одиссея продолжались десять лет (§22, с. 135).",
+      "paragraphId": "homer-poems",
+      "paragraphNumber": 22,
+      "paragraphTitle": "Поэмы Гомера",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "homer-poems-022"
+      ],
+      "sortKey": 1000000000
+    },
     {
       "id": "timeline-001",
       "kind": "period",
@@ -15,7 +105,23 @@
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
         "greek-polis-002"
-      ]
+      ],
+      "sortKey": -650
+    },
+    {
+      "id": "timeline-027",
+      "kind": "sequence",
+      "date": "",
+      "event": "Тёмные века → возникновение полисов → Великая греческая колонизация",
+      "details": "После распада микенского мира наступили так называемые Тёмные века; затем сформировались полисы, а в VIII–VI веках до н. э. развернулась колонизация.",
+      "paragraphId": "greek-polis",
+      "paragraphNumber": 23,
+      "paragraphTitle": "Государство-полис в Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greece-skills-004"
+      ],
+      "sortKey": 1000000000
     },
     {
       "id": "timeline-002",
@@ -29,7 +135,23 @@
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
         "greek-colonization-001"
-      ]
+      ],
+      "sortKey": -650
+    },
+    {
+      "id": "timeline-043",
+      "kind": "event",
+      "date": "VII век до н. э.",
+      "event": "Приход скифов в Северное Причерноморье",
+      "details": "Учебник относит приход скифов с востока к VII веку до н. э.",
+      "paragraphId": "north-black-sea",
+      "paragraphNumber": 25,
+      "paragraphTitle": "Северное Причерноморье",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "north-black-sea-029"
+      ],
+      "sortKey": -650
     },
     {
       "id": "timeline-003",
@@ -44,7 +166,39 @@
       "sourceQuestionIds": [
         "north-black-sea-004",
         "north-black-sea-026"
-      ]
+      ],
+      "sortKey": -350
+    },
+    {
+      "id": "timeline-032",
+      "kind": "event",
+      "date": "339 год до н. э.",
+      "event": "Поражение скифов и гибель царя Атея в сражении с войском Филиппа II",
+      "details": "В учебнике сражение с войском Филиппа II связано с поражением скифов и гибелью царя Атея.",
+      "paragraphId": "north-black-sea",
+      "paragraphNumber": 25,
+      "paragraphTitle": "Северное Причерноморье",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "north-black-sea-018",
+        "north-black-sea-024"
+      ],
+      "sortKey": -339
+    },
+    {
+      "id": "timeline-044",
+      "kind": "sequence",
+      "date": "",
+      "event": "Скифы вытесняют киммерийцев → ослабление Скифского царства → господство сарматов",
+      "details": "Скифы пришли в Северное Причерноморье и вытеснили киммерийцев; в III в. до н. э. их государство пало под натиском сарматов.",
+      "paragraphId": "north-black-sea",
+      "paragraphNumber": 25,
+      "paragraphTitle": "Северное Причерноморье",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "north-black-sea-037"
+      ],
+      "sortKey": 1000000000
     },
     {
       "id": "timeline-004",
@@ -58,7 +212,8 @@
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
         "ancient-athens-002"
-      ]
+      ],
+      "sortKey": -621
     },
     {
       "id": "timeline-005",
@@ -72,218 +227,8 @@
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
         "ancient-athens-003"
-      ]
-    },
-    {
-      "id": "timeline-006",
-      "kind": "event",
-      "date": "490 год до н. э.",
-      "event": "Марафонское сражение",
-      "details": "Марафонская битва произошла в 490 году до н. э.",
-      "paragraphId": "greco-persian-wars",
-      "paragraphNumber": 28,
-      "paragraphTitle": "Греко-персидские войны",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "greco-persian-wars-002"
-      ]
-    },
-    {
-      "id": "timeline-007",
-      "kind": "event",
-      "date": "479 год до н. э.",
-      "event": "Сражения при Платеях и Микале",
-      "details": "Победы при Платеях и Микале относятся к 479 году до н. э.",
-      "paragraphId": "greco-persian-wars",
-      "paragraphNumber": 28,
-      "paragraphTitle": "Греко-персидские войны",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "greco-persian-wars-005"
-      ]
-    },
-    {
-      "id": "timeline-008",
-      "kind": "period",
-      "date": "V–IV века до н. э.",
-      "event": "Расцвет искусства и архитектуры греческих полисов (классическая эпоха)",
-      "details": "V–IV века до н. э. связывают с расцветом классической культуры.",
-      "paragraphId": "greek-culture",
-      "paragraphNumber": 30,
-      "paragraphTitle": "Культура Древней Греции",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "greek-culture-001"
-      ]
-    },
-    {
-      "id": "timeline-009",
-      "kind": "age",
-      "date": "С 7 лет",
-      "event": "Начало обучения мальчиков",
-      "details": "Обучение мальчиков обычно начиналось с семи лет.",
-      "paragraphId": "greek-daily-life",
-      "paragraphNumber": 31,
-      "paragraphTitle": "Повседневная жизнь древних греков",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "greek-daily-life-002"
-      ]
-    },
-    {
-      "id": "timeline-010",
-      "kind": "age",
-      "date": "С 18 лет",
-      "event": "Начало эфебии",
-      "details": "В восемнадцать лет юноши переходили к эфебии.",
-      "paragraphId": "greek-daily-life",
-      "paragraphNumber": 31,
-      "paragraphTitle": "Повседневная жизнь древних греков",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "greek-daily-life-004"
-      ]
-    },
-    {
-      "id": "timeline-011",
-      "kind": "duration",
-      "date": "2 года",
-      "event": "Продолжительность эфебии",
-      "details": "В учебнике указана двухлетняя продолжительность эфебии.",
-      "paragraphId": "greek-daily-life",
-      "paragraphNumber": 31,
-      "paragraphTitle": "Повседневная жизнь древних греков",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "greek-daily-life-005"
-      ]
-    },
-    {
-      "id": "timeline-012",
-      "kind": "period",
-      "date": "С VI века до н. э.",
-      "event": "Появление медицинских школ в греческих полисах",
-      "details": "Медицинские школы открывались с VI века до н. э., раньше указанных периодов жизни философов и врача.",
-      "paragraphId": "greek-science",
-      "paragraphNumber": 32,
-      "paragraphTitle": "Наука в Древней Греции",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "greek-science-045",
-        "greek-science-062"
-      ]
-    },
-    {
-      "id": "timeline-013",
-      "kind": "period",
-      "date": "VI век до н. э.",
-      "event": "Возникновение театральных представлений в Афинах",
-      "details": "Афинский театр возник в VI веке до н. э.; театр в Таормине построили в III веке до н. э., а восстановили в XIX веке.",
-      "paragraphId": "greek-theatre",
-      "paragraphNumber": 33,
-      "paragraphTitle": "Театр в жизни древних греков",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "greek-theatre-039"
-      ]
-    },
-    {
-      "id": "timeline-014",
-      "kind": "sequence",
-      "date": "",
-      "event": "Праздники Диониса и песни хора → появление актёров → представления в специально построенных театрах",
-      "details": "Сначала существовали праздники и хоровые песни, затем появились актёры и специальные театральные сооружения.",
-      "paragraphId": "greek-theatre",
-      "paragraphNumber": 33,
-      "paragraphTitle": "Театр в жизни древних греков",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "greek-theatre-040"
-      ]
-    },
-    {
-      "id": "timeline-015",
-      "kind": "event",
-      "date": "776 год до н. э.",
-      "event": "Первые Олимпийские игры (согласно преданию)",
-      "details": "Традиционной датой первых Олимпийских игр считается 776 год до н. э.",
-      "paragraphId": "olympic-games",
-      "paragraphNumber": 34,
-      "paragraphTitle": "Священный огонь Олимпии",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "olympic-games-001"
-      ]
-    },
-    {
-      "id": "timeline-016",
-      "kind": "event",
-      "date": "776 год до н. э.",
-      "event": "Первые Олимпийские игры (согласно традиционной датировке)",
-      "details": "776 год до н. э. — более ранняя дата, чем события греко-персидских войн V века до н. э.",
-      "paragraphId": "olympic-games",
-      "paragraphNumber": 34,
-      "paragraphTitle": "Священный огонь Олимпии",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "greece-skills-005"
-      ]
-    },
-    {
-      "id": "timeline-017",
-      "kind": "event",
-      "date": "393 год н. э.",
-      "event": "Запрет Олимпийских игр римским императором",
-      "details": "В итогах §34 указано, что Олимпийские игры были запрещены римским императором в 393 году н. э. (§34, с. 195).",
-      "paragraphId": "olympic-games",
-      "paragraphNumber": 34,
-      "paragraphTitle": "Священный огонь Олимпии",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "olympic-games-031"
-      ]
-    },
-    {
-      "id": "timeline-018",
-      "kind": "event",
-      "date": "772 год до н. э.",
-      "event": "Следующие Олимпийские игры при четырёхлетнем интервале (расчётная дата)",
-      "details": "При счёте лет до н. э. через четыре года после 776 года наступает 772 год до н. э.",
-      "paragraphId": "olympic-games",
-      "paragraphNumber": 34,
-      "paragraphTitle": "Священный огонь Олимпии",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "olympic-games-040"
-      ]
-    },
-    {
-      "id": "timeline-019",
-      "kind": "event",
-      "date": "1896 год",
-      "event": "Возрождение Олимпийских игр благодаря Пьеру де Кубертену",
-      "details": "В итогах §34 сказано, что Олимпийские игры были возрождены в 1896 году благодаря усилиям Пьера де Кубертена (§34, с. 195).",
-      "paragraphId": "olympic-games",
-      "paragraphNumber": 34,
-      "paragraphTitle": "Священный огонь Олимпии",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "olympic-games-054"
-      ]
-    },
-    {
-      "id": "timeline-020",
-      "kind": "sequence",
-      "date": "",
-      "event": "История Олимпийских игр: 776 год до н. э. — первые игры → 393 год н. э. — запрет → 1896 год — возрождение",
-      "details": "В §34 указаны первые игры в 776 году до н. э., запрет в 393 году н. э. и возрождение в 1896 году (§34, с. 193, 195).",
-      "paragraphId": "olympic-games",
-      "paragraphNumber": 34,
-      "paragraphTitle": "Священный огонь Олимпии",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "olympic-games-059"
-      ]
+      ],
+      "sortKey": -594
     },
     {
       "id": "timeline-021",
@@ -297,63 +242,8 @@
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
         "ancient-athens-009"
-      ]
-    },
-    {
-      "id": "timeline-022",
-      "kind": "event",
-      "date": "480 год до н. э.",
-      "event": "Фермопильское и Саламинское сражения",
-      "details": "Оба известных события относятся к 480 году до н. э.",
-      "paragraphId": "greco-persian-wars",
-      "paragraphNumber": 28,
-      "paragraphTitle": "Греко-персидские войны",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "greco-persian-wars-009"
-      ]
-    },
-    {
-      "id": "timeline-023",
-      "kind": "event",
-      "date": "Середина XV века до н. э.",
-      "event": "Окончательное прекращение существования минойской цивилизации (после извержения на Фере)",
-      "details": "Учебник подчёркивает: извержение вызвало разрушения на Крите, однако минойская цивилизация пережила бедствие и прекратила существование позднее (§20, с. 123).",
-      "paragraphId": "ancient-greece-civilization",
-      "paragraphNumber": 20,
-      "paragraphTitle": "Минойская и микенская цивилизации",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "ancient-greece-civilization-013"
-      ]
-    },
-    {
-      "id": "timeline-024",
-      "kind": "sequence",
-      "date": "",
-      "event": "Возникновение микенских центров → Великая греческая колонизация → греко-персидские войны → расцвет Афин при Перикле",
-      "details": "Микенская цивилизация существовала задолго до колонизации VIII–VI веков до н. э.; греко-персидские войны относятся к началу V века до н. э., а расцвет Афин при Перикле — к середине V века до н. э.",
-      "paragraphId": "ancient-greece-civilization",
-      "paragraphNumber": 20,
-      "paragraphTitle": "Минойская и микенская цивилизации",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "greece-skills-001"
-      ]
-    },
-    {
-      "id": "timeline-025",
-      "kind": "sequence",
-      "date": "",
-      "event": "Марафонское сражение (490 год до н. э.) → Фермопилы и Саламин (480 год до н. э.) → Платеи (479 год до н. э.) → окончание войн (449 год до н. э.)",
-      "details": "Марафон произошёл в 490 году до н. э.; Фермопилы и Саламин — в 480 году; Платеи — в 479 году; окончание войн учебник относит к 449 году до н. э.",
-      "paragraphId": "greco-persian-wars",
-      "paragraphNumber": 28,
-      "paragraphTitle": "Греко-персидские войны",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "greece-skills-002"
-      ]
+      ],
+      "sortKey": -510
     },
     {
       "id": "timeline-026",
@@ -367,91 +257,53 @@
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
         "greece-skills-003"
-      ]
+      ],
+      "sortKey": 1000000000
     },
     {
-      "id": "timeline-027",
-      "kind": "sequence",
-      "date": "",
-      "event": "Тёмные века → возникновение полисов → Великая греческая колонизация",
-      "details": "После распада микенского мира наступили так называемые Тёмные века; затем сформировались полисы, а в VIII–VI веках до н. э. развернулась колонизация.",
-      "paragraphId": "greek-polis",
-      "paragraphNumber": 23,
-      "paragraphTitle": "Государство-полис в Древней Греции",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "greece-skills-004"
-      ]
-    },
-    {
-      "id": "timeline-028",
-      "kind": "age",
-      "date": "С 12 лет",
-      "event": "Начало занятий мальчиков в палестре",
-      "details": "С двенадцати лет мальчики посещали школу борьбы и гимнастики — палестру.",
-      "paragraphId": "greek-daily-life",
-      "paragraphNumber": 31,
-      "paragraphTitle": "Повседневная жизнь древних греков",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "greek-daily-life-038"
-      ]
-    },
-    {
-      "id": "timeline-029",
+      "id": "timeline-041",
       "kind": "event",
-      "date": "VI век до н. э.",
-      "event": "Появление чернофигурной манеры росписи ваз",
-      "details": "Учебник относит чернофигурную роспись к VI веку до н. э.",
-      "paragraphId": "greek-culture",
-      "paragraphNumber": 30,
-      "paragraphTitle": "Культура Древней Греции",
+      "date": "500 год до н. э.",
+      "event": "Восстание греческих городов Малой Азии",
+      "details": "В §28 учебника сказано: «Свободолюбивые греки в 500 году до н. э. подняли восстание» (с. 166).",
+      "paragraphId": "greco-persian-wars",
+      "paragraphNumber": 28,
+      "paragraphTitle": "Греко-персидские войны",
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
-        "greek-culture-036"
-      ]
+        "greco-persian-wars-020"
+      ],
+      "sortKey": -500
     },
     {
-      "id": "timeline-030",
+      "id": "timeline-006",
       "kind": "event",
-      "date": "Конец VI века до н. э.",
-      "event": "Появление краснофигурной техники росписи ваз",
-      "details": "В конце VI века до н. э. фигуры стали оставлять цвета глины, а фон заливать чёрным лаком.",
-      "paragraphId": "greek-culture",
-      "paragraphNumber": 30,
-      "paragraphTitle": "Культура Древней Греции",
+      "date": "490 год до н. э.",
+      "event": "Марафонское сражение",
+      "details": "Марафонская битва произошла в 490 году до н. э.",
+      "paragraphId": "greco-persian-wars",
+      "paragraphNumber": 28,
+      "paragraphTitle": "Греко-персидские войны",
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
-        "greek-culture-037"
-      ]
+        "greco-persian-wars-002"
+      ],
+      "sortKey": -490
     },
     {
-      "id": "timeline-031",
+      "id": "timeline-022",
       "kind": "event",
-      "date": "449 год до н. э.",
-      "event": "Решение Народного собрания Афин о перестройке Акрополя",
-      "details": "В 449 году до н. э. Народное собрание приняло решение о перестройке Акрополя, разрушенного во время персидского нашествия.",
-      "paragraphId": "greek-culture",
-      "paragraphNumber": 30,
-      "paragraphTitle": "Культура Древней Греции",
+      "date": "480 год до н. э.",
+      "event": "Фермопильское и Саламинское сражения",
+      "details": "Оба известных события относятся к 480 году до н. э.",
+      "paragraphId": "greco-persian-wars",
+      "paragraphNumber": 28,
+      "paragraphTitle": "Греко-персидские войны",
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
-        "greek-culture-056"
-      ]
-    },
-    {
-      "id": "timeline-032",
-      "kind": "event",
-      "date": "339 год до н. э.",
-      "event": "Гибель скифского царя Атея в сражении с войском Филиппа II",
-      "details": "Учебник указывает поражение скифов и гибель Атея в 339 году до н. э.",
-      "paragraphId": "north-black-sea",
-      "paragraphNumber": 25,
-      "paragraphTitle": "Северное Причерноморье",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "north-black-sea-018"
-      ]
+        "greco-persian-wars-009"
+      ],
+      "sortKey": -480
     },
     {
       "id": "timeline-033",
@@ -465,7 +317,23 @@
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
         "greco-persian-wars-016"
-      ]
+      ],
+      "sortKey": -480
+    },
+    {
+      "id": "timeline-007",
+      "kind": "event",
+      "date": "479 год до н. э.",
+      "event": "Сражения при Платеях и Микале",
+      "details": "Победы при Платеях и Микале относятся к 479 году до н. э.",
+      "paragraphId": "greco-persian-wars",
+      "paragraphNumber": 28,
+      "paragraphTitle": "Греко-персидские войны",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greco-persian-wars-005"
+      ],
+      "sortKey": -479
     },
     {
       "id": "timeline-034",
@@ -480,7 +348,8 @@
       "sourceQuestionIds": [
         "greco-persian-wars-018",
         "greco-persian-wars-033"
-      ]
+      ],
+      "sortKey": -479
     },
     {
       "id": "timeline-035",
@@ -494,7 +363,143 @@
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
         "greco-persian-wars-019"
-      ]
+      ],
+      "sortKey": -449
+    },
+    {
+      "id": "timeline-025",
+      "kind": "sequence",
+      "date": "",
+      "event": "Марафонское сражение (490 год до н. э.) → Фермопилы и Саламин (480 год до н. э.) → Платеи (479 год до н. э.) → окончание войн (449 год до н. э.)",
+      "details": "Марафон произошёл в 490 году до н. э.; Фермопилы и Саламин — в 480 году; Платеи — в 479 году; окончание войн учебник относит к 449 году до н. э.",
+      "paragraphId": "greco-persian-wars",
+      "paragraphNumber": 28,
+      "paragraphTitle": "Греко-персидские войны",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greece-skills-002"
+      ],
+      "sortKey": 1000000000
+    },
+    {
+      "id": "timeline-029",
+      "kind": "event",
+      "date": "VI век до н. э.",
+      "event": "Появление чернофигурной манеры росписи ваз",
+      "details": "Учебник относит чернофигурную роспись к VI веку до н. э.",
+      "paragraphId": "greek-culture",
+      "paragraphNumber": 30,
+      "paragraphTitle": "Культура Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-culture-036"
+      ],
+      "sortKey": -550
+    },
+    {
+      "id": "timeline-030",
+      "kind": "event",
+      "date": "Конец VI века до н. э.",
+      "event": "Появление краснофигурной техники росписи ваз",
+      "details": "В конце VI века до н. э. фигуры стали оставлять цвета глины, а фон заливать чёрным лаком.",
+      "paragraphId": "greek-culture",
+      "paragraphNumber": 30,
+      "paragraphTitle": "Культура Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-culture-037"
+      ],
+      "sortKey": -550
+    },
+    {
+      "id": "timeline-031",
+      "kind": "event",
+      "date": "449 год до н. э.",
+      "event": "Решение Народного собрания Афин о перестройке Акрополя",
+      "details": "В 449 году до н. э. Народное собрание приняло решение о перестройке Акрополя, разрушенного во время персидского нашествия.",
+      "paragraphId": "greek-culture",
+      "paragraphNumber": 30,
+      "paragraphTitle": "Культура Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-culture-056"
+      ],
+      "sortKey": -449
+    },
+    {
+      "id": "timeline-008",
+      "kind": "period",
+      "date": "V–IV века до н. э.",
+      "event": "Расцвет искусства и архитектуры греческих полисов (классическая эпоха)",
+      "details": "V–IV века до н. э. связывают с расцветом классической культуры.",
+      "paragraphId": "greek-culture",
+      "paragraphNumber": 30,
+      "paragraphTitle": "Культура Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-culture-001"
+      ],
+      "sortKey": -400
+    },
+    {
+      "id": "timeline-011",
+      "kind": "duration",
+      "date": "2 года",
+      "event": "Продолжительность эфебии",
+      "details": "В учебнике указана двухлетняя продолжительность эфебии.",
+      "paragraphId": "greek-daily-life",
+      "paragraphNumber": 31,
+      "paragraphTitle": "Повседневная жизнь древних греков",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-daily-life-005"
+      ],
+      "sortKey": 2
+    },
+    {
+      "id": "timeline-009",
+      "kind": "age",
+      "date": "С 7 лет",
+      "event": "Начало обучения мальчиков",
+      "details": "Обучение мальчиков обычно начиналось с семи лет.",
+      "paragraphId": "greek-daily-life",
+      "paragraphNumber": 31,
+      "paragraphTitle": "Повседневная жизнь древних греков",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-daily-life-002"
+      ],
+      "sortKey": 1000000000
+    },
+    {
+      "id": "timeline-010",
+      "kind": "age",
+      "date": "С 18 лет",
+      "event": "Начало эфебии",
+      "details": "В восемнадцать лет юноши переходили к эфебии.",
+      "paragraphId": "greek-daily-life",
+      "paragraphNumber": 31,
+      "paragraphTitle": "Повседневная жизнь древних греков",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-daily-life-004"
+      ],
+      "sortKey": 1000000000
+    },
+    {
+      "id": "timeline-028",
+      "kind": "age",
+      "date": "С 12 лет",
+      "event": "Начало занятий мальчиков в палестре",
+      "details": "С двенадцати лет мальчики посещали школу борьбы и гимнастики — палестру.",
+      "paragraphId": "greek-daily-life",
+      "paragraphNumber": 31,
+      "paragraphTitle": "Повседневная жизнь древних греков",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-daily-life-038"
+      ],
+      "sortKey": 1000000000
     },
     {
       "id": "timeline-036",
@@ -508,133 +513,116 @@
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
         "greek-daily-life-058"
-      ]
+      ],
+      "sortKey": 1000000000
     },
     {
-      "id": "timeline-037",
-      "kind": "event",
-      "date": "Середина XV века до н. э.",
-      "event": "Окончательное прекращение существования минойской цивилизации",
-      "details": "Учебник относит окончательное прекращение минойской цивилизации к середине XV века до н. э.",
-      "paragraphId": "ancient-greece-civilization",
-      "paragraphNumber": 20,
-      "paragraphTitle": "Минойская и микенская цивилизации",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "ancient-greece-civilization-022"
-      ]
-    },
-    {
-      "id": "timeline-038",
-      "kind": "duration",
-      "date": "10 лет",
-      "event": "Продолжительность Троянской войны согласно изложению учебника",
-      "details": "В учебнике сказано, что война продолжалась десять лет.",
-      "paragraphId": "homer-poems",
-      "paragraphNumber": 22,
-      "paragraphTitle": "Поэмы Гомера",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "homer-poems-021"
-      ]
-    },
-    {
-      "id": "timeline-039",
-      "kind": "duration",
-      "date": "10 лет",
-      "event": "Продолжительность странствий Одиссея после Троянской войны",
-      "details": "Учебник указывает, что скитания Одиссея продолжались десять лет (§22, с. 135).",
-      "paragraphId": "homer-poems",
-      "paragraphNumber": 22,
-      "paragraphTitle": "Поэмы Гомера",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "homer-poems-022"
-      ]
-    },
-    {
-      "id": "timeline-040",
-      "kind": "event",
-      "date": "339 год до н. э.",
-      "event": "Поражение скифов от войск Филиппа II",
-      "details": "В §25 указано, что скифы потерпели поражение в битве с войсками Филиппа II в 339 году до н. э. (с. 152).",
-      "paragraphId": "north-black-sea",
-      "paragraphNumber": 25,
-      "paragraphTitle": "Северное Причерноморье",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "north-black-sea-024"
-      ]
-    },
-    {
-      "id": "timeline-041",
-      "kind": "event",
-      "date": "500 год до н. э.",
-      "event": "Восстание греческих городов Малой Азии",
-      "details": "В §28 учебника сказано: «Свободолюбивые греки в 500 году до н. э. подняли восстание» (с. 166).",
-      "paragraphId": "greco-persian-wars",
-      "paragraphNumber": 28,
-      "paragraphTitle": "Греко-персидские войны",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "greco-persian-wars-020"
-      ]
-    },
-    {
-      "id": "timeline-042",
+      "id": "timeline-012",
       "kind": "period",
-      "date": "III–II тысячелетия до н. э.",
-      "event": "Минойская цивилизация на Крите (раньше микенских центров)",
-      "details": "Минойская цивилизация на Крите относится к III–II тысячелетиям до н. э. и старше микенских центров.",
-      "paragraphId": "ancient-greece-civilization",
-      "paragraphNumber": 20,
-      "paragraphTitle": "Минойская и микенская цивилизации",
+      "date": "С VI века до н. э.",
+      "event": "Появление медицинских школ в греческих полисах",
+      "details": "Медицинские школы открывались с VI века до н. э., раньше указанных периодов жизни философов и врача.",
+      "paragraphId": "greek-science",
+      "paragraphNumber": 32,
+      "paragraphTitle": "Наука в Древней Греции",
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
-        "ancient-greece-civilization-032"
-      ]
+        "greek-science-045",
+        "greek-science-062"
+      ],
+      "sortKey": -550
     },
     {
-      "id": "timeline-043",
-      "kind": "event",
-      "date": "VII век до н. э.",
-      "event": "Приход скифов в Северное Причерноморье",
-      "details": "Учебник относит приход скифов с востока к VII веку до н. э.",
-      "paragraphId": "north-black-sea",
-      "paragraphNumber": 25,
-      "paragraphTitle": "Северное Причерноморье",
+      "id": "timeline-013",
+      "kind": "period",
+      "date": "VI век до н. э.",
+      "event": "Возникновение театральных представлений в Афинах",
+      "details": "Афинский театр возник в VI веке до н. э.; театр в Таормине построили в III веке до н. э., а восстановили в XIX веке.",
+      "paragraphId": "greek-theatre",
+      "paragraphNumber": 33,
+      "paragraphTitle": "Театр в жизни древних греков",
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
-        "north-black-sea-029"
-      ]
+        "greek-theatre-039"
+      ],
+      "sortKey": -550
     },
     {
-      "id": "timeline-044",
+      "id": "timeline-014",
       "kind": "sequence",
       "date": "",
-      "event": "Скифы вытесняют киммерийцев → ослабление Скифского царства → господство сарматов",
-      "details": "Скифы пришли в Северное Причерноморье и вытеснили киммерийцев; в III в. до н. э. их государство пало под натиском сарматов.",
-      "paragraphId": "north-black-sea",
-      "paragraphNumber": 25,
-      "paragraphTitle": "Северное Причерноморье",
+      "event": "Праздники Диониса и песни хора → появление актёров → представления в специально построенных театрах",
+      "details": "Сначала существовали праздники и хоровые песни, затем появились актёры и специальные театральные сооружения.",
+      "paragraphId": "greek-theatre",
+      "paragraphNumber": 33,
+      "paragraphTitle": "Театр в жизни древних греков",
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
-        "north-black-sea-037"
-      ]
+        "greek-theatre-040"
+      ],
+      "sortKey": 1000000000
     },
     {
-      "id": "timeline-045",
+      "id": "timeline-015",
       "kind": "event",
-      "date": "1896 год",
-      "event": "Возрождение современных Олимпийских игр",
-      "details": "1896 год относится к современному возрождению Олимпийских игр и наступил после запрета древних игр в 393 году н. э.",
+      "date": "776 год до н. э.",
+      "event": "Первые Олимпийские игры (согласно традиционной датировке)",
+      "details": "В учебнике эта дата приводится как традиционная дата первых Олимпийских игр.",
       "paragraphId": "olympic-games",
       "paragraphNumber": 34,
       "paragraphTitle": "Священный огонь Олимпии",
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
+        "olympic-games-001",
+        "greece-skills-005"
+      ],
+      "sortKey": -776
+    },
+    {
+      "id": "timeline-017",
+      "kind": "event",
+      "date": "393 год н. э.",
+      "event": "Запрет Олимпийских игр римским императором",
+      "details": "В итогах §34 указано, что Олимпийские игры были запрещены римским императором в 393 году н. э. (§34, с. 195).",
+      "paragraphId": "olympic-games",
+      "paragraphNumber": 34,
+      "paragraphTitle": "Священный огонь Олимпии",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "olympic-games-031"
+      ],
+      "sortKey": 393
+    },
+    {
+      "id": "timeline-019",
+      "kind": "event",
+      "date": "1896 год",
+      "event": "Возрождение современных Олимпийских игр благодаря Пьеру де Кубертену",
+      "details": "В итогах параграфа возрождение Олимпийских игр датировано 1896 годом.",
+      "paragraphId": "olympic-games",
+      "paragraphNumber": 34,
+      "paragraphTitle": "Священный огонь Олимпии",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "olympic-games-054",
         "olympic-games-069"
-      ]
+      ],
+      "sortKey": 1896
+    },
+    {
+      "id": "timeline-020",
+      "kind": "sequence",
+      "date": "",
+      "event": "История Олимпийских игр: 776 год до н. э. — первые игры → 393 год н. э. — запрет → 1896 год — возрождение",
+      "details": "В §34 указаны первые игры в 776 году до н. э., запрет в 393 году н. э. и возрождение в 1896 году (§34, с. 193, 195).",
+      "paragraphId": "olympic-games",
+      "paragraphNumber": 34,
+      "paragraphTitle": "Священный огонь Олимпии",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "olympic-games-059"
+      ],
+      "sortKey": 1000000000
     },
     {
       "id": "timeline-046",
@@ -648,77 +636,8 @@
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
         "macedonia-rise-031"
-      ]
-    },
-    {
-      "id": "timeline-047",
-      "kind": "event",
-      "date": "338 год до н. э.",
-      "event": "Битва при Херонее",
-      "details": "Эта дата приведена в ленте времени и основном тексте.",
-      "paragraphId": "macedonia-rise",
-      "paragraphNumber": 35,
-      "paragraphTitle": "Ослабление Эллады. Возвышение Македонии",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "macedonia-rise-032"
-      ]
-    },
-    {
-      "id": "timeline-048",
-      "kind": "event",
-      "date": "337 год до н. э.",
-      "event": "Филипп II объявляет о походе на Персию",
-      "details": "В тексте страницы 199 указано: в 337 году до н. э. царь объявил о походе.",
-      "paragraphId": "macedonia-rise",
-      "paragraphNumber": 35,
-      "paragraphTitle": "Ослабление Эллады. Возвышение Македонии",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "macedonia-rise-033"
-      ]
-    },
-    {
-      "id": "timeline-049",
-      "kind": "event",
-      "date": "338 год до н. э.",
-      "event": "Победа Македонии при Херонее и создание Коринфского союза",
-      "details": "Сначала произошли битва 338 года до н. э. и объединение полисов, затем в 337 году был объявлен поход.",
-      "paragraphId": "macedonia-rise",
-      "paragraphNumber": 35,
-      "paragraphTitle": "Ослабление Эллады. Возвышение Македонии",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "macedonia-rise-034"
-      ]
-    },
-    {
-      "id": "timeline-050",
-      "kind": "sequence",
-      "date": "",
-      "event": "Начало Пелопоннесской войны (431 год до н. э.) → битва при Херонее (338 год до н. э.) → объявление похода на Персию (337 год до н. э.)",
-      "details": "Для дат до н. э. более ранним является больший номер года.",
-      "paragraphId": "macedonia-rise",
-      "paragraphNumber": 35,
-      "paragraphTitle": "Ослабление Эллады. Возвышение Македонии",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "macedonia-rise-035"
-      ]
-    },
-    {
-      "id": "timeline-051",
-      "kind": "duration",
-      "date": "27 лет",
-      "event": "Продолжительность Пелопоннесской войны по учебнику",
-      "details": "Продолжительность указана непосредственно в начале параграфа.",
-      "paragraphId": "macedonia-rise",
-      "paragraphNumber": 35,
-      "paragraphTitle": "Ослабление Эллады. Возвышение Македонии",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "macedonia-rise-036"
-      ]
+      ],
+      "sortKey": -431
     },
     {
       "id": "timeline-052",
@@ -732,36 +651,72 @@
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
         "macedonia-rise-037"
-      ]
+      ],
+      "sortKey": -350
     },
     {
-      "id": "timeline-053",
-      "kind": "event",
-      "date": "337 год до н. э.",
-      "event": "Объявление Филиппом II похода на Персию",
-      "details": "337 год до н. э. наступил позже 338 и 431 годов до н. э.",
-      "paragraphId": "macedonia-rise",
-      "paragraphNumber": 35,
-      "paragraphTitle": "Ослабление Эллады. Возвышение Македонии",
-      "sectionTitle": "Древняя Греция",
-      "sourceQuestionIds": [
-        "macedonia-rise-038",
-        "macedonia-rise-040"
-      ]
-    },
-    {
-      "id": "timeline-054",
+      "id": "timeline-047",
       "kind": "event",
       "date": "338 год до н. э.",
-      "event": "Сражение объединённого греческого войска с македонской армией у Херонеи",
-      "details": "Дата 338 года в ленте времени связана с битвой при Херонее.",
+      "event": "Битва при Херонее: поражение объединённого греческого войска от македонской армии",
+      "details": "Сражение у города Херонея завершилось победой македонской армии.",
       "paragraphId": "macedonia-rise",
       "paragraphNumber": 35,
       "paragraphTitle": "Ослабление Эллады. Возвышение Македонии",
       "sectionTitle": "Древняя Греция",
       "sourceQuestionIds": [
+        "macedonia-rise-032",
+        "macedonia-rise-034",
         "macedonia-rise-039"
-      ]
+      ],
+      "sortKey": -338
+    },
+    {
+      "id": "timeline-048",
+      "kind": "event",
+      "date": "337 год до н. э.",
+      "event": "Филипп II объявляет о походе на Персию",
+      "details": "Поход был объявлен после победы при Херонее и объединения греческих полисов в Коринфский союз.",
+      "paragraphId": "macedonia-rise",
+      "paragraphNumber": 35,
+      "paragraphTitle": "Ослабление Эллады. Возвышение Македонии",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "macedonia-rise-033",
+        "macedonia-rise-038",
+        "macedonia-rise-040"
+      ],
+      "sortKey": -337
+    },
+    {
+      "id": "timeline-050",
+      "kind": "sequence",
+      "date": "",
+      "event": "Начало Пелопоннесской войны (431 год до н. э.) → битва при Херонее (338 год до н. э.) → объявление похода на Персию (337 год до н. э.)",
+      "details": "Для дат до н. э. более ранним является больший номер года.",
+      "paragraphId": "macedonia-rise",
+      "paragraphNumber": 35,
+      "paragraphTitle": "Ослабление Эллады. Возвышение Македонии",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "macedonia-rise-035"
+      ],
+      "sortKey": 1000000000
+    },
+    {
+      "id": "timeline-051",
+      "kind": "duration",
+      "date": "27 лет",
+      "event": "Продолжительность Пелопоннесской войны по учебнику",
+      "details": "Продолжительность указана непосредственно в начале параграфа.",
+      "paragraphId": "macedonia-rise",
+      "paragraphNumber": 35,
+      "paragraphTitle": "Ослабление Эллады. Возвышение Македонии",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "macedonia-rise-036"
+      ],
+      "sortKey": 1000000000
     }
   ]
 }
