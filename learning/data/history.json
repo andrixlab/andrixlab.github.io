@@ -9,21 +9,102 @@
       "id": "ancient-greece",
       "title": "Древняя Греция",
       "paragraphs": [
-        {"id":"ancient-greece-civilization","number":20,"title":"Минойская и микенская цивилизации","questionCount":37},
-        {"id":"ancient-greece-religion","number":21,"title":"Религия древних греков","questionCount":33},
-        {"id":"homer-poems","number":22,"title":"Поэмы Гомера","questionCount":39},
-        {"id":"greek-polis","number":23,"title":"Государство-полис в Древней Греции","questionCount":38},
-        {"id":"greek-colonization","number":24,"title":"Великая греческая колонизация","questionCount":38},
-        {"id":"north-black-sea","number":25,"title":"Северное Причерноморье","questionCount":38},
-        {"id":"ancient-athens","number":26,"title":"Древние Афины","questionCount":37},
-        {"id":"ancient-sparta","number":27,"title":"Древняя Спарта","questionCount":36},
-        {"id":"greco-persian-wars","number":28,"title":"Греко-персидские войны","questionCount":39},
-        {"id":"athenian-democracy","number":29,"title":"Афинская демократия","questionCount":39},
-        {"id":"greek-culture","number":30,"title":"Культура Древней Греции","questionCount":51},
-        {"id":"greek-daily-life","number":31,"title":"Повседневная жизнь древних греков","questionCount":53},
-        {"id":"greek-science","number":32,"title":"Наука в Древней Греции","questionCount":50},
-        {"id":"greek-theatre","number":33,"title":"Театр в жизни древних греков","questionCount":51},
-        {"id":"olympic-games","number":34,"title":"Священный огонь Олимпии","questionCount":51}
+        {
+          "id": "ancient-greece-civilization",
+          "number": 20,
+          "title": "Минойская и микенская цивилизации",
+          "questionCount": 37
+        },
+        {
+          "id": "ancient-greece-religion",
+          "number": 21,
+          "title": "Религия древних греков",
+          "questionCount": 33
+        },
+        {
+          "id": "homer-poems",
+          "number": 22,
+          "title": "Поэмы Гомера",
+          "questionCount": 39
+        },
+        {
+          "id": "greek-polis",
+          "number": 23,
+          "title": "Государство-полис в Древней Греции",
+          "questionCount": 38
+        },
+        {
+          "id": "greek-colonization",
+          "number": 24,
+          "title": "Великая греческая колонизация",
+          "questionCount": 38
+        },
+        {
+          "id": "north-black-sea",
+          "number": 25,
+          "title": "Северное Причерноморье",
+          "questionCount": 38
+        },
+        {
+          "id": "ancient-athens",
+          "number": 26,
+          "title": "Древние Афины",
+          "questionCount": 37
+        },
+        {
+          "id": "ancient-sparta",
+          "number": 27,
+          "title": "Древняя Спарта",
+          "questionCount": 36
+        },
+        {
+          "id": "greco-persian-wars",
+          "number": 28,
+          "title": "Греко-персидские войны",
+          "questionCount": 39
+        },
+        {
+          "id": "athenian-democracy",
+          "number": 29,
+          "title": "Афинская демократия",
+          "questionCount": 39
+        },
+        {
+          "id": "greek-culture",
+          "number": 30,
+          "title": "Культура Древней Греции",
+          "questionCount": 51
+        },
+        {
+          "id": "greek-daily-life",
+          "number": 31,
+          "title": "Повседневная жизнь древних греков",
+          "questionCount": 53
+        },
+        {
+          "id": "greek-science",
+          "number": 32,
+          "title": "Наука в Древней Греции",
+          "questionCount": 50
+        },
+        {
+          "id": "greek-theatre",
+          "number": 33,
+          "title": "Театр в жизни древних греков",
+          "questionCount": 51
+        },
+        {
+          "id": "olympic-games",
+          "number": 34,
+          "title": "Священный огонь Олимпии",
+          "questionCount": 51
+        },
+        {
+          "id": "macedonia-rise",
+          "number": 35,
+          "title": "Ослабление Эллады. Возвышение Македонии",
+          "questionCount": 50
+        }
       ]
     }
   ]
