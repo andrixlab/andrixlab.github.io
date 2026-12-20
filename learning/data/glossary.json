@@ -1,0 +1,680 @@
+{
+  "version": "1.0",
+  "generatedFromBankVersion": "2026.12.20.1",
+  "description": "Нормализованный словарь терминов и определений на основе категории terms. Повторы объединены; некорректные записи (имена авторов и ответы-жанры) исключены.",
+  "entries": [
+    {
+      "id": "term-001",
+      "term": "Кносский дворец",
+      "definition": "Кносс был одним из главных центров минойской цивилизации.",
+      "paragraphId": "ancient-greece-civilization",
+      "paragraphNumber": 20,
+      "paragraphTitle": "Минойская и микенская цивилизации",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-greece-civilization-002"
+      ]
+    },
+    {
+      "id": "term-002",
+      "term": "Мегарон",
+      "definition": "Мегарон был главным помещением дворца с очагом.",
+      "paragraphId": "ancient-greece-civilization",
+      "paragraphNumber": 20,
+      "paragraphTitle": "Минойская и микенская цивилизации",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-greece-civilization-004"
+      ]
+    },
+    {
+      "id": "term-003",
+      "term": "Агора",
+      "definition": "Агора была общественным и торговым центром.",
+      "paragraphId": "greek-polis",
+      "paragraphNumber": 23,
+      "paragraphTitle": "Государство-полис в Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-polis-003",
+        "greek-daily-life-001"
+      ]
+    },
+    {
+      "id": "term-004",
+      "term": "Демос",
+      "definition": "Народ, основную массу свободного населения полиса; противопоставлялся аристократии.",
+      "paragraphId": "greek-polis",
+      "paragraphNumber": 23,
+      "paragraphTitle": "Государство-полис в Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-polis-004"
+      ]
+    },
+    {
+      "id": "term-005",
+      "term": "Ойкист",
+      "definition": "Ойкист возглавлял экспедицию и новое поселение.",
+      "paragraphId": "greek-colonization",
+      "paragraphNumber": 24,
+      "paragraphTitle": "Великая греческая колонизация",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-colonization-003",
+        "greek-colonization-040"
+      ]
+    },
+    {
+      "id": "term-006",
+      "term": "Метрополия",
+      "definition": "Метрополия — город-основатель колонии.",
+      "paragraphId": "greek-colonization",
+      "paragraphNumber": 24,
+      "paragraphTitle": "Великая греческая колонизация",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-colonization-004"
+      ]
+    },
+    {
+      "id": "term-007",
+      "term": "Звериный стиль",
+      "definition": "Звериный стиль использовал образы животных и фантастических существ.",
+      "paragraphId": "north-black-sea",
+      "paragraphNumber": 25,
+      "paragraphTitle": "Северное Причерноморье",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "north-black-sea-005",
+        "north-black-sea-022"
+      ]
+    },
+    {
+      "id": "term-008",
+      "term": "Остракизм",
+      "definition": "Голосование черепками (остраконами), с помощью которого граждане могли изгнать человека, считавшегося опасным для демократии.",
+      "paragraphId": "ancient-athens",
+      "paragraphNumber": 26,
+      "paragraphTitle": "Древние Афины",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-athens-005",
+        "athenian-democracy-008"
+      ]
+    },
+    {
+      "id": "term-009",
+      "term": "Илоты",
+      "definition": "Илоты обрабатывали землю и зависели от спартиатов.",
+      "paragraphId": "ancient-sparta",
+      "paragraphNumber": 27,
+      "paragraphTitle": "Древняя Спарта",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-sparta-002"
+      ]
+    },
+    {
+      "id": "term-010",
+      "term": "Афинский морской союз",
+      "definition": "Афинский морской союз объединил полисы после побед над персами.",
+      "paragraphId": "athenian-democracy",
+      "paragraphNumber": 29,
+      "paragraphTitle": "Афинская демократия",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "athenian-democracy-001"
+      ]
+    },
+    {
+      "id": "term-011",
+      "term": "Фронтон",
+      "definition": "Фронтон — треугольное завершение фасада храма.",
+      "paragraphId": "greek-culture",
+      "paragraphNumber": 30,
+      "paragraphTitle": "Культура Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-culture-002",
+        "greek-culture-026"
+      ]
+    },
+    {
+      "id": "term-012",
+      "term": "Кариатиды",
+      "definition": "Кариатиды — женские скульптурные фигуры, поддерживающие архитектурные элементы.",
+      "paragraphId": "greek-culture",
+      "paragraphNumber": 30,
+      "paragraphTitle": "Культура Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-culture-005",
+        "greek-culture-013"
+      ]
+    },
+    {
+      "id": "term-013",
+      "term": "Палестра",
+      "definition": "Палестра предназначалась для борьбы и гимнастики.",
+      "paragraphId": "greek-daily-life",
+      "paragraphNumber": 31,
+      "paragraphTitle": "Повседневная жизнь древних греков",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-daily-life-003"
+      ]
+    },
+    {
+      "id": "term-014",
+      "term": "Философия",
+      "definition": "Философия означает любовь к мудрости и рациональное осмысление мира.",
+      "paragraphId": "greek-science",
+      "paragraphNumber": 32,
+      "paragraphTitle": "Наука в Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-science-001"
+      ]
+    },
+    {
+      "id": "term-015",
+      "term": "Академия",
+      "definition": "Платон основал философскую школу Академию.",
+      "paragraphId": "greek-science",
+      "paragraphNumber": 32,
+      "paragraphTitle": "Наука в Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-science-003"
+      ]
+    },
+    {
+      "id": "term-016",
+      "term": "Ликей",
+      "definition": "Аристотель основал школу Ликей.",
+      "paragraphId": "greek-science",
+      "paragraphNumber": 32,
+      "paragraphTitle": "Наука в Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-science-004"
+      ]
+    },
+    {
+      "id": "term-017",
+      "term": "Логика",
+      "definition": "Аристотель заложил основы логики — науки о правильном рассуждении и доказательстве.",
+      "paragraphId": "greek-science",
+      "paragraphNumber": 32,
+      "paragraphTitle": "Наука в Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-science-037"
+      ]
+    },
+    {
+      "id": "term-018",
+      "term": "Гиппократов сборник",
+      "definition": "Труд Гиппократа назывался «Гиппократов сборник».",
+      "paragraphId": "greek-science",
+      "paragraphNumber": 32,
+      "paragraphTitle": "Наука в Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-science-039"
+      ]
+    },
+    {
+      "id": "term-019",
+      "term": "Орхестра",
+      "definition": "Орхестра была площадкой для выступлений.",
+      "paragraphId": "greek-theatre",
+      "paragraphNumber": 33,
+      "paragraphTitle": "Театр в жизни древних греков",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-theatre-003"
+      ]
+    },
+    {
+      "id": "term-020",
+      "term": "Дифирамбы",
+      "definition": "Участники праздников исполняли дифирамбы — песни о Дионисе.",
+      "paragraphId": "greek-theatre",
+      "paragraphNumber": 33,
+      "paragraphTitle": "Театр в жизни древних греков",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-theatre-007"
+      ]
+    },
+    {
+      "id": "term-021",
+      "term": "Корифей",
+      "definition": "Руководителя хора называли корифеем.",
+      "paragraphId": "greek-theatre",
+      "paragraphNumber": 33,
+      "paragraphTitle": "Театр в жизни древних греков",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-theatre-023",
+        "greek-theatre-059"
+      ]
+    },
+    {
+      "id": "term-022",
+      "term": "Великие Дионисии",
+      "definition": "Театр вырос из сельских праздников в честь Диониса — Великих Дионисий.",
+      "paragraphId": "greek-theatre",
+      "paragraphNumber": 33,
+      "paragraphTitle": "Театр в жизни древних греков",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-theatre-053"
+      ]
+    },
+    {
+      "id": "term-023",
+      "term": "Ипподром",
+      "definition": "Гонки на колесницах проходили на ипподроме.",
+      "paragraphId": "olympic-games",
+      "paragraphNumber": 34,
+      "paragraphTitle": "Священный огонь Олимпии",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "olympic-games-028"
+      ]
+    },
+    {
+      "id": "term-024",
+      "term": "Олимпионик",
+      "definition": "Победителя называли олимпиоником.",
+      "paragraphId": "olympic-games",
+      "paragraphNumber": 34,
+      "paragraphTitle": "Священный огонь Олимпии",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "olympic-games-029",
+        "olympic-games-068"
+      ]
+    },
+    {
+      "id": "term-025",
+      "term": "Минос",
+      "definition": "Минос — легендарный царь Крита, с именем которого связывали могущество острова.",
+      "paragraphId": "ancient-greece-civilization",
+      "paragraphNumber": 20,
+      "paragraphTitle": "Минойская и микенская цивилизации",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-greece-civilization-006"
+      ]
+    },
+    {
+      "id": "term-026",
+      "term": "Фаланга",
+      "definition": "Фаланга — плотное построение тяжеловооружённых пехотинцев.",
+      "paragraphId": "greek-polis",
+      "paragraphNumber": 23,
+      "paragraphTitle": "Государство-полис в Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-polis-009",
+        "macedonia-rise-021"
+      ]
+    },
+    {
+      "id": "term-027",
+      "term": "Пантикапей",
+      "definition": "Пантикапей был столицей Боспорского царства.",
+      "paragraphId": "north-black-sea",
+      "paragraphNumber": 25,
+      "paragraphTitle": "Северное Причерноморье",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "north-black-sea-007"
+      ]
+    },
+    {
+      "id": "term-028",
+      "term": "Гелиэя",
+      "definition": "Гелиэя была народным судом, в котором могли участвовать граждане.",
+      "paragraphId": "ancient-athens",
+      "paragraphNumber": 26,
+      "paragraphTitle": "Древние Афины",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-athens-010",
+        "athenian-democracy-018"
+      ]
+    },
+    {
+      "id": "term-029",
+      "term": "Герусия",
+      "definition": "В герусию входили геронты и два царя.",
+      "paragraphId": "ancient-sparta",
+      "paragraphNumber": 27,
+      "paragraphTitle": "Древняя Спарта",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-sparta-008"
+      ]
+    },
+    {
+      "id": "term-030",
+      "term": "Эфоры",
+      "definition": "Эфоры осуществляли надзор за законами и деятельностью царей.",
+      "paragraphId": "ancient-sparta",
+      "paragraphNumber": 27,
+      "paragraphTitle": "Древняя Спарта",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-sparta-009"
+      ]
+    },
+    {
+      "id": "term-031",
+      "term": "Народное собрание",
+      "definition": "Народное собрание стало высшим органом законодательной власти.",
+      "paragraphId": "athenian-democracy",
+      "paragraphNumber": 29,
+      "paragraphTitle": "Афинская демократия",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "athenian-democracy-006"
+      ]
+    },
+    {
+      "id": "term-032",
+      "term": "Эфебы",
+      "definition": "Эфебы проходили спортивную и военную подготовку.",
+      "paragraphId": "greek-daily-life",
+      "paragraphNumber": 31,
+      "paragraphTitle": "Повседневная жизнь древних греков",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-daily-life-008"
+      ]
+    },
+    {
+      "id": "term-033",
+      "term": "Симпосии",
+      "definition": "Такие пиры назывались симпосиями; в данном параграфе описаны встречи и угощения мужчин с друзьями.",
+      "paragraphId": "greek-daily-life",
+      "paragraphNumber": 31,
+      "paragraphTitle": "Повседневная жизнь древних греков",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-daily-life-024"
+      ]
+    },
+    {
+      "id": "term-034",
+      "term": "Дорический ордер",
+      "definition": "Архитектурный ордер с колоннами строгого вида, без украшений.",
+      "paragraphId": "greek-culture",
+      "paragraphNumber": 30,
+      "paragraphTitle": "Культура Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-culture-023"
+      ]
+    },
+    {
+      "id": "term-035",
+      "term": "Пропилеи",
+      "definition": "Вход на Акрополь осуществлялся через ворота — Пропилеи.",
+      "paragraphId": "greek-culture",
+      "paragraphNumber": 30,
+      "paragraphTitle": "Культура Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-culture-043"
+      ]
+    },
+    {
+      "id": "term-036",
+      "term": "Храм Афины Полиады",
+      "definition": "Учебник уточняет, что официально Парфенон назывался храмом Афины Полиады — защитницы города.",
+      "paragraphId": "greek-culture",
+      "paragraphNumber": 30,
+      "paragraphTitle": "Культура Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-culture-053"
+      ]
+    },
+    {
+      "id": "term-037",
+      "term": "Метеки",
+      "definition": "Метеки были свободными чужеземцами без гражданских прав и собственного земельного надела.",
+      "paragraphId": "greek-polis",
+      "paragraphNumber": 23,
+      "paragraphTitle": "Государство-полис в Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-polis-019"
+      ]
+    },
+    {
+      "id": "term-038",
+      "term": "Гоплиты",
+      "definition": "Тяжеловооружённые пешие воины греческого полиса.",
+      "paragraphId": "greek-polis",
+      "paragraphNumber": 23,
+      "paragraphTitle": "Государство-полис в Древней Греции",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-polis-022",
+        "greek-polis-030"
+      ]
+    },
+    {
+      "id": "term-039",
+      "term": "Великая Греция",
+      "definition": "Колонии на побережье Италии и Сицилии образовали район, называвшийся Великой Грецией.",
+      "paragraphId": "greek-colonization",
+      "paragraphNumber": 24,
+      "paragraphTitle": "Великая греческая колонизация",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greek-colonization-017"
+      ]
+    },
+    {
+      "id": "term-040",
+      "term": "Ареопаг",
+      "definition": "Название ареопаг связано с холмом Ареса, где проходили заседания совета знати.",
+      "paragraphId": "ancient-athens",
+      "paragraphNumber": 26,
+      "paragraphTitle": "Древние Афины",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-athens-016"
+      ]
+    },
+    {
+      "id": "term-041",
+      "term": "Тирания",
+      "definition": "Писистрат установил в Афинах тиранию.",
+      "paragraphId": "ancient-athens",
+      "paragraphNumber": 26,
+      "paragraphTitle": "Древние Афины",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-athens-018"
+      ]
+    },
+    {
+      "id": "term-042",
+      "term": "Спартиаты",
+      "definition": "Спартиаты составляли привилегированную группу полноправных граждан Спарты.",
+      "paragraphId": "ancient-sparta",
+      "paragraphNumber": 27,
+      "paragraphTitle": "Древняя Спарта",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-sparta-016"
+      ]
+    },
+    {
+      "id": "term-043",
+      "term": "Кануть в Лету",
+      "definition": "Исчезнуть, пропасть навсегда. Выражение связано с рекой Летой из мифов о подземном царстве.",
+      "paragraphId": "ancient-greece-religion",
+      "paragraphNumber": 21,
+      "paragraphTitle": "Религия древних греков",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-greece-religion-022"
+      ]
+    },
+    {
+      "id": "term-044",
+      "term": "Мойры",
+      "definition": "Мойры пряли нить человеческой жизни; её обрыв означал смерть.",
+      "paragraphId": "ancient-greece-religion",
+      "paragraphNumber": 21,
+      "paragraphTitle": "Религия древних греков",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-greece-religion-023"
+      ]
+    },
+    {
+      "id": "term-045",
+      "term": "Герои",
+      "definition": "Героями в мифах называли потомков богов и смертных.",
+      "paragraphId": "ancient-greece-religion",
+      "paragraphNumber": 21,
+      "paragraphTitle": "Религия древних греков",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-greece-religion-029"
+      ]
+    },
+    {
+      "id": "term-046",
+      "term": "Боспор Киммерийский",
+      "definition": "В §25 сказано, что государство получило название от античного наименования Керченского пролива — Боспора Киммерийского (с. 153).",
+      "paragraphId": "north-black-sea",
+      "paragraphNumber": 25,
+      "paragraphTitle": "Северное Причерноморье",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "north-black-sea-028",
+        "north-black-sea-032"
+      ]
+    },
+    {
+      "id": "term-047",
+      "term": "Сисситии",
+      "definition": "Совместные трапезы назывались сисситиями; учебник связывает их с «общиной равных» и военной структурой Спарты (§27, с. 164).",
+      "paragraphId": "ancient-sparta",
+      "paragraphNumber": 27,
+      "paragraphTitle": "Древняя Спарта",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "ancient-sparta-025"
+      ]
+    },
+    {
+      "id": "term-048",
+      "term": "Земля и вода",
+      "definition": "Символическое требование персидских послов, означавшее признание власти персидского царя.",
+      "paragraphId": "greco-persian-wars",
+      "paragraphNumber": 28,
+      "paragraphTitle": "Греко-персидские войны",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "greco-persian-wars-028"
+      ]
+    },
+    {
+      "id": "term-049",
+      "term": "Филиппики",
+      "definition": "Название монет было образовано от имени царя Филиппа.",
+      "paragraphId": "macedonia-rise",
+      "paragraphNumber": 35,
+      "paragraphTitle": "Ослабление Эллады. Возвышение Македонии",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "macedonia-rise-022"
+      ]
+    },
+    {
+      "id": "term-050",
+      "term": "Коринфский союз",
+      "definition": "После битвы при Херонее Филипп объединил полисы в Коринфский союз.",
+      "paragraphId": "macedonia-rise",
+      "paragraphNumber": 35,
+      "paragraphTitle": "Ослабление Эллады. Возвышение Македонии",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "macedonia-rise-023"
+      ]
+    },
+    {
+      "id": "term-051",
+      "term": "Ораторское искусство",
+      "definition": "В параграфе подчёркнута большая роль ораторского искусства в политической жизни Греции.",
+      "paragraphId": "macedonia-rise",
+      "paragraphNumber": 35,
+      "paragraphTitle": "Ослабление Эллады. Возвышение Македонии",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "macedonia-rise-024"
+      ]
+    },
+    {
+      "id": "term-052",
+      "term": "Оратор",
+      "definition": "Человек, выступающий с публичными речами; в политической жизни греческого полиса ораторы могли влиять на мнение граждан.",
+      "paragraphId": "macedonia-rise",
+      "paragraphNumber": 35,
+      "paragraphTitle": "Ослабление Эллады. Возвышение Македонии",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "macedonia-rise-025",
+        "macedonia-rise-030"
+      ]
+    },
+    {
+      "id": "term-053",
+      "term": "Аристократия",
+      "definition": "Власть знати; в тексте говорится об установлении власти аристократов в покорённых Спартой городах.",
+      "paragraphId": "macedonia-rise",
+      "paragraphNumber": 35,
+      "paragraphTitle": "Ослабление Эллады. Возвышение Македонии",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "macedonia-rise-026"
+      ]
+    },
+    {
+      "id": "term-054",
+      "term": "Гоплит",
+      "definition": "На странице 199 Демосфен назван простым гоплитом, сражавшимся в первых рядах.",
+      "paragraphId": "macedonia-rise",
+      "paragraphNumber": 35,
+      "paragraphTitle": "Ослабление Эллады. Возвышение Македонии",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "macedonia-rise-027"
+      ]
+    },
+    {
+      "id": "term-055",
+      "term": "Длинные стены",
+      "definition": "Укрепления, защищавшие Афины и связывавшие город с портом; после поражения Афины лишились этих укреплений.",
+      "paragraphId": "macedonia-rise",
+      "paragraphNumber": 35,
+      "paragraphTitle": "Ослабление Эллады. Возвышение Македонии",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [
+        "macedonia-rise-028"
+      ]
+    }
+  ]
+}
