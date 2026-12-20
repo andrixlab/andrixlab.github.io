@@ -1109,3 +1109,42 @@ a:focus-visible {
   font-size: .73rem;
   font-weight: 750;
 }
+
+/* Reference flashcards and persistent progress */
+.reference-progress {
+  margin: 0 0 22px;
+  padding: 18px;
+  border: 1px solid #d8dfc9;
+  border-radius: 16px;
+  background: #f1f4e9;
+}
+.reference-progress-top { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
+.reference-progress-top strong { color:#35472e; font-size:1.05rem; }
+.reference-progress-caption { margin:5px 0 0; color:#69745e; font-size:.86rem; line-height:1.4; }
+.reference-reset { border:0; padding:6px 0; color:#777768; background:transparent; font:inherit; font-size:.8rem; text-decoration:underline; cursor:pointer; }
+.reference-progress-stats { display:flex; flex-wrap:wrap; gap:9px 18px; margin:15px 0 10px; color:#4f5f43; font-size:.85rem; font-weight:700; }
+.reference-progress-track { height:9px; overflow:hidden; border-radius:99px; background:#dce3d2; }
+.reference-progress-track span { display:block; width:0; height:100%; border-radius:inherit; background:#71885c; transition:width .2s ease; }
+.reference-filters { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+.reference-filters button { min-height:35px; padding:6px 11px; border:1px solid #d2dac8; border-radius:99px; color:#536047; background:#fff; font:inherit; font-size:.82rem; cursor:pointer; }
+.reference-filters button[aria-pressed="true"] { border-color:#657b53; color:#fff; background:#657b53; }
+.reference-card-question { margin:0 0 12px; color:#293626; font-size:1.02rem; line-height:1.5; }
+.reference-card-answer { margin:0 0 12px; padding:13px 14px; border-left:3px solid #81966a; border-radius:0 9px 9px 0; background:#f0f4e9; line-height:1.55; }
+.reference-card-answer p { margin:7px 0 0; }
+.reference-card-answer[hidden] { display:none; }
+.reference-card-date { display:block; margin-bottom:6px; color:#35472e; font-size:1.15rem; }
+.reference-status { display:inline-block; margin:0 0 10px; padding:4px 9px; border-radius:99px; color:#68715f; background:#ecefe8; font-size:.73rem; font-weight:750; }
+.reference-status[data-status="known"] { color:#365a36; background:#e3f0df; }
+.reference-status[data-status="repeat"] { color:#865a28; background:#f8edda; }
+.reference-card-actions { display:flex; flex-wrap:wrap; align-items:center; gap:9px; margin-top:12px; }
+.reference-reveal,.reference-mark { min-height:38px; padding:7px 12px; border:1px solid #cbd6bc; border-radius:9px; color:#405236; background:#f2f5ed; font:inherit; font-size:.86rem; font-weight:700; cursor:pointer; }
+.reference-mark-known { border-color:#c7dcc0; color:#365a36; background:#eaf3e6; }
+.reference-mark-repeat { border-color:#ead9b9; color:#805a2b; background:#fbf2e3; }
+.reference-card-actions button[hidden] { display:none; }
+.reference-reset:hover,.reference-filters button:hover,.reference-card-actions button:hover { filter:brightness(.97); }
+@media(max-width:600px) {
+  .reference-progress { padding:14px; }
+  .reference-progress-top { gap:8px; }
+  .reference-reset { max-width:95px; text-align:right; }
+  .reference-progress-stats { gap:8px 12px; font-size:.8rem; }
+}
