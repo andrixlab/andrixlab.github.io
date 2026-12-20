@@ -1148,3 +1148,11 @@ a:focus-visible {
   .reference-reset { max-width:95px; text-align:right; }
   .reference-progress-stats { gap:8px 12px; font-size:.8rem; }
 }
+
+
+/* Plain reference lists: alphabetic glossary and chronological timeline */
+.reference-list { margin:0; padding-left:2rem; display:grid; gap:0; }
+.reference-list-item { padding:13px 12px 13px 5px; border-bottom:1px solid var(--learning-line); }
+.reference-list-item::marker { color:#87916f; font-weight:700; }
+.reference-list-item strong { display:block; color:#35472e; line-height:1.4; }
+.reference-list-item p { margin:5px 0 0; color:var(--learning-text); line-height:1.55; }
