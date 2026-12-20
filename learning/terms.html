@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Словарь основных исторических терминов Andrix Learning.">
+  <meta name="theme-color" content="#45533e">
+  <title>Основные термины — Andrix Learning</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/andrix-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./learning.css">
+  <script src="./reference.js" defer></script>
+  <script src="./pwa.js" defer></script>
+</head>
+<body data-reference-category="terms">
+  <header class="learning-header">
+    <a class="learning-brand" href="./index.html">← Каталог истории</a>
+    <nav aria-label="Справочные разделы"><a href="./dates.html">Исторические даты</a></nav>
+  </header>
+  <main class="learning-main reference-main">
+    <section class="reference-hero">
+      <p class="eyebrow">Andrix Learning · повторение</p>
+      <h1>Основные термины</h1>
+      <p class="reference-description">Повторяй исторические понятия и проверяй, помнишь ли их значение. Термины сгруппированы по параграфам, чтобы можно было повторять материал последовательно.</p>
+    </section>
+    <div class="reference-toolbar">
+      <input id="reference-search" type="search" placeholder="Найти термин или определение…" aria-label="Поиск по терминам">
+      <select id="reference-paragraph" aria-label="Выбрать параграф"><option value="">Все параграфы</option></select>
+    </div>
+    <p id="reference-summary" class="reference-summary" role="status">Загружаем термины…</p>
+    <div id="reference-groups" class="reference-groups" aria-live="polite"></div>
+  </main>
+  <footer class="learning-footer"><span>Andrix Learning</span><a href="./index.html">Вернуться к параграфам</a></footer>
+</body>
+</html>
