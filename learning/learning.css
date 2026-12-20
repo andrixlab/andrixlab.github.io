@@ -1012,3 +1012,59 @@ a:focus-visible {
   font-size: .82rem;
   line-height: 1.45;
 }
+
+/* Reference hubs: dates and terminology */
+.reference-hubs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0 0 30px;
+}
+.reference-hub {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  min-height: 92px;
+  padding: 17px 19px;
+  border: 1px solid #d8dfc9;
+  border-radius: 16px;
+  color: #263321;
+  background: #f1f4e9;
+  text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.reference-hub:hover { transform: translateY(-2px); box-shadow: 0 8px 20px #243b6412; }
+.reference-hub-glossary { border-color: #e4d8bd; background: #f8f2e7; }
+.reference-hub-icon { display: grid; width: 46px; height: 46px; place-items: center; border-radius: 13px; background: #e2e9d6; font-size: 1.55rem; }
+.reference-hub-glossary .reference-hub-icon { background: #eee2cb; }
+.reference-hub strong, .reference-hub small { display: block; }
+.reference-hub strong { font-size: 1.03rem; }
+.reference-hub small { margin-top: 5px; color: #66705e; font-size: .84rem; line-height: 1.4; }
+.reference-hub-arrow { color: #667b52; font-size: 1.35rem; font-weight: 800; }
+.reference-main { max-width: 900px; }
+.reference-hero { margin-bottom: 24px; }
+.reference-hero h1 { margin-bottom: 12px; }
+.reference-description { max-width: 720px; color: var(--learning-muted); line-height: 1.6; }
+.reference-toolbar { display: grid; grid-template-columns: minmax(0, 1fr) minmax(190px, .6fr); gap: 12px; margin: 24px 0 16px; }
+.reference-toolbar input, .reference-toolbar select { width: 100%; min-height: 46px; padding: 10px 13px; border: 1px solid var(--learning-line); border-radius: 11px; background: #fff; color: var(--learning-text); font: inherit; }
+.reference-summary { margin: 0 0 18px; color: var(--learning-muted); font-size: .9rem; }
+.reference-groups { display: grid; gap: 16px; }
+.reference-group { padding: 20px; border: 1px solid var(--learning-line); border-radius: 16px; background: var(--learning-panel); }
+.reference-group h2 { margin: 0 0 5px; font-size: 1.13rem; }
+.reference-group-subtitle { margin: 0 0 14px; color: var(--learning-muted); font-size: .85rem; }
+.reference-cards { display: grid; gap: 10px; }
+.reference-card { padding: 16px; border: 1px solid var(--learning-line); border-radius: 13px; background: #fbfcf8; }
+.reference-card-question { margin: 0; font-weight: 750; line-height: 1.5; }
+.reference-card-answer { margin: 12px 0 0; padding: 12px 13px; border-left: 3px solid #81966a; border-radius: 0 9px 9px 0; background: #f0f4e9; line-height: 1.5; }
+.reference-card-answer[hidden] { display: none; }
+.reference-card-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 12px; }
+.reference-reveal { min-height: 38px; padding: 7px 12px; border: 1px solid #cbd6bc; border-radius: 9px; color: #405236; background: #f2f5ed; font: inherit; font-size: .88rem; font-weight: 700; cursor: pointer; }
+.reference-quiz-link { color: var(--learning-accent); font-size: .87rem; font-weight: 700; text-decoration: none; }
+.reference-empty { padding: 24px; border: 1px dashed var(--learning-line); border-radius: 14px; color: var(--learning-muted); text-align: center; }
+@media (max-width: 650px) {
+  .reference-hubs { grid-template-columns: 1fr; gap: 10px; }
+  .reference-hub { min-height: 80px; padding: 14px; }
+  .reference-toolbar { grid-template-columns: 1fr; }
+  .reference-group { padding: 15px; }
+}
