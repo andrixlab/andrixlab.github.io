@@ -104,6 +104,12 @@
           "number": 35,
           "title": "Ослабление Эллады. Возвышение Македонии",
           "questionCount": 50
+        },
+        {
+          "id": "alexander-east",
+          "number": 36,
+          "title": "Походы Александра Македонского на Восток",
+          "questionCount": 50
         }
       ]
     }
