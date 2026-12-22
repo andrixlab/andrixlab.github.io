@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedFromBankVersion": "2026.12.20.1",
+  "generatedFromBankVersion": "2026.12.22.1",
   "description": "Отредактированный словарь понятий и терминов, полученный из вопросов категории terms. Повторяющиеся понятия объединены; имена исторических деятелей, названия отдельных городов и отдельные ответы о жанрах исключены. Исходные ID вопросов сохранены.",
   "entries": [
     {
@@ -601,6 +601,66 @@
       "sourceQuestionIds": [
         "macedonia-rise-022"
       ]
+    },
+    {
+      "id": "term-050",
+      "term": "Боевые слоны",
+      "definition": "Слоны, которых использовали в войске как боевую силу; Дарий III привёл их к Гавгамелам.",
+      "paragraphId": "alexander-east",
+      "paragraphNumber": 36,
+      "paragraphTitle": "Походы Александра Македонского на Восток",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": []
+    },
+    {
+      "id": "term-051",
+      "term": "Гетайры",
+      "definition": "Македонская знать, служившая в тяжеловооружённой коннице Александра.",
+      "paragraphId": "alexander-east",
+      "paragraphNumber": 36,
+      "paragraphTitle": "Походы Александра Македонского на Восток",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": []
+    },
+    {
+      "id": "term-052",
+      "term": "Держава",
+      "definition": "Крупное государство, объединяющее обширные территории и различные народы.",
+      "paragraphId": "alexander-east",
+      "paragraphNumber": 36,
+      "paragraphTitle": "Походы Александра Македонского на Восток",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": []
+    },
+    {
+      "id": "term-053",
+      "term": "Осадные машины",
+      "definition": "Военные устройства, применявшиеся при штурме и захвате укреплённых городов.",
+      "paragraphId": "alexander-east",
+      "paragraphNumber": 36,
+      "paragraphTitle": "Походы Александра Македонского на Восток",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": []
+    },
+    {
+      "id": "term-054",
+      "term": "Серпоносные колесницы",
+      "definition": "Боевые колесницы с острыми серпами, закреплёнными на колёсах.",
+      "paragraphId": "alexander-east",
+      "paragraphNumber": 36,
+      "paragraphTitle": "Походы Александра Македонского на Восток",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": []
+    },
+    {
+      "id": "term-055",
+      "term": "Вьючные животные",
+      "definition": "Животные, на которых перевозили грузы; в походе использовали, в частности, верблюдов.",
+      "paragraphId": "alexander-east",
+      "paragraphNumber": 36,
+      "paragraphTitle": "Походы Александра Македонского на Восток",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": []
     }
   ]
 }
