@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedFromBankVersion": "2026.12.20.1",
+  "generatedFromBankVersion": "2026.12.22.1",
   "description": "Отредактированный справочник событий, дат, периодов и хронологических последовательностей. Повторы объединены. Расчётная дата 772 года до н. э. исключена: она выводилась арифметически, но отдельно в учебнике не дана. Исходные ID вопросов сохранены.",
   "entries": [
     {
@@ -717,6 +717,97 @@
         "macedonia-rise-036"
       ],
       "sortKey": 1000000000
+    },
+    {
+      "id": "timeline-053",
+      "kind": "event",
+      "date": "334 год до н. э.",
+      "event": "Начало похода Александра Македонского на Восток",
+      "details": "Поход начался выступлением против Дария III.",
+      "paragraphId": "alexander-east",
+      "paragraphNumber": 36,
+      "paragraphTitle": "Походы Александра Македонского на Восток",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [],
+      "sortKey": -334
+    },
+    {
+      "id": "timeline-054",
+      "kind": "event",
+      "date": "334 год до н. э.",
+      "event": "Победа македонян при реке Граник",
+      "details": "Первая крупная победа Александра в Малой Азии.",
+      "paragraphId": "alexander-east",
+      "paragraphNumber": 36,
+      "paragraphTitle": "Походы Александра Македонского на Восток",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [],
+      "sortKey": -334
+    },
+    {
+      "id": "timeline-055",
+      "kind": "event",
+      "date": "333 год до н. э.",
+      "event": "Битва при Иссе",
+      "details": "Александр разгромил войско Дария III в узкой долине.",
+      "paragraphId": "alexander-east",
+      "paragraphNumber": 36,
+      "paragraphTitle": "Походы Александра Македонского на Восток",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [],
+      "sortKey": -333
+    },
+    {
+      "id": "timeline-056",
+      "kind": "event",
+      "date": "332 год до н. э.",
+      "event": "Основание Александрии в Египте",
+      "details": "Александр лично выбрал место и спланировал город.",
+      "paragraphId": "alexander-east",
+      "paragraphNumber": 36,
+      "paragraphTitle": "Походы Александра Македонского на Восток",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [],
+      "sortKey": -332
+    },
+    {
+      "id": "timeline-057",
+      "kind": "event",
+      "date": "331 год до н. э.",
+      "event": "Битва при Гавгамелах",
+      "details": "Разгром персидской армии Дария III.",
+      "paragraphId": "alexander-east",
+      "paragraphNumber": 36,
+      "paragraphTitle": "Походы Александра Македонского на Восток",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [],
+      "sortKey": -331
+    },
+    {
+      "id": "timeline-058",
+      "kind": "event",
+      "date": "324 год до н. э.",
+      "event": "Возвращение армии Александра в Вавилон",
+      "details": "После отказа войска продолжать поход в Индию армия вернулась в Вавилон.",
+      "paragraphId": "alexander-east",
+      "paragraphNumber": 36,
+      "paragraphTitle": "Походы Александра Македонского на Восток",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [],
+      "sortKey": -324
+    },
+    {
+      "id": "timeline-059",
+      "kind": "event",
+      "date": "Лето 323 года до н. э.",
+      "event": "Смерть Александра Македонского",
+      "details": "Александр умер в Вавилоне в возрасте 32 лет.",
+      "paragraphId": "alexander-east",
+      "paragraphNumber": 36,
+      "paragraphTitle": "Походы Александра Македонского на Восток",
+      "sectionTitle": "Древняя Греция",
+      "sourceQuestionIds": [],
+      "sortKey": -323
     }
   ]
 }
